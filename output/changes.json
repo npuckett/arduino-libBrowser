@@ -1,6 +1,220 @@
 {
-  "since": "2026-11-28T23:01:46.520Z",
+  "since": "2026-11-29T00:04:54.753Z",
   "new_libraries": [],
-  "updated_libraries": [],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "etherkit/JTEncode",
+        "repository_url": "https://github.com/etherkit/JTEncode",
+        "name": "Etherkit JTEncode",
+        "version": "1.4.2",
+        "version_history": [
+          {
+            "version": "1.3.1",
+            "seen_at": "2026-06-20T08:26:40Z"
+          },
+          {
+            "version": "1.3.1",
+            "seen_at": "2026-06-30T22:37:15.403Z"
+          },
+          {
+            "version": "1.4.0",
+            "seen_at": "2026-11-28T06:03:13.669Z"
+          },
+          {
+            "version": "1.4.1",
+            "seen_at": "2026-11-28T22:01:24.883Z"
+          },
+          {
+            "version": "1.4.2",
+            "seen_at": "2026-11-29T00:04:54.753Z"
+          }
+        ],
+        "release_count": 5,
+        "first_seen_at": "2026-06-20T08:26:40Z",
+        "last_seen_sha": "9b5e2a2ec3b0",
+        "author": "Jason Milldrum <milldrum@gmail.com>",
+        "maintainer": "Jason Milldrum <milldrum@gmail.com>",
+        "sentence": "Generate JT65, JT9, JT4, FT8, WSPR, and FSQ symbols on your Arduino.",
+        "paragraph": "This library very simply generates a set of channel symbols for JT65, JT9, JT4, FT8, or WSPR based on the user providing a properly formatted Type 6 message for JT65, JT9, or JT4 (which is 13 valid characters), Type 0.0 or 0.5 message for FT8 (v2.0.0 protocol) or a callsign, Maidenhead grid locator, and power output for WSPR. It will also generate an arbitrary FSQ message of up to 130 characters (non-directed) or 100 characters (directed). When paired with a synthesizer that can output frequencies in fine, phase-continuous tuning steps (such as the Si5351), then a beacon or telemetry transmitter can be created which can change the transmitted characters as needed from the Arduino.",
+        "category": "Data Processing",
+        "architectures": [
+          "*"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/etherkit/Etherkit_JTEncode-1.4.2.zip",
+        "size": 65377,
+        "previous_version": "1.4.1",
+        "github_stars": 113,
+        "github_forks": 35,
+        "github_language": "C++",
+        "github_updated_at": "2026-06-20T05:34:13Z"
+      },
+      "old_version": "1.4.1",
+      "new_version": "1.4.2"
+    },
+    {
+      "library": {
+        "repository_name": "steamicc/arduino-steami",
+        "repository_url": "https://github.com/steamicc/arduino-steami",
+        "name": "STeaMi",
+        "version": "0.47.1",
+        "version_history": [
+          {
+            "version": "0.26.0",
+            "seen_at": "2026-11-24T16:01:44.587Z"
+          },
+          {
+            "version": "0.26.1",
+            "seen_at": "2026-11-24T18:01:47.502Z"
+          },
+          {
+            "version": "0.28.0",
+            "seen_at": "2026-11-24T22:01:43.272Z"
+          },
+          {
+            "version": "0.30.0",
+            "seen_at": "2026-11-25T00:04:18.967Z"
+          },
+          {
+            "version": "0.31.0",
+            "seen_at": "2026-11-25T12:03:04.397Z"
+          },
+          {
+            "version": "0.32.0",
+            "seen_at": "2026-11-25T14:01:49.503Z"
+          },
+          {
+            "version": "0.34.0",
+            "seen_at": "2026-11-25T18:01:43.813Z"
+          },
+          {
+            "version": "0.36.0",
+            "seen_at": "2026-11-26T06:03:09.865Z"
+          },
+          {
+            "version": "0.36.2",
+            "seen_at": "2026-11-26T08:01:57.399Z"
+          },
+          {
+            "version": "0.37.0",
+            "seen_at": "2026-11-26T10:01:31.462Z"
+          },
+          {
+            "version": "0.38.0",
+            "seen_at": "2026-11-26T16:01:37.350Z"
+          },
+          {
+            "version": "0.39.0",
+            "seen_at": "2026-11-26T18:01:47.875Z"
+          },
+          {
+            "version": "0.39.1",
+            "seen_at": "2026-11-27T06:03:18.909Z"
+          },
+          {
+            "version": "0.40.0",
+            "seen_at": "2026-11-27T12:03:11.693Z"
+          },
+          {
+            "version": "0.41.0",
+            "seen_at": "2026-11-27T18:01:49.125Z"
+          },
+          {
+            "version": "0.44.0",
+            "seen_at": "2026-11-28T08:01:40.302Z"
+          },
+          {
+            "version": "0.46.0",
+            "seen_at": "2026-11-28T10:01:36.452Z"
+          },
+          {
+            "version": "0.46.1",
+            "seen_at": "2026-11-28T12:02:01.806Z"
+          },
+          {
+            "version": "0.46.5",
+            "seen_at": "2026-11-28T16:01:37.039Z"
+          },
+          {
+            "version": "0.46.7",
+            "seen_at": "2026-11-28T18:01:31.846Z"
+          },
+          {
+            "version": "0.47.0",
+            "seen_at": "2026-11-28T20:01:14.646Z"
+          },
+          {
+            "version": "0.47.1",
+            "seen_at": "2026-11-29T00:04:54.753Z"
+          }
+        ],
+        "release_count": 22,
+        "first_seen_at": "2026-11-24T16:01:44.587Z",
+        "last_seen_sha": "579c2934bb09",
+        "author": "STeaMi contributors",
+        "maintainer": "STeaMi contributors",
+        "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+        "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+        "category": "Sensors",
+        "architectures": [
+          "stm32"
+        ],
+        "depends": [
+          "STM32duinoBLE"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.47.1.zip",
+        "size": 408594,
+        "previous_version": "0.47.0",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-11-24T13:14:31Z"
+      },
+      "old_version": "0.47.0",
+      "new_version": "0.47.1"
+    },
+    {
+      "library": {
+        "repository_name": "tdslite/tdslite",
+        "repository_url": "https://github.com/tdslite/tdslite",
+        "name": "tdslite",
+        "version": "0.8.2",
+        "version_history": [
+          {
+            "version": "0.8.0",
+            "seen_at": "2025-07-21T16:32:32Z"
+          },
+          {
+            "version": "0.8.1",
+            "seen_at": "2026-11-25T00:04:18.967Z"
+          },
+          {
+            "version": "0.8.2",
+            "seen_at": "2026-11-29T00:04:54.753Z"
+          }
+        ],
+        "release_count": 3,
+        "first_seen_at": "2025-07-21T16:32:32Z",
+        "last_seen_sha": "630bfd8b9ace",
+        "author": "mkg <hello@mkg.dev>",
+        "maintainer": "mkg <hello@mkg.dev>",
+        "sentence": "A lightweight MSSQL connector/TDS driver for embedded devices.",
+        "paragraph": "Lightweight, platform independent Microsoft SQL server connector / MS-TDS implementation written in pure C++11 that can work with just 2kB of SRAM. Built around C++s zero cost / only pay for what you use mantra. The implementation is based on Microsoft `MS-TDS: Tabular Data Stream Protocol` technical specification (revision number 33).",
+        "category": "Communication",
+        "architectures": [
+          "*"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/tdslite/tdslite-0.8.2.zip",
+        "size": 4869283,
+        "previous_version": "0.8.1",
+        "github_stars": 21,
+        "github_forks": 3,
+        "github_language": "C++",
+        "github_updated_at": "2026-04-07T16:10:46Z"
+      },
+      "old_version": "0.8.1",
+      "new_version": "0.8.2"
+    }
+  ],
   "removed_libraries": []
 }

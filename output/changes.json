@@ -1,6 +1,591 @@
 {
-  "since": "2026-11-29T21:01:37.008Z",
-  "new_libraries": [],
-  "updated_libraries": [],
+  "since": "2026-11-29T22:01:50.269Z",
+  "new_libraries": [
+    {
+      "repository_name": "KostaD02/FlipperLog",
+      "repository_url": "https://github.com/KostaD02/FlipperLog",
+      "name": "FlipperLog",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-11-29T22:01:50.269Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-11-29T22:01:50.269Z",
+      "last_seen_sha": "5a9de99b910c",
+      "author": "Konstantine Datunishvili",
+      "maintainer": "Konstantine Datunishvili <konstantine@datunishvili.ge>",
+      "sentence": "Structured logs over UART, viewed live on Flipper Zero.",
+      "paragraph": "Log levels, named values, a boot report with the reset reason, a heartbeat and free RAM, printed as plain text lines that the FlipperLog app on Flipper Zero understands. Writes to any Print, including SoftwareSerial, and every feature can be switched off at compile time.",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/KostaD02/FlipperLog-1.0.0.zip",
+      "size": 308739,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C",
+      "github_updated_at": "2026-11-29T18:06:40Z"
+    }
+  ],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "soosp/AsyncConfigPortal",
+        "repository_url": "https://github.com/soosp/AsyncConfigPortal",
+        "name": "AsyncConfigPortal",
+        "version": "0.19.0",
+        "version_history": [
+          {
+            "version": "0.1.0",
+            "seen_at": "2026-08-27T00:13:10.829Z"
+          },
+          {
+            "version": "0.2.0",
+            "seen_at": "2026-08-28T22:17:05.295Z"
+          },
+          {
+            "version": "0.2.1",
+            "seen_at": "2026-08-29T22:02:03.253Z"
+          },
+          {
+            "version": "0.3.0",
+            "seen_at": "2026-08-30T00:07:19.711Z"
+          },
+          {
+            "version": "0.4.1",
+            "seen_at": "2026-08-30T08:02:50.818Z"
+          },
+          {
+            "version": "0.4.2",
+            "seen_at": "2026-08-30T14:02:11.778Z"
+          },
+          {
+            "version": "0.4.3",
+            "seen_at": "2026-09-08T18:03:23.738Z"
+          },
+          {
+            "version": "0.5.0",
+            "seen_at": "2026-09-11T22:02:16.969Z"
+          },
+          {
+            "version": "0.5.1",
+            "seen_at": "2026-09-12T00:06:21.484Z"
+          },
+          {
+            "version": "0.5.2",
+            "seen_at": "2026-09-20T20:02:26.994Z"
+          },
+          {
+            "version": "0.6.0",
+            "seen_at": "2026-10-01T08:03:49.359Z"
+          },
+          {
+            "version": "0.7.0",
+            "seen_at": "2026-10-03T22:54:30.985Z"
+          },
+          {
+            "version": "0.8.0",
+            "seen_at": "2026-10-07T08:04:27.357Z"
+          },
+          {
+            "version": "0.9.0",
+            "seen_at": "2026-10-12T22:02:48.687Z"
+          },
+          {
+            "version": "0.9.1",
+            "seen_at": "2026-10-13T08:08:19.862Z"
+          },
+          {
+            "version": "0.9.2",
+            "seen_at": "2026-10-13T14:05:22.652Z"
+          },
+          {
+            "version": "0.10.0",
+            "seen_at": "2026-10-13T16:03:15.957Z"
+          },
+          {
+            "version": "0.12.0",
+            "seen_at": "2026-10-13T18:03:42.746Z"
+          },
+          {
+            "version": "0.13.0",
+            "seen_at": "2026-10-13T20:02:59.392Z"
+          },
+          {
+            "version": "0.13.1",
+            "seen_at": "2026-10-13T22:02:34.026Z"
+          },
+          {
+            "version": "0.13.2",
+            "seen_at": "2026-10-14T00:06:48.774Z"
+          },
+          {
+            "version": "0.14.0",
+            "seen_at": "2026-10-15T14:03:32.830Z"
+          },
+          {
+            "version": "0.15.1",
+            "seen_at": "2026-10-15T16:02:57.076Z"
+          },
+          {
+            "version": "0.16.1",
+            "seen_at": "2026-10-15T18:03:41.152Z"
+          },
+          {
+            "version": "0.17.0",
+            "seen_at": "2026-10-25T22:02:20.120Z"
+          },
+          {
+            "version": "0.18.0",
+            "seen_at": "2026-10-28T23:01:46.466Z"
+          },
+          {
+            "version": "0.18.1",
+            "seen_at": "2026-11-02T20:01:30.373Z"
+          },
+          {
+            "version": "0.18.2",
+            "seen_at": "2026-11-03T00:04:45.083Z"
+          },
+          {
+            "version": "0.18.3",
+            "seen_at": "2026-11-05T00:04:21.977Z"
+          },
+          {
+            "version": "0.19.0",
+            "seen_at": "2026-11-29T22:01:50.269Z"
+          }
+        ],
+        "release_count": 30,
+        "first_seen_at": "2026-08-27T00:13:10.829Z",
+        "last_seen_sha": "6091cb262e0c",
+        "author": "Peter Soos",
+        "maintainer": "Peter Soos",
+        "sentence": "Reusable modular web configuration portal for ESP32 and ESP8266.",
+        "paragraph": "HTTP digest auth, a dynamic menu, a system Status page, and an Other page (OTA with firmware-marker validation, restart, backup, password change), plus a composition API (addPage / addJsonEndpoint / addPostHandler) for project-specific pages. Ships an optional, opt-in network-configuration module.",
+        "category": "Communication",
+        "architectures": [
+          "esp32",
+          "esp8266"
+        ],
+        "license": "MIT",
+        "depends": [
+          "ESP Async WebServer",
+          "Async TCP",
+          "ESP Async TCP",
+          "HttpDigestAuth"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/soosp/AsyncConfigPortal-0.19.0.zip",
+        "size": 232785,
+        "previous_version": "0.18.3",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-08-26T21:14:57Z"
+      },
+      "old_version": "0.18.3",
+      "new_version": "0.19.0"
+    },
+    {
+      "library": {
+        "repository_name": "hpwit/new-parser",
+        "repository_url": "https://github.com/hpwit/new-parser",
+        "name": "ESPLiveScript2",
+        "version": "2.2.2",
+        "version_history": [
+          {
+            "version": "2.0.0",
+            "seen_at": "2026-11-07T10:01:31.353Z"
+          },
+          {
+            "version": "2.1.1",
+            "seen_at": "2026-11-28T12:02:01.806Z"
+          },
+          {
+            "version": "2.2.0",
+            "seen_at": "2026-11-29T10:01:36.943Z"
+          },
+          {
+            "version": "2.2.1",
+            "seen_at": "2026-11-29T12:02:05.115Z"
+          },
+          {
+            "version": "2.2.2",
+            "seen_at": "2026-11-29T22:01:50.269Z"
+          }
+        ],
+        "release_count": 5,
+        "first_seen_at": "2026-11-07T10:01:31.353Z",
+        "last_seen_sha": "616539eb79a4",
+        "author": "Yves BAZIN",
+        "maintainer": "Yves BAZIN",
+        "sentence": "Compile C-like scripts to Xtensa machine code on the ESP32 itself, and run them.",
+        "paragraph": "Works on the Xtensa ESP32 chips: ESP32, ESP32-S2 and ESP32-S3 (with or without PSRAM). Scripts run on their own FreeRTOS tasks if you want (executeAsTask, scriptScheduler).",
+        "category": "Display",
+        "architectures": [
+          "esp32"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/hpwit/ESPLiveScript2-2.2.2.zip",
+        "size": 20992753,
+        "previous_version": "2.2.1",
+        "github_stars": 1,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-11-07T08:50:44Z"
+      },
+      "old_version": "2.2.1",
+      "new_version": "2.2.2"
+    },
+    {
+      "library": {
+        "repository_name": "soosp/GeigerMeasurement",
+        "repository_url": "https://github.com/soosp/GeigerMeasurement",
+        "name": "GeigerMeasurement",
+        "version": "1.2.0",
+        "version_history": [
+          {
+            "version": "1.0.2",
+            "seen_at": "2026-06-01T09:32:17Z"
+          },
+          {
+            "version": "1.0.3",
+            "seen_at": "2026-08-28T22:17:05.295Z"
+          },
+          {
+            "version": "1.1.0",
+            "seen_at": "2026-09-20T16:02:37.345Z"
+          },
+          {
+            "version": "1.1.1",
+            "seen_at": "2026-09-20T20:02:26.994Z"
+          },
+          {
+            "version": "1.1.2",
+            "seen_at": "2026-11-28T00:04:05.257Z"
+          },
+          {
+            "version": "1.2.0",
+            "seen_at": "2026-11-29T22:01:50.269Z"
+          }
+        ],
+        "release_count": 6,
+        "first_seen_at": "2026-06-01T09:32:17Z",
+        "last_seen_sha": "b99526cc3d5a",
+        "author": "Péter Soós",
+        "maintainer": "Péter Soós",
+        "sentence": "Geiger-Müller counter measurement library for ESP32 and ESP8266.",
+        "paragraph": "Implements the core measurement algorithms of the RadPro project (Gissio), adapted for the Arduino platform. Features five averaging modes, dead-time compensation, 95% confidence interval, in-situ dead-time measurement, live calibration, fault detection, and accumulated dose. Tube sensitivity data from Rad Lab simulations via RadPro v3.1.1.",
+        "category": "Sensors",
+        "architectures": [
+          "esp8266",
+          "esp32"
+        ],
+        "depends": [
+          "RunningStatistics"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/soosp/GeigerMeasurement-1.2.0.zip",
+        "size": 409724,
+        "previous_version": "1.1.2",
+        "github_stars": 1,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-06-01T08:43:07Z"
+      },
+      "old_version": "1.1.2",
+      "new_version": "1.2.0"
+    },
+    {
+      "library": {
+        "repository_name": "codewitch-honey-crisis/htcw_bits",
+        "repository_url": "https://github.com/codewitch-honey-crisis/htcw_bits",
+        "name": "htcw_bits",
+        "version": "1.4.6",
+        "version_history": [
+          {
+            "version": "1.0.16",
+            "seen_at": "2025-07-21T16:37:39Z"
+          },
+          {
+            "version": "1.0.17",
+            "seen_at": "2026-06-30T22:37:15.403Z"
+          },
+          {
+            "version": "1.0.18",
+            "seen_at": "2026-08-30T22:02:13.616Z"
+          },
+          {
+            "version": "1.4.6",
+            "seen_at": "2026-11-29T22:01:50.269Z"
+          }
+        ],
+        "release_count": 4,
+        "first_seen_at": "2025-07-21T16:37:39Z",
+        "last_seen_sha": "48cd45d17f3a",
+        "author": "honey the codewitch",
+        "maintainer": "honey the codewitch",
+        "sentence": "Provides advanced bit manipulation",
+        "paragraph": "Provides various helpers for doing bit manipulation",
+        "category": "Other",
+        "architectures": [
+          "*"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/codewitch-honey-crisis/htcw_bits-1.4.6.zip",
+        "size": 8617,
+        "previous_version": "1.0.18",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-02-01T01:21:46Z"
+      },
+      "old_version": "1.0.18",
+      "new_version": "1.4.6"
+    },
+    {
+      "library": {
+        "repository_name": "codewitch-honey-crisis/htcw_data",
+        "repository_url": "https://github.com/codewitch-honey-crisis/htcw_data",
+        "name": "htcw_data",
+        "version": "1.4.7",
+        "version_history": [
+          {
+            "version": "1.4.4",
+            "seen_at": "2025-07-21T16:37:40Z"
+          },
+          {
+            "version": "1.4.5",
+            "seen_at": "2026-06-30T22:37:15.403Z"
+          },
+          {
+            "version": "1.4.6",
+            "seen_at": "2026-08-31T02:04:26.523Z"
+          },
+          {
+            "version": "1.4.7",
+            "seen_at": "2026-11-29T22:01:50.269Z"
+          }
+        ],
+        "release_count": 4,
+        "first_seen_at": "2025-07-21T16:37:40Z",
+        "last_seen_sha": "993714f0a9a1",
+        "author": "honey the codewitch",
+        "maintainer": "honey the codewitch",
+        "sentence": "Provides STL free containers",
+        "paragraph": "Provides simple containers",
+        "category": "Data Processing",
+        "architectures": [
+          "*"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/codewitch-honey-crisis/htcw_data-1.4.7.zip",
+        "size": 8992,
+        "previous_version": "1.4.6",
+        "github_stars": 1,
+        "github_forks": 1,
+        "github_language": "C++",
+        "github_updated_at": "2026-02-01T01:23:50Z"
+      },
+      "old_version": "1.4.6",
+      "new_version": "1.4.7"
+    },
+    {
+      "library": {
+        "repository_name": "codewitch-honey-crisis/gfx",
+        "repository_url": "https://github.com/codewitch-honey-crisis/gfx",
+        "name": "htcw_gfx",
+        "version": "2.11.3",
+        "version_history": [
+          {
+            "version": "2.2.17",
+            "seen_at": "2026-04-18T08:09:23Z"
+          },
+          {
+            "version": "2.3.1",
+            "seen_at": "2026-07-11T04:07:11.266Z"
+          },
+          {
+            "version": "2.3.3",
+            "seen_at": "2026-07-16T12:28:21.727Z"
+          },
+          {
+            "version": "2.4.0",
+            "seen_at": "2026-07-21T00:20:47.426Z"
+          },
+          {
+            "version": "2.4.1",
+            "seen_at": "2026-07-21T02:59:47.173Z"
+          },
+          {
+            "version": "2.4.2",
+            "seen_at": "2026-07-22T00:19:01.539Z"
+          },
+          {
+            "version": "2.4.4",
+            "seen_at": "2026-07-22T02:59:53.885Z"
+          },
+          {
+            "version": "2.4.5",
+            "seen_at": "2026-07-22T16:28:03.808Z"
+          },
+          {
+            "version": "2.4.6",
+            "seen_at": "2026-07-23T20:21:35.524Z"
+          },
+          {
+            "version": "2.4.8",
+            "seen_at": "2026-07-23T22:19:08.578Z"
+          },
+          {
+            "version": "2.4.9",
+            "seen_at": "2026-07-24T00:19:26.003Z"
+          },
+          {
+            "version": "2.5.0",
+            "seen_at": "2026-07-24T16:30:04.549Z"
+          },
+          {
+            "version": "2.5.1",
+            "seen_at": "2026-07-24T20:27:43.049Z"
+          },
+          {
+            "version": "2.6.0",
+            "seen_at": "2026-07-25T20:17:34.292Z"
+          },
+          {
+            "version": "2.6.1",
+            "seen_at": "2026-07-26T16:18:48.534Z"
+          },
+          {
+            "version": "2.6.3",
+            "seen_at": "2026-07-26T22:17:47.285Z"
+          },
+          {
+            "version": "2.6.4",
+            "seen_at": "2026-07-29T20:19:45.338Z"
+          },
+          {
+            "version": "2.7.0",
+            "seen_at": "2026-08-08T10:07:17.549Z"
+          },
+          {
+            "version": "2.8.1",
+            "seen_at": "2026-08-08T16:05:34.268Z"
+          },
+          {
+            "version": "2.8.2",
+            "seen_at": "2026-08-09T04:25:53.076Z"
+          },
+          {
+            "version": "2.9.2",
+            "seen_at": "2026-08-31T02:04:26.523Z"
+          },
+          {
+            "version": "2.9.4",
+            "seen_at": "2026-10-05T18:03:44.750Z"
+          },
+          {
+            "version": "2.10.0",
+            "seen_at": "2026-10-06T22:02:46.465Z"
+          },
+          {
+            "version": "2.10.1",
+            "seen_at": "2026-11-08T10:01:42.022Z"
+          },
+          {
+            "version": "2.10.2",
+            "seen_at": "2026-11-08T16:01:27.502Z"
+          },
+          {
+            "version": "2.11.0",
+            "seen_at": "2026-11-10T22:01:59.505Z"
+          },
+          {
+            "version": "2.11.1",
+            "seen_at": "2026-11-12T16:01:42.931Z"
+          },
+          {
+            "version": "2.11.2",
+            "seen_at": "2026-11-14T18:01:25.863Z"
+          },
+          {
+            "version": "2.11.3",
+            "seen_at": "2026-11-29T22:01:50.269Z"
+          }
+        ],
+        "release_count": 29,
+        "first_seen_at": "2026-04-18T08:09:23Z",
+        "last_seen_sha": "09133a9f78cf",
+        "author": "honey the codewitch",
+        "maintainer": "honey the codewitch",
+        "sentence": "Provides cross platform graphics",
+        "paragraph": "Provides cross platform graphics functionality",
+        "category": "Display",
+        "architectures": [
+          "*"
+        ],
+        "depends": [
+          "htcw_data",
+          "htcw_ml"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/codewitch-honey-crisis/htcw_gfx-2.11.3.zip",
+        "size": 931170,
+        "previous_version": "2.11.2",
+        "github_stars": 140,
+        "github_forks": 9,
+        "github_language": "C++",
+        "github_updated_at": "2026-06-05T04:00:50Z"
+      },
+      "old_version": "2.11.2",
+      "new_version": "2.11.3"
+    },
+    {
+      "library": {
+        "repository_name": "vovagorodok/ArrayUtils",
+        "repository_url": "https://github.com/vovagorodok/ArrayUtils",
+        "name": "vovagorodok_ArrayUtils",
+        "version": "1.3.13",
+        "version_history": [
+          {
+            "version": "1.3.9",
+            "seen_at": "2026-01-02T07:37:15Z"
+          },
+          {
+            "version": "1.3.10",
+            "seen_at": "2026-06-30T22:37:15.403Z"
+          },
+          {
+            "version": "1.3.12",
+            "seen_at": "2026-11-20T22:01:35.833Z"
+          },
+          {
+            "version": "1.3.13",
+            "seen_at": "2026-11-29T22:01:50.269Z"
+          }
+        ],
+        "release_count": 4,
+        "first_seen_at": "2026-01-02T07:37:15Z",
+        "last_seen_sha": "158749ca76b3",
+        "author": "vovagorodok",
+        "maintainer": "vovagorodok <vovagorodok2@gmail.com>",
+        "sentence": "Helps to create complex arrays and maps as arrays of pairs",
+        "paragraph": "Helps to create complex arrays and maps as arrays of pairs",
+        "category": "Uncategorized",
+        "architectures": [
+          "*"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/vovagorodok/vovagorodok_ArrayUtils-1.3.13.zip",
+        "size": 83425,
+        "previous_version": "1.3.12",
+        "github_stars": 4,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-05-30T23:55:34Z"
+      },
+      "old_version": "1.3.12",
+      "new_version": "1.3.13"
+    }
+  ],
   "removed_libraries": []
 }

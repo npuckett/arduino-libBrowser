@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-11-29T19:01:17.464Z",
-  "total_libraries": 10528,
-  "index_etag": "W/\"c2f433b61b523ab3de3df742ef83c082\"",
-  "index_last_modified": "Sun, 29 Nov 2026 19:00:21 GMT",
+  "enhanced_at": "2026-11-29T20:01:54.685Z",
+  "total_libraries": 10529,
+  "index_etag": "W/\"aeb6f852fc6c40caf962b8d872fb7f71\"",
+  "index_last_modified": "Sun, 29 Nov 2026 20:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -111087,6 +111087,35 @@
       "github_forks": 14,
       "github_language": "C++",
       "github_updated_at": "2026-06-25T00:21:24Z"
+    },
+    {
+      "repository_name": "dhruvkotian/esp32s3-llm-runtime",
+      "repository_url": "https://github.com/dhruvkotian/esp32s3-llm-runtime",
+      "name": "ESP32-S3 LLM Runtime",
+      "version": "0.6.1",
+      "version_history": [
+        {
+          "version": "0.6.1",
+          "seen_at": "2026-11-29T20:01:53.257Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-11-29T20:01:53.257Z",
+      "last_seen_sha": "c2e0f2d4d4e8",
+      "author": "Dhruv Kotian",
+      "maintainer": "Dhruv Kotian",
+      "sentence": "Model-driven int8 transformer runtime for the ESP32-S3.",
+      "paragraph": "Loads .m8 models and MOE1 sidecars from SD, generates greedy tokens, and reports memory and timing. A single-worker serving layer adds streaming, cancellation, timeouts and a bounded queue. The Layer 1 engine is the validated research implementation; Layer 2 is a small Arduino adapter.",
+      "category": "Data Processing",
+      "architectures": [
+        "esp32"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/dhruvkotian/ESP32_S3_LLM_Runtime-0.6.1.zip",
+      "size": 799443,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C",
+      "github_updated_at": "2026-11-29T18:24:07Z"
     },
     {
       "repository_name": "Merger-Zero/ESP32-SC-Inference",
@@ -224856,7 +224885,7 @@
       "repository_name": "dhruvkotian/ParoClaw",
       "repository_url": "https://github.com/dhruvkotian/ParoClaw",
       "name": "ParoClaw",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "version_history": [
         {
           "version": "0.2.1",
@@ -224865,11 +224894,15 @@
         {
           "version": "0.3.0",
           "seen_at": "2026-11-22T14:01:41.421Z"
+        },
+        {
+          "version": "0.3.1",
+          "seen_at": "2026-11-29T20:01:53.257Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-11-02T06:03:35.736Z",
-      "last_seen_sha": "a085b67ae535",
+      "last_seen_sha": "5df4ccfcf480",
       "author": "Dhruv Kotian",
       "maintainer": "Dhruv Kotian",
       "sentence": "An ESP32-S3 local AI agent with Ollama tool calling and persistent memory.",
@@ -224882,9 +224915,9 @@
         "ArduinoJson",
         "Adafruit NeoPixel"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/dhruvkotian/ParoClaw-0.3.0.zip",
-      "size": 163800,
-      "previous_version": "0.2.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/dhruvkotian/ParoClaw-0.3.1.zip",
+      "size": 168221,
+      "previous_version": "0.3.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -346705,7 +346738,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 160,
-    "with_github_metadata": 10323,
+    "with_github_metadata": 10324,
     "total_dependencies": 5764
   }
 }

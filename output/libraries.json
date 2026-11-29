@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-11-29T17:01:25.558Z",
+  "enhanced_at": "2026-11-29T18:01:50.426Z",
   "total_libraries": 10528,
-  "index_etag": "W/\"931174c1e43751672f23116dd45a078a\"",
-  "index_last_modified": "Sun, 29 Nov 2026 17:00:18 GMT",
+  "index_etag": "W/\"c2f433b61b523ab3de3df742ef83c082\"",
+  "index_last_modified": "Sun, 29 Nov 2026 18:00:18 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -228189,7 +228189,7 @@
       "repository_name": "tuhde/Periph-Arduino",
       "repository_url": "https://github.com/tuhde/Periph-Arduino",
       "name": "Periph",
-      "version": "1.6.0",
+      "version": "1.6.1",
       "version_history": [
         {
           "version": "1.2.1",
@@ -228230,11 +228230,15 @@
         {
           "version": "1.6.0",
           "seen_at": "2026-11-27T14:01:37.943Z"
+        },
+        {
+          "version": "1.6.1",
+          "seen_at": "2026-11-29T18:01:50.307Z"
         }
       ],
-      "release_count": 10,
+      "release_count": 11,
       "first_seen_at": "2026-09-25T00:07:26.392Z",
-      "last_seen_sha": "324a58b76829",
+      "last_seen_sha": "a29f680829f0",
       "author": "Till Uhde",
       "maintainer": "Till Uhde <till@uhde.com>",
       "sentence": "Peripheral chip drivers for Arduino (I2C/SPI).",
@@ -228243,9 +228247,9 @@
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/tuhde/Periph-1.6.0.zip",
-      "size": 1824143,
-      "previous_version": "1.5.4",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/tuhde/Periph-1.6.1.zip",
+      "size": 1962651,
+      "previous_version": "1.6.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -241805,7 +241809,7 @@
       "repository_name": "pulsecoreengineering/pulseHSM",
       "repository_url": "https://github.com/pulsecoreengineering/pulseHSM",
       "name": "PulseHSM",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "version_history": [
         {
           "version": "1.2.0",
@@ -241818,11 +241822,15 @@
         {
           "version": "2.0.0",
           "seen_at": "2026-09-16T16:03:40.707Z"
+        },
+        {
+          "version": "2.0.1",
+          "seen_at": "2026-11-29T18:01:50.307Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-09-10T00:06:36.690Z",
-      "last_seen_sha": "19688c388b9c",
+      "last_seen_sha": "58d50e20ca51",
       "author": "Alex Gabriel Malisa",
       "maintainer": "Alex Gabriel Malisa <alex.malisa@pulsecoreengineering.com>",
       "sentence": "Tiny hierarchical state machine for embedded systems — no heap, no dynamic allocation.",
@@ -241831,9 +241839,9 @@
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/pulsecoreengineering/PulseHSM-2.0.0.zip",
-      "size": 84637,
-      "previous_version": "1.2.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/pulsecoreengineering/PulseHSM-2.0.1.zip",
+      "size": 85461,
+      "previous_version": "2.0.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -310616,7 +310624,7 @@
       "repository_name": "luni64/TeensyStep",
       "repository_url": "https://github.com/luni64/TeensyStep",
       "name": "TeensyStep",
-      "version": "3.0.0-beta.1",
+      "version": "3.0.1",
       "version_history": [
         {
           "version": "2.3.4",
@@ -310625,22 +310633,26 @@
         {
           "version": "3.0.0-beta.1",
           "seen_at": "2026-11-18T22:02:13.797Z"
+        },
+        {
+          "version": "3.0.1",
+          "seen_at": "2026-11-29T18:01:50.307Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-05-28T08:44:02Z",
-      "last_seen_sha": "3840c013ae37",
+      "last_seen_sha": "5dca8b7884e7",
       "author": "luni64",
       "maintainer": "luni64",
       "sentence": "Stepper motor library for PJRC Teensy boards (Teensy 4.0, 4.1, MicroMod, 3.5, 3.6), for drivers with STEP and DIR inputs.",
-      "paragraph": "Version 3 (beta, the interface can still change in details). Step rates up to 300000 steps/s, up to 16 motors or synchronized groups of motors at the same time, changes of target, speed and acceleration during a move. Sketches written for version 2 still compile. Teensy 3.0 to 3.2, LC and STM32 are not supported by version 3; use version 2.3.4 on these boards.",
+      "paragraph": "Step rates up to 300000 steps/s, up to 16 motors or synchronized groups of motors at the same time, changes of target, speed and acceleration during a move. Sketches written for version 2 still compile. Teensy 3.0 to 3.2, LC and STM32 are not supported by version 3; use version 2.3.4 on these boards.",
       "category": "Device Control",
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/luni64/TeensyStep-3.0.0-beta.1.zip",
-      "size": 392219,
-      "previous_version": "2.3.4",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/luni64/TeensyStep-3.0.1.zip",
+      "size": 1221573,
+      "previous_version": "3.0.0-beta.1",
       "github_stars": 295,
       "github_forks": 63,
       "github_language": "C++",

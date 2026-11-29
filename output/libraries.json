@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-11-29T13:01:43.329Z",
-  "total_libraries": 10527,
-  "index_etag": "W/\"0ba349fa6ece00fb9a7e0f9cb904e000\"",
-  "index_last_modified": "Sun, 29 Nov 2026 13:00:18 GMT",
+  "enhanced_at": "2026-11-29T14:01:43.681Z",
+  "total_libraries": 10528,
+  "index_etag": "W/\"bd46bea7afd1e53d854978627211a66a\"",
+  "index_last_modified": "Sun, 29 Nov 2026 14:00:18 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -108894,7 +108894,7 @@
       "repository_name": "JorgeGBeltre/ESP32_MQTTv5",
       "repository_url": "https://github.com/JorgeGBeltre/ESP32_MQTTv5",
       "name": "ESP32_MQTTv5",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "version_history": [
         {
           "version": "1.0.3",
@@ -108919,11 +108919,15 @@
         {
           "version": "1.0.8",
           "seen_at": "2026-11-28T00:04:05.257Z"
+        },
+        {
+          "version": "1.0.9",
+          "seen_at": "2026-11-29T14:01:42.189Z"
         }
       ],
-      "release_count": 6,
+      "release_count": 7,
       "first_seen_at": "2026-06-25T08:46:28Z",
-      "last_seen_sha": "1161bbdfb8a9",
+      "last_seen_sha": "5ba3200f1b35",
       "author": "Jorge Gaspar Beltre Rivera",
       "maintainer": "Jorge Gaspar Beltre Rivera",
       "sentence": "MQTT 5.0 client library for ESP32",
@@ -108939,9 +108943,9 @@
       "depends": [
         "ArduinoJson"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/JorgeGBeltre/ESP32_MQTTv5-1.0.8.zip",
-      "size": 29148,
-      "previous_version": "1.0.7",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/JorgeGBeltre/ESP32_MQTTv5-1.0.9.zip",
+      "size": 29309,
+      "previous_version": "1.0.8",
       "github_stars": 3,
       "github_forks": 0,
       "github_language": "C++",
@@ -119432,16 +119436,20 @@
       "repository_name": "4project-co-il/EBF",
       "repository_url": "https://github.com/4project-co-il/EBF",
       "name": "EventBasedFramework",
-      "version": "0.3.2",
+      "version": "0.4.0",
       "version_history": [
         {
           "version": "0.3.2",
           "seen_at": "2025-11-17T07:43:51Z"
+        },
+        {
+          "version": "0.4.0",
+          "seen_at": "2026-11-29T14:01:42.189Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2025-11-17T07:43:51Z",
-      "last_seen_sha": "b16ac70555a5",
+      "last_seen_sha": "c417925a4b7d",
       "author": "4Project",
       "maintainer": "4Project <info@4project.co.il>",
       "sentence": "EBF - Event Based Framework for Arduino",
@@ -119450,14 +119458,16 @@
       "architectures": [
         "*"
       ],
-      "github_stars": 1,
-      "github_forks": 0,
-      "github_language": "C++",
-      "github_updated_at": "2025-11-16T15:58:31Z",
       "depends": [
         "Servo"
       ],
-      "download_url": "https://github.com/4project-co-il/EBF"
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/4project-co-il/EventBasedFramework-0.4.0.zip",
+      "size": 389575,
+      "previous_version": "0.3.2",
+      "github_stars": 1,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2025-11-16T15:58:31Z"
     },
     {
       "repository_name": "Stutchbury/EventButton",
@@ -201736,6 +201746,35 @@
       "download_url": "https://github.com/rahulstva/Motor_RS"
     },
     {
+      "repository_name": "Hsabit/MOTOR_TB6612FNG",
+      "repository_url": "https://github.com/Hsabit/MOTOR_TB6612FNG",
+      "name": "MOTOR_TB6612FNG",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-11-29T14:01:42.189Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-11-29T14:01:42.189Z",
+      "last_seen_sha": "aed7bb1db5f4",
+      "author": "federicomaniglio, Hsabit <hsabit2712@gmail.com>",
+      "maintainer": "Hsabit <hsabit2712@gmail.com>",
+      "sentence": "An Arduino library for controlling DC motors using the TB6612FNG driver.",
+      "paragraph": "A fork of the TB6612FNG motor driver library supporting cross-platform microcontrollers including ESP32 Core v3+ and standard Arduino boards.",
+      "category": "Device Control",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Hsabit/MOTOR_TB6612FNG-1.0.0.zip",
+      "size": 15222,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-11-28T18:17:44Z"
+    },
+    {
       "repository_name": "microbotsio/MotorCell",
       "repository_url": "https://github.com/microbotsio/MotorCell",
       "name": "MotorCell",
@@ -203875,7 +203914,7 @@
       "repository_name": "JorgeGBeltre/MQTTOTA",
       "repository_url": "https://github.com/JorgeGBeltre/MQTTOTA",
       "name": "MQTTOTA",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "version_history": [
         {
           "version": "1.2.0",
@@ -203884,11 +203923,15 @@
         {
           "version": "1.2.1",
           "seen_at": "2026-11-28T00:04:05.257Z"
+        },
+        {
+          "version": "1.2.2",
+          "seen_at": "2026-11-29T14:01:42.189Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-06-10T08:59:15Z",
-      "last_seen_sha": "771420d8e3d2",
+      "last_seen_sha": "08351c1cb497",
       "author": "Jorge Gaspar Beltre Rivera",
       "maintainer": "Jorge Gaspar Beltre Rivera",
       "sentence": "Secure OTA firmware updates via MQTT/MQTTS for ESP32 with real SHA-256, HMAC-SHA256, ECDSA-SHA256, and non-blocking restart.",
@@ -203904,9 +203947,9 @@
       "depends": [
         "ArduinoJson"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/JorgeGBeltre/MQTTOTA-1.2.1.zip",
-      "size": 31470,
-      "previous_version": "1.2.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/JorgeGBeltre/MQTTOTA-1.2.2.zip",
+      "size": 32174,
+      "previous_version": "1.2.1",
       "github_stars": 1,
       "github_forks": 0,
       "github_language": "C++",
@@ -203916,7 +203959,7 @@
       "repository_name": "JorgeGBeltre/MQTTOTAv5",
       "repository_url": "https://github.com/JorgeGBeltre/MQTTOTAv5",
       "name": "MQTTOTAv5",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "version_history": [
         {
           "version": "1.0.2",
@@ -203929,11 +203972,15 @@
         {
           "version": "1.0.4",
           "seen_at": "2026-11-28T00:04:05.257Z"
+        },
+        {
+          "version": "1.0.5",
+          "seen_at": "2026-11-29T14:01:42.189Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-06-03T09:17:19Z",
-      "last_seen_sha": "b12fb949f9c7",
+      "last_seen_sha": "e2d0c040ab8c",
       "author": "Jorge Gaspar Beltre Rivera",
       "maintainer": "Jorge Gaspar Beltre Rivera",
       "sentence": "Secure OTA firmware updates for ESP32 over MQTT v5.0 with SHA-256, HMAC, and chunked transfer.",
@@ -203950,9 +203997,9 @@
         "ESP32_MQTTv5",
         "ArduinoJson"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/JorgeGBeltre/MQTTOTAv5-1.0.4.zip",
-      "size": 26670,
-      "previous_version": "1.0.3",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/JorgeGBeltre/MQTTOTAv5-1.0.5.zip",
+      "size": 27024,
+      "previous_version": "1.0.4",
       "github_stars": 3,
       "github_forks": 0,
       "github_language": "C++",
@@ -346630,7 +346677,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 160,
-    "with_github_metadata": 10322,
+    "with_github_metadata": 10323,
     "total_dependencies": 5764
   }
 }

@@ -1,6 +1,216 @@
 {
-  "since": "2026-11-29T09:01:42.407Z",
+  "since": "2026-11-29T10:01:36.943Z",
   "new_libraries": [],
-  "updated_libraries": [],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "hpwit/new-parser",
+        "repository_url": "https://github.com/hpwit/new-parser",
+        "name": "ESPLiveScript2",
+        "version": "2.2.0",
+        "version_history": [
+          {
+            "version": "2.0.0",
+            "seen_at": "2026-11-07T10:01:31.353Z"
+          },
+          {
+            "version": "2.1.1",
+            "seen_at": "2026-11-28T12:02:01.806Z"
+          },
+          {
+            "version": "2.2.0",
+            "seen_at": "2026-11-29T10:01:36.943Z"
+          }
+        ],
+        "release_count": 3,
+        "first_seen_at": "2026-11-07T10:01:31.353Z",
+        "last_seen_sha": "5a78441024a1",
+        "author": "Yves BAZIN",
+        "maintainer": "Yves BAZIN",
+        "sentence": "Compile C-like scripts to Xtensa machine code on the ESP32 itself, and run them.",
+        "paragraph": "Works on the Xtensa ESP32 chips: ESP32, ESP32-S2 and ESP32-S3 (with or without PSRAM). Scripts run on their own FreeRTOS tasks if you want (executeAsTask, scriptScheduler).",
+        "category": "Display",
+        "architectures": [
+          "esp32"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/hpwit/ESPLiveScript2-2.2.0.zip",
+        "size": 20983870,
+        "previous_version": "2.1.1",
+        "github_stars": 1,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-11-07T08:50:44Z"
+      },
+      "old_version": "2.1.1",
+      "new_version": "2.2.0"
+    },
+    {
+      "library": {
+        "repository_name": "steamicc/MCP23009E",
+        "repository_url": "https://github.com/steamicc/MCP23009E",
+        "name": "MCP23009E",
+        "version": "1.0.2",
+        "version_history": [
+          {
+            "version": "1.0.1",
+            "seen_at": "2026-01-02T20:53:46Z"
+          },
+          {
+            "version": "1.0.2",
+            "seen_at": "2026-11-29T10:01:36.943Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-01-02T20:53:46Z",
+        "last_seen_sha": "db8c5802bac3",
+        "author": "Sébastien NEDJAR (sebastien.nedjar@univ-amu.fr)",
+        "maintainer": "Sébastien NEDJAR (sebastien.nedjar@univ-amu.fr)",
+        "sentence": "Arduino library for MCP23009E I/O Expander",
+        "paragraph": "Complete library for controlling the MCP23009E I/O expander with GPIO configuration, interrupts, and Pin-compatible API. Includes support for active-low configurations (LEDs).",
+        "category": "Device Control",
+        "architectures": [
+          "*"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/MCP23009E-1.0.2.zip",
+        "size": 39059,
+        "previous_version": "1.0.1",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-03-28T16:09:17Z"
+      },
+      "old_version": "1.0.1",
+      "new_version": "1.0.2"
+    },
+    {
+      "library": {
+        "repository_name": "steamicc/arduino-steami",
+        "repository_url": "https://github.com/steamicc/arduino-steami",
+        "name": "STeaMi",
+        "version": "0.50.0",
+        "version_history": [
+          {
+            "version": "0.26.0",
+            "seen_at": "2026-11-24T16:01:44.587Z"
+          },
+          {
+            "version": "0.26.1",
+            "seen_at": "2026-11-24T18:01:47.502Z"
+          },
+          {
+            "version": "0.28.0",
+            "seen_at": "2026-11-24T22:01:43.272Z"
+          },
+          {
+            "version": "0.30.0",
+            "seen_at": "2026-11-25T00:04:18.967Z"
+          },
+          {
+            "version": "0.31.0",
+            "seen_at": "2026-11-25T12:03:04.397Z"
+          },
+          {
+            "version": "0.32.0",
+            "seen_at": "2026-11-25T14:01:49.503Z"
+          },
+          {
+            "version": "0.34.0",
+            "seen_at": "2026-11-25T18:01:43.813Z"
+          },
+          {
+            "version": "0.36.0",
+            "seen_at": "2026-11-26T06:03:09.865Z"
+          },
+          {
+            "version": "0.36.2",
+            "seen_at": "2026-11-26T08:01:57.399Z"
+          },
+          {
+            "version": "0.37.0",
+            "seen_at": "2026-11-26T10:01:31.462Z"
+          },
+          {
+            "version": "0.38.0",
+            "seen_at": "2026-11-26T16:01:37.350Z"
+          },
+          {
+            "version": "0.39.0",
+            "seen_at": "2026-11-26T18:01:47.875Z"
+          },
+          {
+            "version": "0.39.1",
+            "seen_at": "2026-11-27T06:03:18.909Z"
+          },
+          {
+            "version": "0.40.0",
+            "seen_at": "2026-11-27T12:03:11.693Z"
+          },
+          {
+            "version": "0.41.0",
+            "seen_at": "2026-11-27T18:01:49.125Z"
+          },
+          {
+            "version": "0.44.0",
+            "seen_at": "2026-11-28T08:01:40.302Z"
+          },
+          {
+            "version": "0.46.0",
+            "seen_at": "2026-11-28T10:01:36.452Z"
+          },
+          {
+            "version": "0.46.1",
+            "seen_at": "2026-11-28T12:02:01.806Z"
+          },
+          {
+            "version": "0.46.5",
+            "seen_at": "2026-11-28T16:01:37.039Z"
+          },
+          {
+            "version": "0.46.7",
+            "seen_at": "2026-11-28T18:01:31.846Z"
+          },
+          {
+            "version": "0.47.0",
+            "seen_at": "2026-11-28T20:01:14.646Z"
+          },
+          {
+            "version": "0.47.1",
+            "seen_at": "2026-11-29T00:04:54.753Z"
+          },
+          {
+            "version": "0.48.1",
+            "seen_at": "2026-11-29T08:01:52.454Z"
+          },
+          {
+            "version": "0.50.0",
+            "seen_at": "2026-11-29T10:01:36.943Z"
+          }
+        ],
+        "release_count": 24,
+        "first_seen_at": "2026-11-24T16:01:44.587Z",
+        "last_seen_sha": "e2f1b5325b09",
+        "author": "STeaMi contributors",
+        "maintainer": "STeaMi contributors",
+        "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+        "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+        "category": "Sensors",
+        "architectures": [
+          "stm32"
+        ],
+        "depends": [
+          "STM32duinoBLE"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.50.0.zip",
+        "size": 425093,
+        "previous_version": "0.48.1",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-11-24T13:14:31Z"
+      },
+      "old_version": "0.48.1",
+      "new_version": "0.50.0"
+    }
+  ],
   "removed_libraries": []
 }

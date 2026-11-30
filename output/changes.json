@@ -1,6 +1,74 @@
 {
-  "since": "2026-11-30T21:01:41.703Z",
-  "new_libraries": [],
-  "updated_libraries": [],
+  "since": "2026-11-30T22:01:50.214Z",
+  "new_libraries": [
+    {
+      "repository_name": "wmacevoy/ACZCPWM",
+      "repository_url": "https://github.com/wmacevoy/ACZCPWM",
+      "name": "ACZCPWM",
+      "version": "1.0.1",
+      "version_history": [
+        {
+          "version": "1.0.1",
+          "seen_at": "2026-11-30T22:01:50.214Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-11-30T22:01:50.214Z",
+      "last_seen_sha": "82eec91cc8dd",
+      "author": "Warren MacEvoy",
+      "maintainer": "Warren MacEvoy",
+      "sentence": "AC zero-cross solid state relay controller.",
+      "paragraph": "ACZCPWM can precisely control a zero-cross solid state relay, which will only turn on or off when the AC signal crosses zero.  It is NOT suitable for non-zero-cross relay.",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "avr"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/wmacevoy/ACZCPWM-1.0.1.zip",
+      "size": 16390,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2025-11-03T19:14:20Z"
+    }
+  ],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "BlueAndi/vscp-arduino",
+        "repository_url": "https://github.com/BlueAndi/vscp-arduino",
+        "name": "VSCP",
+        "version": "2.4.0",
+        "version_history": [
+          {
+            "version": "2.3.0",
+            "seen_at": "2025-07-21T16:09:45Z"
+          },
+          {
+            "version": "2.4.0",
+            "seen_at": "2026-11-30T22:01:50.214Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2025-07-21T16:09:45Z",
+        "last_seen_sha": "1e6b0e968ad0",
+        "author": "Andreas Merkle",
+        "maintainer": "Andreas Merkle <vscp@blue-andi.de>",
+        "sentence": "Very Simple Control Protocol L1 framework for all Arduino boards.",
+        "category": "Communication",
+        "architectures": [
+          "*"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/BlueAndi/VSCP-2.4.0.zip",
+        "size": 561409,
+        "previous_version": "2.3.0",
+        "github_stars": 14,
+        "github_forks": 10,
+        "github_language": "C",
+        "github_updated_at": "2026-03-25T09:07:55Z"
+      },
+      "old_version": "2.3.0",
+      "new_version": "2.4.0"
+    }
+  ],
   "removed_libraries": []
 }

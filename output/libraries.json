@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-11-30T07:04:31.535Z",
-  "total_libraries": 10531,
-  "index_etag": "W/\"1a74e64eeb39bf335af87b9afeb28ed4\"",
-  "index_last_modified": "Mon, 30 Nov 2026 07:00:18 GMT",
+  "enhanced_at": "2026-11-30T08:03:08.843Z",
+  "total_libraries": 10532,
+  "index_etag": "W/\"6b75e314874b0a2eadc5214ed2c60016\"",
+  "index_last_modified": "Mon, 30 Nov 2026 08:00:18 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -50344,6 +50344,38 @@
       "github_forks": 0,
       "github_language": "C++",
       "github_updated_at": "2022-08-14T06:27:47Z"
+    },
+    {
+      "repository_name": "tinyalg/BleKbdHost-Arduino",
+      "repository_url": "https://github.com/tinyalg/BleKbdHost-Arduino",
+      "name": "BleKbdHost",
+      "version": "0.1.1",
+      "version_history": [
+        {
+          "version": "0.1.1",
+          "seen_at": "2026-11-30T08:03:07.220Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-11-30T08:03:07.220Z",
+      "last_seen_sha": "c88428a97cdc",
+      "author": "lwgena",
+      "maintainer": "lwgena",
+      "sentence": "Non-blocking BLE HID Keyboard Host (HOGP) library for ESP32 using NimBLE-Arduino.",
+      "paragraph": "Turns an ESP32 or M5Stack into a central BLE keyboard receiver with FreeRTOS background scanning, NVS device name caching, and runtime US/JIS keymap switching.",
+      "category": "Device Control",
+      "architectures": [
+        "esp32"
+      ],
+      "depends": [
+        "NimBLE-Arduino"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/tinyalg/BleKbdHost-0.1.1.zip",
+      "size": 21191,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-11-30T04:51:24Z"
     },
     {
       "repository_name": "timhendriks93/blender-servo-animation-arduino",
@@ -123275,7 +123307,7 @@
       "repository_name": "marcmerlin/FastLED_NeoMatrix",
       "repository_url": "https://github.com/marcmerlin/FastLED_NeoMatrix",
       "name": "FastLED NeoMatrix",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "version_history": [
         {
           "version": "1.2",
@@ -123284,11 +123316,15 @@
         {
           "version": "1.1.0",
           "seen_at": "2026-06-30T22:37:15.403Z"
+        },
+        {
+          "version": "1.2.0",
+          "seen_at": "2026-11-30T08:03:07.220Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-06-20T08:34:56Z",
-      "last_seen_sha": "fb771c9d625d",
+      "last_seen_sha": "87eeee47b77f",
       "author": "Marc Merlin",
       "maintainer": "Marc MERLIN <marc_soft@merlins.org>",
       "sentence": "Adafruit_GFX and FastLED compatible library for NeoPixel grids",
@@ -123300,9 +123336,9 @@
       "depends": [
         "Framebuffer GFX"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/marcmerlin/FastLED_NeoMatrix-1.1.0.zip",
-      "size": 260091,
-      "previous_version": "1.2",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/marcmerlin/FastLED_NeoMatrix-1.2.0.zip",
+      "size": 260479,
+      "previous_version": "1.1.0",
       "github_stars": 213,
       "github_forks": 46,
       "github_language": "C++",
@@ -128673,7 +128709,7 @@
       "repository_name": "deftio/fr_math",
       "repository_url": "https://github.com/deftio/fr_math",
       "name": "FR_Math",
-      "version": "2.0.12",
+      "version": "2.0.13",
       "version_history": [
         {
           "version": "2.0.8",
@@ -128694,11 +128730,15 @@
         {
           "version": "2.0.12",
           "seen_at": "2026-11-24T08:02:04.545Z"
+        },
+        {
+          "version": "2.0.13",
+          "seen_at": "2026-11-30T08:03:07.220Z"
         }
       ],
-      "release_count": 5,
+      "release_count": 6,
       "first_seen_at": "2026-06-03T09:17:29Z",
-      "last_seen_sha": "0fe65d1aef76",
+      "last_seen_sha": "5ff1c5415acc",
       "author": "M. A. Chatterjee <deftio@deftio.com>",
       "maintainer": "M. A. Chatterjee <deftio@deftio.com>",
       "sentence": "Compact fixed-point math library for embedded systems. 4KB flash, zero dependencies, any radix.",
@@ -128707,9 +128747,9 @@
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/deftio/FR_Math-2.0.12.zip",
-      "size": 707822,
-      "previous_version": "2.0.11",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/deftio/FR_Math-2.0.13.zip",
+      "size": 737001,
+      "previous_version": "2.0.12",
       "github_stars": 36,
       "github_forks": 5,
       "github_language": "C++",
@@ -154880,7 +154920,7 @@
       "repository_name": "iotfiy-solutions/Gateway_Library",
       "repository_url": "https://github.com/iotfiy-solutions/Gateway_Library",
       "name": "IOTFIY",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "version_history": [
         {
           "version": "1.0.0",
@@ -154897,11 +154937,15 @@
         {
           "version": "1.0.3",
           "seen_at": "2026-11-16T14:10:15.990Z"
+        },
+        {
+          "version": "1.0.4",
+          "seen_at": "2026-11-30T08:03:07.220Z"
         }
       ],
-      "release_count": 4,
+      "release_count": 5,
       "first_seen_at": "2026-10-13T18:03:42.746Z",
-      "last_seen_sha": "6e7ed9a44db0",
+      "last_seen_sha": "b1c8490eee9b",
       "author": "Iotfiy Solutions",
       "maintainer": "iotfiy.solution@gmail.com",
       "sentence": "A library for IoT device connectivity using MQTT.",
@@ -154915,9 +154959,9 @@
         "PubSubClient",
         "ArduinoJson"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/iotfiy-solutions/IOTFIY-1.0.3.zip",
-      "size": 25940,
-      "previous_version": "1.0.2",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/iotfiy-solutions/IOTFIY-1.0.4.zip",
+      "size": 24842,
+      "previous_version": "1.0.3",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -217028,16 +217072,20 @@
       "repository_name": "nulllab-arduino/rfx1_arduino_lib",
       "repository_url": "https://github.com/nulllab-arduino/rfx1_arduino_lib",
       "name": "nulllab_rfx1",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "version_history": [
         {
           "version": "1.0.1",
           "seen_at": "2026-11-20T10:01:40.830Z"
+        },
+        {
+          "version": "1.0.2",
+          "seen_at": "2026-11-30T08:03:07.220Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-11-20T10:01:40.830Z",
-      "last_seen_sha": "009522780a63",
+      "last_seen_sha": "1232cdcd011d",
       "author": "anka",
       "maintainer": "anka",
       "sentence": "Arduino driver for the RFX1 433.92MHz RF receiver over I2C",
@@ -217050,8 +217098,9 @@
       "depends": [
         "cyfney-cpp"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/nulllab-arduino/nulllab_rfx1-1.0.1.zip",
-      "size": 16862,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/nulllab-arduino/nulllab_rfx1-1.0.2.zip",
+      "size": 17087,
+      "previous_version": "1.0.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -295630,7 +295679,7 @@
       "repository_name": "FinianLandes/SpotifyEsp32",
       "repository_url": "https://github.com/FinianLandes/SpotifyEsp32",
       "name": "SpotifyEsp32",
-      "version": "5.0.1",
+      "version": "5.0.2",
       "version_history": [
         {
           "version": "4.0.1",
@@ -295643,11 +295692,15 @@
         {
           "version": "5.0.1",
           "seen_at": "2026-09-16T08:03:30.547Z"
+        },
+        {
+          "version": "5.0.2",
+          "seen_at": "2026-11-30T08:03:07.220Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-06-29T08:41:28Z",
-      "last_seen_sha": "e9b27c34be49",
+      "last_seen_sha": "c16f90d3ba23",
       "author": "Finian Landes, T-vK",
       "maintainer": "Finian Landes <landesfinian@gmail.com>",
       "sentence": "A wrapper for the Spotify API",
@@ -295659,9 +295712,9 @@
       "depends": [
         "ArduinoJson"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/FinianLandes/SpotifyEsp32-5.0.1.zip",
-      "size": 37873,
-      "previous_version": "5.0.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/FinianLandes/SpotifyEsp32-5.0.2.zip",
+      "size": 37942,
+      "previous_version": "5.0.1",
       "github_stars": 135,
       "github_forks": 16,
       "github_language": "C++",
@@ -346850,7 +346903,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 160,
-    "with_github_metadata": 10326,
-    "total_dependencies": 5767
+    "with_github_metadata": 10327,
+    "total_dependencies": 5768
   }
 }

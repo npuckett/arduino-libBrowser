@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-01T07:08:53.519Z",
+  "enhanced_at": "2026-12-01T08:02:43.972Z",
   "total_libraries": 10538,
-  "index_etag": "W/\"a5960c9a88b38a3bb17bf03dbf83b5a9\"",
-  "index_last_modified": "Tue, 01 Dec 2026 07:00:19 GMT",
+  "index_etag": "W/\"7b777cb715737c3067670f07fbc0a16f\"",
+  "index_last_modified": "Tue, 01 Dec 2026 08:00:18 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -50383,20 +50383,24 @@
       "repository_name": "tinyalg/BleKbdHost-Arduino",
       "repository_url": "https://github.com/tinyalg/BleKbdHost-Arduino",
       "name": "BleKbdHost",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "version_history": [
         {
           "version": "0.1.1",
           "seen_at": "2026-11-30T08:03:07.220Z"
+        },
+        {
+          "version": "0.2.0",
+          "seen_at": "2026-12-01T08:02:43.879Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-11-30T08:03:07.220Z",
-      "last_seen_sha": "c88428a97cdc",
+      "last_seen_sha": "169112ce1e01",
       "author": "lwgena",
       "maintainer": "lwgena",
       "sentence": "Non-blocking BLE HID Keyboard Host (HOGP) library for ESP32 using NimBLE-Arduino.",
-      "paragraph": "Turns an ESP32 or M5Stack into a central BLE keyboard receiver with FreeRTOS background scanning, NVS device name caching, and runtime US/JIS keymap switching.",
+      "paragraph": "It lets you connect Bluetooth Low Energy keyboards to your ESP32 projects in a few lines of code. You provide your own UI for pairing, using simple hooks for your buttons, LEDs, or display.",
       "category": "Device Control",
       "architectures": [
         "esp32"
@@ -50404,8 +50408,9 @@
       "depends": [
         "NimBLE-Arduino"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/tinyalg/BleKbdHost-0.1.1.zip",
-      "size": 21191,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/tinyalg/BleKbdHost-0.2.0.zip",
+      "size": 24395,
+      "previous_version": "0.1.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -106489,7 +106494,7 @@
       "repository_name": "ayushsharma82/ESP-DASH",
       "repository_url": "https://github.com/ayushsharma82/ESP-DASH",
       "name": "ESP-DASH",
-      "version": "5.0.2",
+      "version": "5.0.3",
       "version_history": [
         {
           "version": "5.0.2",
@@ -106498,11 +106503,15 @@
         {
           "version": "5.0.2",
           "seen_at": "2026-06-30T22:37:15.403Z"
+        },
+        {
+          "version": "5.0.3",
+          "seen_at": "2026-12-01T08:02:43.879Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-06-08T08:42:29Z",
-      "last_seen_sha": "b3e428535943",
+      "last_seen_sha": "7749f18a79c1",
       "author": "Ayush Sharma",
       "maintainer": "Ayush Sharma <asrocks5@gmail.com>",
       "sentence": "A blazing fast library to create realtime dashboards for ESP8266, ESP32, RP2040 and RP2350 MCUs.",
@@ -106513,8 +106522,8 @@
         "esp32",
         "rp2040"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/ayushsharma82/ESP_DASH-5.0.2.zip",
-      "size": 266567,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/ayushsharma82/ESP_DASH-5.0.3.zip",
+      "size": 267261,
       "previous_version": "5.0.2",
       "github_stars": 1387,
       "github_forks": 224,
@@ -180183,7 +180192,7 @@
       "repository_name": "m5stack/M5Unit-DISTANCE",
       "repository_url": "https://github.com/m5stack/M5Unit-DISTANCE",
       "name": "M5Unit-DISTANCE",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "version_history": [
         {
           "version": "0.2.0",
@@ -180196,11 +180205,15 @@
         {
           "version": "0.3.0",
           "seen_at": "2026-10-26T10:05:56.031Z"
+        },
+        {
+          "version": "0.3.1",
+          "seen_at": "2026-12-01T08:02:43.879Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2025-07-21T16:03:26Z",
-      "last_seen_sha": "d0feb0b3d215",
+      "last_seen_sha": "2fa175f10b85",
       "author": "M5Stack",
       "maintainer": "M5Stack",
       "sentence": "Library for M5Stack UNIT DISTANCE using M5UnitUnified",
@@ -180214,9 +180227,9 @@
         "M5Utility",
         "M5HAL"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/m5stack/M5Unit_DISTANCE-0.3.0.zip",
-      "size": 80390,
-      "previous_version": "0.2.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/m5stack/M5Unit_DISTANCE-0.3.1.zip",
+      "size": 80707,
+      "previous_version": "0.3.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -180430,7 +180443,7 @@
       "repository_name": "m5stack/M5Unit-FINGER",
       "repository_url": "https://github.com/m5stack/M5Unit-FINGER",
       "name": "M5Unit-FINGER",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "version_history": [
         {
           "version": "0.1.0",
@@ -180443,11 +180456,15 @@
         {
           "version": "0.2.1",
           "seen_at": "2026-10-26T10:05:56.031Z"
+        },
+        {
+          "version": "0.2.2",
+          "seen_at": "2026-12-01T08:02:43.879Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-04-16T07:43:33Z",
-      "last_seen_sha": "6023f289fceb",
+      "last_seen_sha": "f20c878dfe30",
       "author": "M5Stack",
       "maintainer": "M5Stack",
       "sentence": "Library for M5Stack UNIT FINGER using M5UnitUnified",
@@ -180461,9 +180478,9 @@
         "M5Utility",
         "M5HAL"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/m5stack/M5Unit_FINGER-0.2.1.zip",
-      "size": 173351,
-      "previous_version": "0.2.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/m5stack/M5Unit_FINGER-0.2.2.zip",
+      "size": 174494,
+      "previous_version": "0.2.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",

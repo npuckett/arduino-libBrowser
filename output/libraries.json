@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-01T05:02:18.695Z",
+  "enhanced_at": "2026-12-01T06:04:03.696Z",
   "total_libraries": 10538,
-  "index_etag": "W/\"8dce413c953b1be9975e49d912cf83b5\"",
-  "index_last_modified": "Tue, 01 Dec 2026 05:00:19 GMT",
+  "index_etag": "W/\"a5960c9a88b38a3bb17bf03dbf83b5a9\"",
+  "index_last_modified": "Tue, 01 Dec 2026 06:00:18 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -63486,16 +63486,20 @@
       "repository_name": "Monash-Railway-Express/CAN_MREx",
       "repository_url": "https://github.com/Monash-Railway-Express/CAN_MREx",
       "name": "CAN_MREx",
-      "version": "1.13.0",
+      "version": "2.0.0",
       "version_history": [
         {
           "version": "1.13.0",
           "seen_at": "2026-03-27T07:32:59Z"
+        },
+        {
+          "version": "2.0.0",
+          "seen_at": "2026-12-01T06:04:03.603Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-03-27T07:32:59Z",
-      "last_seen_sha": "832618eb4110",
+      "last_seen_sha": "747414b7e0ca",
       "author": "Chiara Gillam",
       "maintainer": "Chiara Gillam <chiaragillam@gmail.com>",
       "sentence": "CAN MREX library",
@@ -63504,11 +63508,13 @@
       "architectures": [
         "*"
       ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Monash-Railway-Express/CAN_MREx-2.0.0.zip",
+      "size": 690313,
+      "previous_version": "1.13.0",
       "github_stars": 2,
       "github_forks": 1,
       "github_language": "C++",
-      "github_updated_at": "2026-05-22T09:14:16Z",
-      "download_url": "https://github.com/Monash-Railway-Express/CAN_MREx"
+      "github_updated_at": "2026-05-22T09:14:16Z"
     },
     {
       "repository_name": "kike-canaries/canairio_sensorlib",
@@ -75580,7 +75586,7 @@
       "repository_name": "codezoo-ltd/CZ-N706B-Arduino",
       "repository_url": "https://github.com/codezoo-ltd/CZ-N706B-Arduino",
       "name": "CZ-N706B-Arduino",
-      "version": "0.0.5",
+      "version": "0.0.6",
       "version_history": [
         {
           "version": "0.0.1",
@@ -75597,11 +75603,15 @@
         {
           "version": "0.0.5",
           "seen_at": "2026-11-19T02:02:29.172Z"
+        },
+        {
+          "version": "0.0.6",
+          "seen_at": "2026-12-01T06:04:03.603Z"
         }
       ],
-      "release_count": 4,
+      "release_count": 5,
       "first_seen_at": "2026-11-01T16:01:31.275Z",
-      "last_seen_sha": "ba19ad96e961",
+      "last_seen_sha": "7203809c6c60",
       "author": "CodeZoo",
       "maintainer": "CodeZoo <rooney.jang@codezoo.co.kr>",
       "sentence": "AT command support and examples for the CodeZoo CZ-N706B modem on UNO R4, ESP32 and ESP32-S3, Zephyr.",
@@ -75612,9 +75622,9 @@
         "esp32",
         "zephyr"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/codezoo-ltd/CZ_N706B_Arduino-0.0.5.zip",
-      "size": 256854,
-      "previous_version": "0.0.4",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/codezoo-ltd/CZ_N706B_Arduino-0.0.6.zip",
+      "size": 284549,
+      "previous_version": "0.0.5",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -171255,7 +171265,7 @@
       "repository_name": "locple/LCDI2C_Multilingual",
       "repository_url": "https://github.com/locple/LCDI2C_Multilingual",
       "name": "LiquidCrystal I2C Multilingual",
-      "version": "2.0.2",
+      "version": "2.1.0",
       "version_history": [
         {
           "version": "2.0.2",
@@ -171264,23 +171274,27 @@
         {
           "version": "2.0.2",
           "seen_at": "2026-06-30T22:37:15.403Z"
+        },
+        {
+          "version": "2.1.0",
+          "seen_at": "2026-12-01T06:04:03.603Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-02-04T07:19:22Z",
-      "last_seen_sha": "4da7db7774d2",
+      "last_seen_sha": "c2a576902999",
       "author": "Loc P. Le",
       "maintainer": "Loc P. Le <phuocloc@gmail.com>",
-      "sentence": "For printing multilingual UTF8 strings (French, Russian, Vietnamese, Katakana, etc.) to LCD1602, LCD2004, etc. via I2C.",
-      "paragraph": "Automatically move down and pause when printing long text. This is subclass of LiquidCrystal_I2C.",
+      "sentence": "Display multilingual UTF-8 text on LCD text screens via I2C.",
+      "paragraph": "Displays multilingual UTF-8 strings (in French, Russian, Vietnamese, Katakana, etc.) on LCD text displays (LCD1602, LCD2004, etc.) via I2C.",
       "category": "Display",
       "architectures": [
         "avr",
         "esp8266",
         "esp32"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/locple/LiquidCrystal_I2C_Multilingual-2.0.2.zip",
-      "size": 62071,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/locple/LiquidCrystal_I2C_Multilingual-2.1.0.zip",
+      "size": 66075,
       "previous_version": "2.0.2",
       "github_stars": 26,
       "github_forks": 6,
@@ -181025,7 +181039,7 @@
       "repository_name": "m5stack/M5Unit-NFC",
       "repository_url": "https://github.com/m5stack/M5Unit-NFC",
       "name": "M5Unit-NFC",
-      "version": "0.1.2",
+      "version": "0.2.0",
       "version_history": [
         {
           "version": "0.1.0",
@@ -181042,11 +181056,15 @@
         {
           "version": "0.1.2",
           "seen_at": "2026-09-24T06:04:39.078Z"
+        },
+        {
+          "version": "0.2.0",
+          "seen_at": "2026-12-01T06:04:03.603Z"
         }
       ],
-      "release_count": 4,
+      "release_count": 5,
       "first_seen_at": "2026-06-11T09:15:35Z",
-      "last_seen_sha": "e2c1fac41866",
+      "last_seen_sha": "7e28508c0277",
       "author": "M5Stack",
       "maintainer": "M5Stack",
       "sentence": "Library for M5Stack UNIT NFC using M5UnitUnified",
@@ -181060,9 +181078,9 @@
         "M5Utility",
         "M5HAL"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/m5stack/M5Unit_NFC-0.1.2.zip",
-      "size": 445349,
-      "previous_version": "0.1.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/m5stack/M5Unit_NFC-0.2.0.zip",
+      "size": 492538,
+      "previous_version": "0.1.2",
       "github_stars": 5,
       "github_forks": 2,
       "github_language": "C++",
@@ -220332,7 +220350,7 @@
       "repository_name": "Open-Embedded-Probe/oep-probe-arduino",
       "repository_url": "https://github.com/Open-Embedded-Probe/oep-probe-arduino",
       "name": "OpenEmbeddedProbe",
-      "version": "0.0.66",
+      "version": "0.0.67",
       "version_history": [
         {
           "version": "0.0.2",
@@ -220541,11 +220559,15 @@
         {
           "version": "0.0.66",
           "seen_at": "2026-12-01T04:02:20.220Z"
+        },
+        {
+          "version": "0.0.67",
+          "seen_at": "2026-12-01T06:04:03.603Z"
         }
       ],
-      "release_count": 52,
+      "release_count": 53,
       "first_seen_at": "2026-09-29T14:02:33.451Z",
-      "last_seen_sha": "8cd058e0b0e2",
+      "last_seen_sha": "e6ff8a6901e4",
       "author": "Open Embedded Probe contributors",
       "maintainer": "Open Embedded Probe contributors",
       "sentence": "Open Embedded Probe (OEP): turn an ESP32 / RP2040 / RP2350 board into a debug probe, target console and test fixture that hosts drive through one open protocol.",
@@ -220554,9 +220576,9 @@
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/Open-Embedded-Probe/OpenEmbeddedProbe-0.0.66.zip",
-      "size": 1231772,
-      "previous_version": "0.0.65",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Open-Embedded-Probe/OpenEmbeddedProbe-0.0.67.zip",
+      "size": 1233696,
+      "previous_version": "0.0.66",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",

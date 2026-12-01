@@ -1,6 +1,438 @@
 {
-  "since": "2026-12-01T05:02:18.559Z",
+  "since": "2026-12-01T06:04:03.603Z",
   "new_libraries": [],
-  "updated_libraries": [],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "Monash-Railway-Express/CAN_MREx",
+        "repository_url": "https://github.com/Monash-Railway-Express/CAN_MREx",
+        "name": "CAN_MREx",
+        "version": "2.0.0",
+        "version_history": [
+          {
+            "version": "1.13.0",
+            "seen_at": "2026-03-27T07:32:59Z"
+          },
+          {
+            "version": "2.0.0",
+            "seen_at": "2026-12-01T06:04:03.603Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-03-27T07:32:59Z",
+        "last_seen_sha": "747414b7e0ca",
+        "author": "Chiara Gillam",
+        "maintainer": "Chiara Gillam <chiaragillam@gmail.com>",
+        "sentence": "CAN MREX library",
+        "paragraph": "Common CAN functionality for all ESP32 nodes.",
+        "category": "Communication",
+        "architectures": [
+          "*"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/Monash-Railway-Express/CAN_MREx-2.0.0.zip",
+        "size": 690313,
+        "previous_version": "1.13.0",
+        "github_stars": 2,
+        "github_forks": 1,
+        "github_language": "C++",
+        "github_updated_at": "2026-05-22T09:14:16Z"
+      },
+      "old_version": "1.13.0",
+      "new_version": "2.0.0"
+    },
+    {
+      "library": {
+        "repository_name": "codezoo-ltd/CZ-N706B-Arduino",
+        "repository_url": "https://github.com/codezoo-ltd/CZ-N706B-Arduino",
+        "name": "CZ-N706B-Arduino",
+        "version": "0.0.6",
+        "version_history": [
+          {
+            "version": "0.0.1",
+            "seen_at": "2026-11-01T16:01:31.275Z"
+          },
+          {
+            "version": "0.0.3",
+            "seen_at": "2026-11-13T12:02:47.274Z"
+          },
+          {
+            "version": "0.0.4",
+            "seen_at": "2026-11-18T14:01:19.568Z"
+          },
+          {
+            "version": "0.0.5",
+            "seen_at": "2026-11-19T02:02:29.172Z"
+          },
+          {
+            "version": "0.0.6",
+            "seen_at": "2026-12-01T06:04:03.603Z"
+          }
+        ],
+        "release_count": 5,
+        "first_seen_at": "2026-11-01T16:01:31.275Z",
+        "last_seen_sha": "7203809c6c60",
+        "author": "CodeZoo",
+        "maintainer": "CodeZoo <rooney.jang@codezoo.co.kr>",
+        "sentence": "AT command support and examples for the CodeZoo CZ-N706B modem on UNO R4, ESP32 and ESP32-S3, Zephyr.",
+        "paragraph": "Shared UART and power control with 21 examples for module checks, network setup and monitoring, files, certificates, TCP/UDP, TLS, Gmail SMTP, HTTP/HTTPS, downloads, MQTT, AWS IoT and time synchronization. Supports UNO R4, ESP32 Dev Module and ESP32S3 Dev Module.",
+        "category": "Communication",
+        "architectures": [
+          "renesas_uno",
+          "esp32",
+          "zephyr"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/codezoo-ltd/CZ_N706B_Arduino-0.0.6.zip",
+        "size": 284549,
+        "previous_version": "0.0.5",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-11-01T13:11:20Z"
+      },
+      "old_version": "0.0.5",
+      "new_version": "0.0.6"
+    },
+    {
+      "library": {
+        "repository_name": "locple/LCDI2C_Multilingual",
+        "repository_url": "https://github.com/locple/LCDI2C_Multilingual",
+        "name": "LiquidCrystal I2C Multilingual",
+        "version": "2.1.0",
+        "version_history": [
+          {
+            "version": "2.0.2",
+            "seen_at": "2026-02-04T07:19:22Z"
+          },
+          {
+            "version": "2.0.2",
+            "seen_at": "2026-06-30T22:37:15.403Z"
+          },
+          {
+            "version": "2.1.0",
+            "seen_at": "2026-12-01T06:04:03.603Z"
+          }
+        ],
+        "release_count": 3,
+        "first_seen_at": "2026-02-04T07:19:22Z",
+        "last_seen_sha": "c2a576902999",
+        "author": "Loc P. Le",
+        "maintainer": "Loc P. Le <phuocloc@gmail.com>",
+        "sentence": "Display multilingual UTF-8 text on LCD text screens via I2C.",
+        "paragraph": "Displays multilingual UTF-8 strings (in French, Russian, Vietnamese, Katakana, etc.) on LCD text displays (LCD1602, LCD2004, etc.) via I2C.",
+        "category": "Display",
+        "architectures": [
+          "avr",
+          "esp8266",
+          "esp32"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/locple/LiquidCrystal_I2C_Multilingual-2.1.0.zip",
+        "size": 66075,
+        "previous_version": "2.0.2",
+        "github_stars": 26,
+        "github_forks": 6,
+        "github_language": "C++",
+        "github_updated_at": "2026-06-05T16:54:16Z"
+      },
+      "old_version": "2.0.2",
+      "new_version": "2.1.0"
+    },
+    {
+      "library": {
+        "repository_name": "m5stack/M5Unit-NFC",
+        "repository_url": "https://github.com/m5stack/M5Unit-NFC",
+        "name": "M5Unit-NFC",
+        "version": "0.2.0",
+        "version_history": [
+          {
+            "version": "0.1.0",
+            "seen_at": "2026-06-11T09:15:35Z"
+          },
+          {
+            "version": "0.1.0",
+            "seen_at": "2026-06-30T22:37:15.403Z"
+          },
+          {
+            "version": "0.1.1",
+            "seen_at": "2026-09-14T12:04:01.232Z"
+          },
+          {
+            "version": "0.1.2",
+            "seen_at": "2026-09-24T06:04:39.078Z"
+          },
+          {
+            "version": "0.2.0",
+            "seen_at": "2026-12-01T06:04:03.603Z"
+          }
+        ],
+        "release_count": 5,
+        "first_seen_at": "2026-06-11T09:15:35Z",
+        "last_seen_sha": "7e28508c0277",
+        "author": "M5Stack",
+        "maintainer": "M5Stack",
+        "sentence": "Library for M5Stack UNIT NFC using M5UnitUnified",
+        "paragraph": "Supports ST25R3916 (UnitNFC, SKU:U216 / CapCC1101NFC, SKU:U219) for NFC read/write operations with ISO 14443A/B, FeliCa, and ISO 15693 protocols.",
+        "category": "Device Control",
+        "architectures": [
+          "esp32"
+        ],
+        "depends": [
+          "M5UnitUnified",
+          "M5Utility",
+          "M5HAL"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/m5stack/M5Unit_NFC-0.2.0.zip",
+        "size": 492538,
+        "previous_version": "0.1.2",
+        "github_stars": 5,
+        "github_forks": 2,
+        "github_language": "C++",
+        "github_updated_at": "2026-06-10T13:43:23Z"
+      },
+      "old_version": "0.1.2",
+      "new_version": "0.2.0"
+    },
+    {
+      "library": {
+        "repository_name": "Open-Embedded-Probe/oep-probe-arduino",
+        "repository_url": "https://github.com/Open-Embedded-Probe/oep-probe-arduino",
+        "name": "OpenEmbeddedProbe",
+        "version": "0.0.67",
+        "version_history": [
+          {
+            "version": "0.0.2",
+            "seen_at": "2026-09-29T14:02:33.451Z"
+          },
+          {
+            "version": "0.0.3",
+            "seen_at": "2026-09-29T16:03:06.886Z"
+          },
+          {
+            "version": "0.0.4",
+            "seen_at": "2026-09-30T02:10:37.042Z"
+          },
+          {
+            "version": "0.0.7",
+            "seen_at": "2026-09-30T04:03:10.473Z"
+          },
+          {
+            "version": "0.0.9",
+            "seen_at": "2026-09-30T06:04:21.592Z"
+          },
+          {
+            "version": "0.0.11",
+            "seen_at": "2026-09-30T08:03:59.029Z"
+          },
+          {
+            "version": "0.0.17",
+            "seen_at": "2026-09-30T10:03:36.559Z"
+          },
+          {
+            "version": "0.0.18",
+            "seen_at": "2026-09-30T12:04:32.327Z"
+          },
+          {
+            "version": "0.0.19",
+            "seen_at": "2026-09-30T16:03:12.651Z"
+          },
+          {
+            "version": "0.0.20",
+            "seen_at": "2026-10-01T00:08:14.089Z"
+          },
+          {
+            "version": "0.0.21",
+            "seen_at": "2026-10-01T02:15:30.527Z"
+          },
+          {
+            "version": "0.0.22",
+            "seen_at": "2026-10-01T08:03:49.359Z"
+          },
+          {
+            "version": "0.0.23",
+            "seen_at": "2026-10-01T10:03:11.455Z"
+          },
+          {
+            "version": "0.0.24",
+            "seen_at": "2026-10-01T12:04:40.082Z"
+          },
+          {
+            "version": "0.0.25",
+            "seen_at": "2026-10-01T14:02:57.149Z"
+          },
+          {
+            "version": "0.0.26",
+            "seen_at": "2026-10-01T16:02:59.448Z"
+          },
+          {
+            "version": "0.0.27",
+            "seen_at": "2026-10-02T02:09:59.934Z"
+          },
+          {
+            "version": "0.0.28",
+            "seen_at": "2026-10-02T08:03:31.067Z"
+          },
+          {
+            "version": "0.0.30",
+            "seen_at": "2026-10-08T04:04:36.788Z"
+          },
+          {
+            "version": "0.0.31",
+            "seen_at": "2026-10-08T10:03:26.589Z"
+          },
+          {
+            "version": "0.0.32",
+            "seen_at": "2026-10-16T06:04:11.023Z"
+          },
+          {
+            "version": "0.0.33",
+            "seen_at": "2026-10-16T10:02:52.474Z"
+          },
+          {
+            "version": "0.0.34",
+            "seen_at": "2026-10-16T12:03:57.248Z"
+          },
+          {
+            "version": "0.0.36",
+            "seen_at": "2026-10-20T12:03:49.619Z"
+          },
+          {
+            "version": "0.0.37",
+            "seen_at": "2026-10-22T12:03:51.327Z"
+          },
+          {
+            "version": "0.0.38",
+            "seen_at": "2026-10-23T14:02:51.834Z"
+          },
+          {
+            "version": "0.0.39",
+            "seen_at": "2026-10-27T04:03:10.915Z"
+          },
+          {
+            "version": "0.0.40",
+            "seen_at": "2026-10-30T10:01:47.321Z"
+          },
+          {
+            "version": "0.0.41",
+            "seen_at": "2026-11-01T00:05:26.915Z"
+          },
+          {
+            "version": "0.0.43",
+            "seen_at": "2026-11-03T02:02:09.950Z"
+          },
+          {
+            "version": "0.0.44",
+            "seen_at": "2026-11-03T12:02:11.735Z"
+          },
+          {
+            "version": "0.0.45",
+            "seen_at": "2026-11-05T02:02:19.293Z"
+          },
+          {
+            "version": "0.0.46",
+            "seen_at": "2026-11-05T04:02:04.461Z"
+          },
+          {
+            "version": "0.0.47",
+            "seen_at": "2026-11-05T08:02:15.075Z"
+          },
+          {
+            "version": "0.0.48",
+            "seen_at": "2026-11-05T10:01:56.423Z"
+          },
+          {
+            "version": "0.0.49",
+            "seen_at": "2026-11-05T12:02:17.600Z"
+          },
+          {
+            "version": "0.0.50",
+            "seen_at": "2026-11-06T00:04:12.340Z"
+          },
+          {
+            "version": "0.0.51",
+            "seen_at": "2026-11-06T06:03:21.677Z"
+          },
+          {
+            "version": "0.0.52",
+            "seen_at": "2026-11-07T16:01:49.466Z"
+          },
+          {
+            "version": "0.0.53",
+            "seen_at": "2026-11-10T00:04:17.980Z"
+          },
+          {
+            "version": "0.0.54",
+            "seen_at": "2026-11-11T04:01:47.331Z"
+          },
+          {
+            "version": "0.0.55",
+            "seen_at": "2026-11-13T04:01:54.323Z"
+          },
+          {
+            "version": "0.0.56",
+            "seen_at": "2026-11-13T20:01:51.439Z"
+          },
+          {
+            "version": "0.0.57",
+            "seen_at": "2026-11-18T04:01:43.506Z"
+          },
+          {
+            "version": "0.0.58",
+            "seen_at": "2026-11-18T06:03:13.931Z"
+          },
+          {
+            "version": "0.0.59",
+            "seen_at": "2026-11-19T02:02:29.172Z"
+          },
+          {
+            "version": "0.0.60",
+            "seen_at": "2026-11-21T04:01:37.118Z"
+          },
+          {
+            "version": "0.0.61",
+            "seen_at": "2026-11-21T08:01:51.822Z"
+          },
+          {
+            "version": "0.0.63",
+            "seen_at": "2026-11-22T08:01:46.856Z"
+          },
+          {
+            "version": "0.0.64",
+            "seen_at": "2026-11-25T08:01:59.944Z"
+          },
+          {
+            "version": "0.0.65",
+            "seen_at": "2026-11-25T10:01:47.086Z"
+          },
+          {
+            "version": "0.0.66",
+            "seen_at": "2026-12-01T04:02:20.220Z"
+          },
+          {
+            "version": "0.0.67",
+            "seen_at": "2026-12-01T06:04:03.603Z"
+          }
+        ],
+        "release_count": 53,
+        "first_seen_at": "2026-09-29T14:02:33.451Z",
+        "last_seen_sha": "e6ff8a6901e4",
+        "author": "Open Embedded Probe contributors",
+        "maintainer": "Open Embedded Probe contributors",
+        "sentence": "Open Embedded Probe (OEP): turn an ESP32 / RP2040 / RP2350 board into a debug probe, target console and test fixture that hosts drive through one open protocol.",
+        "paragraph": "Debug wires (RVSWD / SWIO for WCH CH32, SWD), a target console, GPIO / UART fixtures and logic capture, declared by name, under a session lock, over USB vendor bulk, HID, CDC, USB-Serial/JTAG or a UART bridge. The protocol is fixed; capabilities are declared by the probe and anyone can add their own interfaces. Specification: https://github.com/Open-Embedded-Probe/oep-spec",
+        "category": "Other",
+        "architectures": [
+          "*"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/Open-Embedded-Probe/OpenEmbeddedProbe-0.0.67.zip",
+        "size": 1233696,
+        "previous_version": "0.0.66",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-09-29T13:50:37Z"
+      },
+      "old_version": "0.0.66",
+      "new_version": "0.0.67"
+    }
+  ],
   "removed_libraries": []
 }

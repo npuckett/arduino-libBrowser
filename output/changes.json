@@ -1,6 +1,230 @@
 {
-  "since": "2026-12-01T21:02:01.885Z",
+  "since": "2026-12-01T22:02:16.409Z",
   "new_libraries": [],
-  "updated_libraries": [],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "JorgeGBeltre/ESP32_MQTTv5",
+        "repository_url": "https://github.com/JorgeGBeltre/ESP32_MQTTv5",
+        "name": "ESP32_MQTTv5",
+        "version": "1.0.10",
+        "version_history": [
+          {
+            "version": "1.0.3",
+            "seen_at": "2026-06-25T08:46:28Z"
+          },
+          {
+            "version": "1.0.4",
+            "seen_at": "2026-11-04T16:02:02.078Z"
+          },
+          {
+            "version": "1.0.5",
+            "seen_at": "2026-11-05T02:02:19.293Z"
+          },
+          {
+            "version": "1.0.6",
+            "seen_at": "2026-11-05T06:03:16.166Z"
+          },
+          {
+            "version": "1.0.7",
+            "seen_at": "2026-11-09T16:01:42.830Z"
+          },
+          {
+            "version": "1.0.8",
+            "seen_at": "2026-11-28T00:04:05.257Z"
+          },
+          {
+            "version": "1.0.9",
+            "seen_at": "2026-11-29T14:01:42.189Z"
+          },
+          {
+            "version": "1.0.10",
+            "seen_at": "2026-12-01T22:02:16.409Z"
+          }
+        ],
+        "release_count": 8,
+        "first_seen_at": "2026-06-25T08:46:28Z",
+        "last_seen_sha": "132de2675f66",
+        "author": "Jorge Gaspar Beltre Rivera",
+        "maintainer": "Jorge Gaspar Beltre Rivera",
+        "sentence": "MQTT 5.0 client library for ESP32",
+        "paragraph": "Full MQTT 5.0 implementation with properties, reason codes, and simple API",
+        "category": "Communication",
+        "architectures": [
+          "esp32",
+          "esp32s2",
+          "esp32s3",
+          "esp32c3",
+          "esp32c6"
+        ],
+        "depends": [
+          "ArduinoJson"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/JorgeGBeltre/ESP32_MQTTv5-1.0.10.zip",
+        "size": 29779,
+        "previous_version": "1.0.9",
+        "github_stars": 3,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-06-25T06:27:58Z"
+      },
+      "old_version": "1.0.9",
+      "new_version": "1.0.10"
+    },
+    {
+      "library": {
+        "repository_name": "JorgeGBeltre/MQTTOTA",
+        "repository_url": "https://github.com/JorgeGBeltre/MQTTOTA",
+        "name": "MQTTOTA",
+        "version": "1.2.3",
+        "version_history": [
+          {
+            "version": "1.2.0",
+            "seen_at": "2026-06-10T08:59:15Z"
+          },
+          {
+            "version": "1.2.1",
+            "seen_at": "2026-11-28T00:04:05.257Z"
+          },
+          {
+            "version": "1.2.2",
+            "seen_at": "2026-11-29T14:01:42.189Z"
+          },
+          {
+            "version": "1.2.3",
+            "seen_at": "2026-12-01T22:02:16.409Z"
+          }
+        ],
+        "release_count": 4,
+        "first_seen_at": "2026-06-10T08:59:15Z",
+        "last_seen_sha": "e829780a7e16",
+        "author": "Jorge Gaspar Beltre Rivera",
+        "maintainer": "Jorge Gaspar Beltre Rivera",
+        "sentence": "Secure OTA firmware updates via MQTT/MQTTS for ESP32 with real SHA-256, HMAC-SHA256, ECDSA-SHA256, and non-blocking restart.",
+        "paragraph": "Robust Over-The-Air update system supporting both MQTT and MQTTS protocols. v1.2.0 adds: ECDSA-SHA256 signature verification, incremental mbedtls hashing for chunked OTA, and full alignment with MQTTOTAv5 security features. Compatible with ESP32, ESP32-S2, ESP32-S3, ESP32-C3, ESP32-C6.",
+        "category": "Communication",
+        "architectures": [
+          "esp32",
+          "esp32s2",
+          "esp32s3",
+          "esp32c3",
+          "esp32c6"
+        ],
+        "depends": [
+          "ArduinoJson"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/JorgeGBeltre/MQTTOTA-1.2.3.zip",
+        "size": 33375,
+        "previous_version": "1.2.2",
+        "github_stars": 1,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-06-09T18:47:50Z"
+      },
+      "old_version": "1.2.2",
+      "new_version": "1.2.3"
+    },
+    {
+      "library": {
+        "repository_name": "JorgeGBeltre/MQTTOTAv5",
+        "repository_url": "https://github.com/JorgeGBeltre/MQTTOTAv5",
+        "name": "MQTTOTAv5",
+        "version": "1.0.6",
+        "version_history": [
+          {
+            "version": "1.0.2",
+            "seen_at": "2026-06-03T09:17:19Z"
+          },
+          {
+            "version": "1.0.3",
+            "seen_at": "2026-11-04T16:02:02.078Z"
+          },
+          {
+            "version": "1.0.4",
+            "seen_at": "2026-11-28T00:04:05.257Z"
+          },
+          {
+            "version": "1.0.5",
+            "seen_at": "2026-11-29T14:01:42.189Z"
+          },
+          {
+            "version": "1.0.6",
+            "seen_at": "2026-12-01T22:02:16.409Z"
+          }
+        ],
+        "release_count": 5,
+        "first_seen_at": "2026-06-03T09:17:19Z",
+        "last_seen_sha": "669ad17963fa",
+        "author": "Jorge Gaspar Beltre Rivera",
+        "maintainer": "Jorge Gaspar Beltre Rivera",
+        "sentence": "Secure OTA firmware updates for ESP32 over MQTT v5.0 with SHA-256, HMAC, and chunked transfer.",
+        "paragraph": "MQTTOTAv5 is a production-ready OTA library that uses ESP32_MQTTv5 as its transport layer. Features: MQTT 5.0 User Properties for metadata, SHA-256 firmware verification (mbedtls — no extra deps), HMAC-SHA256 signature (obligatory in production), incremental hash per chunk, Message Expiry Interval, Correlation Data, Response Topic, Subscription Identifier, Enhanced AUTH flow, Will Message with delay, non-blocking restart timer, and automatic rollback protection via ESP-IDF.",
+        "category": "Communication",
+        "architectures": [
+          "esp32",
+          "esp32s2",
+          "esp32s3",
+          "esp32c3",
+          "esp32c6"
+        ],
+        "depends": [
+          "ESP32_MQTTv5",
+          "ArduinoJson"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/JorgeGBeltre/MQTTOTAv5-1.0.6.zip",
+        "size": 28634,
+        "previous_version": "1.0.5",
+        "github_stars": 3,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-06-02T14:06:47Z"
+      },
+      "old_version": "1.0.5",
+      "new_version": "1.0.6"
+    },
+    {
+      "library": {
+        "repository_name": "dejwk/roo_pb",
+        "repository_url": "https://github.com/dejwk/roo_pb",
+        "name": "roo_pb",
+        "version": "1.0.1",
+        "version_history": [
+          {
+            "version": "1.0.0",
+            "seen_at": "2026-11-23T06:03:42.892Z"
+          },
+          {
+            "version": "1.0.1",
+            "seen_at": "2026-12-01T22:02:16.409Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-11-23T06:03:42.892Z",
+        "last_seen_sha": "9bf85f7a0191",
+        "author": "Dejwk <dejwk.oss@gmail.com>",
+        "maintainer": "Dejwk <dejwk.oss@gmail.com>",
+        "sentence": "Lightweight C++ protocol buffers with independent generation and explicit storage.",
+        "paragraph": "MIT-licensed C++17 protobuf support over roo_io, with byte buffers and bounded, dynamic or callback-backed fields. Requires roo_io 2.4.0 or newer.",
+        "category": "Communication",
+        "architectures": [
+          "*"
+        ],
+        "depends": [
+          "roo_backport",
+          "roo_logging",
+          "roo_io"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/dejwk/roo_pb-1.0.1.zip",
+        "size": 540986,
+        "previous_version": "1.0.0",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "Python",
+        "github_updated_at": "2026-10-14T15:38:50Z"
+      },
+      "old_version": "1.0.0",
+      "new_version": "1.0.1"
+    }
+  ],
   "removed_libraries": []
 }

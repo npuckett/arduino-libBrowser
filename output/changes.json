@@ -1,6 +1,119 @@
 {
-  "since": "2026-11-30T23:01:50.131Z",
-  "new_libraries": [],
-  "updated_libraries": [],
+  "since": "2026-12-01T00:05:17.513Z",
+  "new_libraries": [
+    {
+      "repository_name": "loic-daigle/HotplateCore",
+      "repository_url": "https://github.com/loic-daigle/HotplateCore",
+      "name": "HotplateCore",
+      "version": "1.2.0",
+      "version_history": [
+        {
+          "version": "1.2.0",
+          "seen_at": "2026-12-01T00:05:17.513Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-01T00:05:17.513Z",
+      "last_seen_sha": "68998ef51a8b",
+      "author": "Loic",
+      "maintainer": "Loic",
+      "sentence": "Shared heater control for the ESP32 reflow hotplates.",
+      "paragraph": "Temperature sampling, safety checks, PID with feedforward, relay autotune, reflow profiles, serial commands and buzzer. Draws nothing: each board keeps its own screens.",
+      "category": "Device Control",
+      "architectures": [
+        "esp32"
+      ],
+      "depends": [
+        "Adafruit MAX31855 library"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/loic-daigle/HotplateCore-1.2.0.zip",
+      "size": 24986,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-11-30T19:32:40Z"
+    }
+  ],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "wmacevoy/ACZCPWM",
+        "repository_url": "https://github.com/wmacevoy/ACZCPWM",
+        "name": "ACZCPWM",
+        "version": "1.1.0",
+        "version_history": [
+          {
+            "version": "1.0.1",
+            "seen_at": "2026-11-30T22:01:50.214Z"
+          },
+          {
+            "version": "1.1.0",
+            "seen_at": "2026-12-01T00:05:17.513Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-11-30T22:01:50.214Z",
+        "last_seen_sha": "6aa3ad28942e",
+        "author": "Warren MacEvoy",
+        "maintainer": "Warren MacEvoy",
+        "sentence": "AC zero-cross solid state relay controller.",
+        "paragraph": "ACZCPWM precisely controls zero-cross solid state relays in whole AC cycles, using bit-reversal dithered PWM or first-order sigma-delta, driven by an isolated zero-cross detector, with a fail-safe that turns outputs off if crossings stop.  It is NOT suitable for non-zero-cross relays.",
+        "category": "Signal Input/Output",
+        "architectures": [
+          "avr"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/wmacevoy/ACZCPWM-1.1.0.zip",
+        "size": 32015,
+        "previous_version": "1.0.1",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2025-11-03T19:14:20Z"
+      },
+      "old_version": "1.0.1",
+      "new_version": "1.1.0"
+    },
+    {
+      "library": {
+        "repository_name": "The-Young-Maker/OpenMenuOS",
+        "repository_url": "https://github.com/The-Young-Maker/OpenMenuOS",
+        "name": "OpenMenuOS",
+        "version": "3.2.0",
+        "version_history": [
+          {
+            "version": "3.1.0",
+            "seen_at": "2026-06-06T08:28:22Z"
+          },
+          {
+            "version": "3.2.0",
+            "seen_at": "2026-12-01T00:05:17.513Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-06-06T08:28:22Z",
+        "last_seen_sha": "1f3408cbddd0",
+        "author": "Loic Daigle <loicdaigle31@gmail.com>",
+        "maintainer": "Loic Daigle <loicdaigle31@gmail.com>",
+        "sentence": "Library for easily creating menus on TFT displays for ESP32 and ESP8266.",
+        "paragraph": "This library simplifies creating and displaying menus on TFT_eSPI supported displays for ESP32 and ESP8266 boards.",
+        "category": "Display",
+        "architectures": [
+          "*"
+        ],
+        "depends": [
+          "TFT_eSPI"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/The-Young-Maker/OpenMenuOS-3.2.0.zip",
+        "size": 109652,
+        "previous_version": "3.1.0",
+        "github_stars": 34,
+        "github_forks": 3,
+        "github_language": "C++",
+        "github_updated_at": "2026-06-06T06:52:03Z"
+      },
+      "old_version": "3.1.0",
+      "new_version": "3.2.0"
+    }
+  ],
   "removed_libraries": []
 }

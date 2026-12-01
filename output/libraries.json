@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-01T15:02:26.661Z",
-  "total_libraries": 10538,
-  "index_etag": "W/\"1dbaaccdafca1c2b135d07a69d570bc7\"",
-  "index_last_modified": "Tue, 01 Dec 2026 15:00:19 GMT",
+  "enhanced_at": "2026-12-01T16:02:16.860Z",
+  "total_libraries": 10540,
+  "index_etag": "W/\"d099f39dc1dc225f32a2873e9a3240f3\"",
+  "index_last_modified": "Tue, 01 Dec 2026 16:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -5787,7 +5787,7 @@
       "repository_name": "wmacevoy/ACZCPWM",
       "repository_url": "https://github.com/wmacevoy/ACZCPWM",
       "name": "ACZCPWM",
-      "version": "1.1.0",
+      "version": "1.2.1",
       "version_history": [
         {
           "version": "1.0.1",
@@ -5796,11 +5796,15 @@
         {
           "version": "1.1.0",
           "seen_at": "2026-12-01T00:05:17.513Z"
+        },
+        {
+          "version": "1.2.1",
+          "seen_at": "2026-12-01T16:02:12.836Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-11-30T22:01:50.214Z",
-      "last_seen_sha": "6aa3ad28942e",
+      "last_seen_sha": "c24d0ab09ec6",
       "author": "Warren MacEvoy",
       "maintainer": "Warren MacEvoy",
       "sentence": "AC zero-cross solid state relay controller.",
@@ -5809,9 +5813,9 @@
       "architectures": [
         "avr"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/wmacevoy/ACZCPWM-1.1.0.zip",
-      "size": 32015,
-      "previous_version": "1.0.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/wmacevoy/ACZCPWM-1.2.1.zip",
+      "size": 36267,
+      "previous_version": "1.1.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -21407,6 +21411,46 @@
       "github_updated_at": "2026-11-26T19:50:21Z"
     },
     {
+      "repository_name": "Agriculture-Service-of-Product-Farm/AgriQLEdge",
+      "repository_url": "https://github.com/Agriculture-Service-of-Product-Farm/AgriQLEdge",
+      "name": "AgriQLEdge",
+      "version": "3.10.1",
+      "version_history": [
+        {
+          "version": "3.10.1",
+          "seen_at": "2026-12-01T16:02:12.836Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-01T16:02:12.836Z",
+      "last_seen_sha": "a5695c12163a",
+      "author": "Sbruice Singh / ASPF",
+      "maintainer": "Sbruice Singh / ASPF",
+      "sentence": "Power-cut-safe sensor reading log on raw flash, readable by the AgriQL server.",
+      "paragraph": "Append-only, no heap, about 14 KB of flash and 664 bytes of RAM. Batches readings into checksummed frames, never programs a byte twice, recovers from torn writes, rotates erases across the partition, and forwards whole segments to a gateway. Precompiled for Cortex-M0+/M3/M4/M7/M33 (any float ABI) and RISC-V (ESP32-C2/C3/C5/C6/C61/H2/P4, RP2350). Not for AVR or Xtensa ESP32/S2/S3.",
+      "category": "Data Storage",
+      "architectures": [
+        "samd",
+        "sam",
+        "mbed_nano",
+        "mbed_portenta",
+        "mbed_giga",
+        "mbed_rp2040",
+        "rp2040",
+        "renesas_uno",
+        "renesas_portenta",
+        "esp32",
+        "stm32",
+        "nrf52"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Agriculture-Service-of-Product-Farm/AgriQLEdge-3.10.1.zip",
+      "size": 512729,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C",
+      "github_updated_at": "2026-12-01T13:55:52Z"
+    },
+    {
       "repository_name": "RobTillaart/AGS02MA",
       "repository_url": "https://github.com/RobTillaart/AGS02MA",
       "name": "AGS02MA",
@@ -33197,16 +33241,20 @@
       "repository_name": "arduino-libraries/Arduino_RouterBridge_ROS",
       "repository_url": "https://github.com/arduino-libraries/Arduino_RouterBridge_ROS",
       "name": "Arduino_RouterBridge_ROS",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "version_history": [
         {
           "version": "0.0.2",
           "seen_at": "2026-11-02T22:02:04.140Z"
+        },
+        {
+          "version": "0.0.3",
+          "seen_at": "2026-12-01T16:02:12.836Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-11-02T22:02:04.140Z",
-      "last_seen_sha": "dcf7512f2749",
+      "last_seen_sha": "327775d5b4eb",
       "author": "Lucio Rossi, Giovanni Bruno, Arduino",
       "maintainer": "Arduino",
       "sentence": "An Arduino_RouterBridge based ROS 2 bridge",
@@ -33219,8 +33267,9 @@
         "Arduino_RouterBridge",
         "Arduino_RPClite"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/arduino-libraries/Arduino_RouterBridge_ROS-0.0.2.zip",
-      "size": 102982,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/arduino-libraries/Arduino_RouterBridge_ROS-0.0.3.zip",
+      "size": 112095,
+      "previous_version": "0.0.2",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -222397,7 +222446,7 @@
       "repository_name": "ams-OSRAM/OSP_aotop",
       "repository_url": "https://github.com/ams-OSRAM/OSP_aotop",
       "name": "OSP ToplevelSketches aotop",
-      "version": "0.7.0",
+      "version": "0.8.0",
       "version_history": [
         {
           "version": "0.7.0",
@@ -222406,11 +222455,15 @@
         {
           "version": "0.7.0",
           "seen_at": "2026-06-30T22:37:15.403Z"
+        },
+        {
+          "version": "0.8.0",
+          "seen_at": "2026-12-01T16:02:12.836Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-06-25T08:10:28Z",
-      "last_seen_sha": "de2b165cff5f",
+      "last_seen_sha": "48e8f3b4d985",
       "author": "ams-OSRAM",
       "maintainer": "ams-OSRAM",
       "sentence": "A \"library\" that acts as a container for top-level OSP demo sketches and for top-level OSP documentation.",
@@ -222428,13 +222481,13 @@
         "OSP UIDriversOSP32 aoui32",
         "OSP ReusableApps aoapps"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/ams-OSRAM/OSP_ToplevelSketches_aotop-0.7.0.zip",
-      "size": 62315349,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/ams-OSRAM/OSP_ToplevelSketches_aotop-0.8.0.zip",
+      "size": 69762146,
       "previous_version": "0.7.0",
       "github_stars": 10,
       "github_forks": 3,
-      "github_updated_at": "2026-06-24T16:20:34Z",
-      "github_language": "C"
+      "github_language": "C",
+      "github_updated_at": "2026-06-24T16:20:34Z"
     },
     {
       "repository_name": "ams-OSRAM/OSP_aoui32",
@@ -289754,6 +289807,35 @@
       "github_updated_at": "2026-04-13T13:57:31Z"
     },
     {
+      "repository_name": "sparkfun/SparkFun_Iridium_9604_Library",
+      "repository_url": "https://github.com/sparkfun/SparkFun_Iridium_9604_Library",
+      "name": "SparkFun Iridium 9604",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-01T16:02:12.836Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-01T16:02:12.836Z",
+      "last_seen_sha": "db804edc1575",
+      "author": "SparkFun Electronics <techsupport@sparkfun.com>",
+      "maintainer": "SparkFun Electronics <sparkfun.com>",
+      "sentence": "Library for the Iridium 9604 Hybrid LTE-M Cellular + Iridium Satellite (SBD) + GNSS IoT module<br/><br/>",
+      "paragraph": "An Arduino library (and Espressif ESP-IDF Component) for the Iridium 9604 IoT module, as used on the SparkFun RockBLOCK 9604 Shield. Supports Iridium Short Burst Data (SBD) satellite messaging, the built-in GNSS (with NMEA messages delivered as URCs and by-name field extraction), and LTE-M cellular: TCP and UDP sockets, HTTP, MQTT, FTP, SMS and more.<br/>",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/sparkfun/SparkFun_Iridium_9604-1.0.0.zip",
+      "size": 1079569,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-01T12:27:08Z"
+    },
+    {
       "repository_name": "sparkfun/SparkFun_ISL29125_Breakout_Arduino_Library",
       "repository_url": "https://github.com/sparkfun/SparkFun_ISL29125_Breakout_Arduino_Library",
       "name": "SparkFun ISL29125 Breakout",
@@ -347263,7 +347345,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 160,
-    "with_github_metadata": 10333,
+    "with_github_metadata": 10335,
     "total_dependencies": 5773
   }
 }

@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-01T03:02:27.039Z",
-  "total_libraries": 10536,
-  "index_etag": "W/\"3490353e45877091d6de50f0aecadf63\"",
-  "index_last_modified": "Tue, 01 Dec 2026 03:00:19 GMT",
+  "enhanced_at": "2026-12-01T04:02:23.115Z",
+  "total_libraries": 10538,
+  "index_etag": "W/\"8dce413c953b1be9975e49d912cf83b5\"",
+  "index_last_modified": "Tue, 01 Dec 2026 04:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -81927,6 +81927,38 @@
       "github_updated_at": "2026-10-06T15:27:58Z"
     },
     {
+      "repository_name": "UNIT-Electronics-MX/unit_fork_devlab_scd4x_library",
+      "repository_url": "https://github.com/UNIT-Electronics-MX/unit_fork_devlab_scd4x_library",
+      "name": "DevLab_SCD4x",
+      "version": "1.1.0",
+      "version_history": [
+        {
+          "version": "1.1.0",
+          "seen_at": "2026-12-01T04:02:20.220Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-01T04:02:20.220Z",
+      "last_seen_sha": "30c6400ba607",
+      "author": "Sensirion, UNIT Electronics",
+      "maintainer": "Jonathan Mejorado",
+      "sentence": "DevLab library for the Sensirion SCD4x CO2, temperature and humidity sensors over I2C.",
+      "paragraph": "The DevLab_SCD4x class handles the I2C bus, the command protocol and the CRC, and provides periodic and single-shot measurement, calibration settings and power control for the SCD40, SCD41, SCD42 and SCD43.",
+      "category": "Sensors",
+      "architectures": [
+        "*"
+      ],
+      "depends": [
+        "DevLab_Interface"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/UNIT-Electronics-MX/DevLab_SCD4x-1.1.0.zip",
+      "size": 2741350,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "",
+      "github_updated_at": "2026-11-23T17:37:11Z"
+    },
+    {
       "repository_name": "UNIT-Electronics-MX/unit_devlab_tcan1051hvd_library",
       "repository_url": "https://github.com/UNIT-Electronics-MX/unit_devlab_tcan1051hvd_library",
       "name": "DevLab_TCAN1051HVD",
@@ -85876,16 +85908,20 @@
       "repository_name": "DFRobot/DFRobot_RTK_4G",
       "repository_url": "https://github.com/DFRobot/DFRobot_RTK_4G",
       "name": "DFRobot_RTK_4G",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "version_history": [
         {
           "version": "1.0.0",
           "seen_at": "2026-01-02T21:43:57Z"
+        },
+        {
+          "version": "1.0.1",
+          "seen_at": "2026-12-01T04:02:20.220Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-01-02T21:43:57Z",
-      "last_seen_sha": "cff0663aca01",
+      "last_seen_sha": "5d11dbd00f12",
       "author": "DFRobot",
       "maintainer": "ZhixinLiu <zhixin.liu@dfrobot.com>",
       "sentence": "Provide rtk data (SKU:TEL0171).",
@@ -85894,11 +85930,13 @@
       "architectures": [
         "*"
       ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/DFRobot/DFRobot_RTK_4G-1.0.1.zip",
+      "size": 58812,
+      "previous_version": "1.0.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
-      "github_updated_at": "2025-12-01T03:12:04Z",
-      "download_url": "https://github.com/DFRobot/DFRobot_RTK_4G"
+      "github_updated_at": "2025-12-01T03:12:04Z"
     },
     {
       "repository_name": "DFRobot/DFRobot_RTK_LoRa",
@@ -191070,6 +191108,35 @@
       "download_url": "https://github.com/khoih-prog/megaAVR_TimerInterrupt"
     },
     {
+      "repository_name": "CostelloTechnical/MegaOpcua",
+      "repository_url": "https://github.com/CostelloTechnical/MegaOpcua",
+      "name": "MegaOpcua",
+      "version": "0.11.6",
+      "version_history": [
+        {
+          "version": "0.11.6",
+          "seen_at": "2026-12-01T04:02:20.220Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-01T04:02:20.220Z",
+      "last_seen_sha": "8b264817b878",
+      "author": "MegaOpcua Project Contributors",
+      "maintainer": "MegaOpcua Project Contributors <megaopcua@example.com>",
+      "sentence": "OPC UA server for Arduino Mega 2560 (Ethernet W5100/W5500), SecurityPolicy#None.",
+      "paragraph": "Streaming PROGMEM-driven OPC UA Binary server: HEL/OPN framing, secure channel, anonymous sessions, Browse, Read and Write over a 5-node address space with 5 live scalar variables. Runs in about 33 KB of Flash and 2.6 KB of SRAM on a Mega 2560; no dynamic allocation. Verified against opcua-asyncio with 63 host tests (AddressSanitizer clean).",
+      "category": "Communication",
+      "architectures": [
+        "avr"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/CostelloTechnical/MegaOpcua-0.11.6.zip",
+      "size": 51902,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C",
+      "github_updated_at": "2026-11-30T23:57:24Z"
+    },
+    {
       "repository_name": "YoungEngineerMixertiX/MegaTPA",
       "repository_url": "https://github.com/YoungEngineerMixertiX/MegaTPA",
       "name": "MegaTPA",
@@ -220265,7 +220332,7 @@
       "repository_name": "Open-Embedded-Probe/oep-probe-arduino",
       "repository_url": "https://github.com/Open-Embedded-Probe/oep-probe-arduino",
       "name": "OpenEmbeddedProbe",
-      "version": "0.0.65",
+      "version": "0.0.66",
       "version_history": [
         {
           "version": "0.0.2",
@@ -220470,11 +220537,15 @@
         {
           "version": "0.0.65",
           "seen_at": "2026-11-25T10:01:47.086Z"
+        },
+        {
+          "version": "0.0.66",
+          "seen_at": "2026-12-01T04:02:20.220Z"
         }
       ],
-      "release_count": 51,
+      "release_count": 52,
       "first_seen_at": "2026-09-29T14:02:33.451Z",
-      "last_seen_sha": "4e57fd1adc73",
+      "last_seen_sha": "8cd058e0b0e2",
       "author": "Open Embedded Probe contributors",
       "maintainer": "Open Embedded Probe contributors",
       "sentence": "Open Embedded Probe (OEP): turn an ESP32 / RP2040 / RP2350 board into a debug probe, target console and test fixture that hosts drive through one open protocol.",
@@ -220483,9 +220554,9 @@
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/Open-Embedded-Probe/OpenEmbeddedProbe-0.0.65.zip",
-      "size": 1231397,
-      "previous_version": "0.0.64",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Open-Embedded-Probe/OpenEmbeddedProbe-0.0.66.zip",
+      "size": 1231772,
+      "previous_version": "0.0.65",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -306990,16 +307061,20 @@
       "repository_name": "avdwebLibraries/avdweb_Switch",
       "repository_url": "https://github.com/avdwebLibraries/avdweb_Switch",
       "name": "Switch",
-      "version": "1.2.9",
+      "version": "1.2.10",
       "version_history": [
         {
           "version": "1.2.9",
           "seen_at": "2025-12-13T07:13:22Z"
+        },
+        {
+          "version": "1.2.10",
+          "seen_at": "2026-12-01T04:02:20.220Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2025-12-13T07:13:22Z",
-      "last_seen_sha": "bb802b59395a",
+      "last_seen_sha": "8e2ff736e03e",
       "author": "Albert van Dalen <http://www.avdweb.nl>",
       "maintainer": "Abhijit Bose (aka. Boseji) and Albert van Dalen <http://www.avdweb.nl>",
       "sentence": "Arduino library for deglitching and debouncing switches and buttons.",
@@ -307008,12 +307083,14 @@
       "architectures": [
         "*"
       ],
+      "license": "GPL-3.0-or-later",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/avdwebLibraries/Switch-1.2.10.zip",
+      "size": 32656,
+      "previous_version": "1.2.9",
       "github_stars": 50,
       "github_forks": 19,
       "github_language": "C++",
-      "github_updated_at": "2026-01-20T20:28:17Z",
-      "license": "GPL-3.0-or-later",
-      "download_url": "https://github.com/avdwebLibraries/avdweb_Switch"
+      "github_updated_at": "2026-01-20T20:28:17Z"
     },
     {
       "repository_name": "yyuri/Switch_lib",
@@ -347115,7 +347192,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 160,
-    "with_github_metadata": 10331,
-    "total_dependencies": 5772
+    "with_github_metadata": 10333,
+    "total_dependencies": 5773
   }
 }

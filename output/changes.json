@@ -1,6 +1,444 @@
 {
-  "since": "2026-12-02T13:03:21.899Z",
+  "since": "2026-12-02T14:02:02.311Z",
   "new_libraries": [],
-  "updated_libraries": [],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "vvb333007/espshell",
+        "repository_url": "https://github.com/vvb333007/espshell",
+        "name": "ESPShell",
+        "version": "0.99.19",
+        "version_history": [
+          {
+            "version": "0.99.17",
+            "seen_at": "2026-06-13T08:39:04Z"
+          },
+          {
+            "version": "0.99.16",
+            "seen_at": "2026-06-30T22:37:15.403Z"
+          },
+          {
+            "version": "0.99.17",
+            "seen_at": "2026-07-18T14:24:01.283Z"
+          },
+          {
+            "version": "0.99.18",
+            "seen_at": "2026-11-12T10:01:42.055Z"
+          },
+          {
+            "version": "0.99.19",
+            "seen_at": "2026-12-02T14:02:02.311Z"
+          }
+        ],
+        "release_count": 5,
+        "first_seen_at": "2026-06-13T08:39:04Z",
+        "last_seen_sha": "45b637fa1b45",
+        "author": "Viacheslav Logunov <vvb333007@gmail.com>",
+        "maintainer": "Viacheslav Logunov <vvb333007@gmail.com>",
+        "sentence": "This library adds a command line interface (CLI) to your sketch. CLI can be used for development or debugging, with all commands built-in: provides access to I2C, UART, filesystem, GPIO's etc",
+        "paragraph": "ESP32Shell is a self-sufficient library (no deps) which hooks on a startup process and deploys command line interface with basic functions: uart, i2c, rmt, filesystems, GPIO manipulation, sketch pause/continue and so on. Suitable both for C and C++ projects.",
+        "category": "Other",
+        "architectures": [
+          "esp32"
+        ],
+        "license": "MIT",
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/vvb333007/ESPShell-0.99.19.zip",
+        "size": 6892341,
+        "previous_version": "0.99.18",
+        "github_stars": 24,
+        "github_forks": 4,
+        "github_language": "C",
+        "github_updated_at": "2026-06-12T15:03:14Z"
+      },
+      "old_version": "0.99.18",
+      "new_version": "0.99.19"
+    },
+    {
+      "library": {
+        "repository_name": "flova-platform/flova-firmware",
+        "repository_url": "https://github.com/flova-platform/flova-firmware",
+        "name": "FlovaSDK",
+        "version": "0.6.1",
+        "version_history": [
+          {
+            "version": "0.2.0",
+            "seen_at": "2026-09-05T22:02:05.225Z"
+          },
+          {
+            "version": "0.3.1",
+            "seen_at": "2026-09-12T12:03:14.232Z"
+          },
+          {
+            "version": "0.3.3",
+            "seen_at": "2026-09-12T14:02:11.454Z"
+          },
+          {
+            "version": "0.3.4",
+            "seen_at": "2026-09-12T20:02:25.988Z"
+          },
+          {
+            "version": "0.3.5",
+            "seen_at": "2026-09-14T12:04:01.232Z"
+          },
+          {
+            "version": "0.3.7",
+            "seen_at": "2026-09-27T16:02:46.454Z"
+          },
+          {
+            "version": "0.3.9",
+            "seen_at": "2026-10-03T14:48:43.251Z"
+          },
+          {
+            "version": "0.3.10",
+            "seen_at": "2026-10-08T12:04:02.053Z"
+          },
+          {
+            "version": "0.3.11",
+            "seen_at": "2026-10-09T20:02:49.656Z"
+          },
+          {
+            "version": "0.3.12",
+            "seen_at": "2026-10-11T22:02:27.696Z"
+          },
+          {
+            "version": "0.5.1",
+            "seen_at": "2026-11-20T14:01:30.580Z"
+          },
+          {
+            "version": "0.5.2",
+            "seen_at": "2026-11-23T18:01:49.221Z"
+          },
+          {
+            "version": "0.5.3",
+            "seen_at": "2026-11-27T18:01:49.125Z"
+          },
+          {
+            "version": "0.5.4",
+            "seen_at": "2026-11-27T22:01:44.383Z"
+          },
+          {
+            "version": "0.6.0",
+            "seen_at": "2026-12-02T10:01:50.909Z"
+          },
+          {
+            "version": "0.6.1",
+            "seen_at": "2026-12-02T14:02:02.311Z"
+          }
+        ],
+        "release_count": 16,
+        "first_seen_at": "2026-09-05T22:02:05.225Z",
+        "last_seen_sha": "b9c8a3d8b545",
+        "author": "Flova",
+        "maintainer": "Flova",
+        "sentence": "Connect ESP32 and ESP8266 Arduino devices to Flova with bounded local-first datastreams.",
+        "paragraph": "Provides provisioning, secure Device Link transport, persistence, scheduling, and OTA services for ESP32 and ESP8266.",
+        "category": "Communication",
+        "architectures": [
+          "esp32",
+          "esp8266"
+        ],
+        "depends": [
+          "ArduinoJson"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/flova-platform/FlovaSDK-0.6.1.zip",
+        "size": 367478,
+        "previous_version": "0.6.0",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-09-05T19:32:39Z"
+      },
+      "old_version": "0.6.0",
+      "new_version": "0.6.1"
+    },
+    {
+      "library": {
+        "repository_name": "AlixANNERAUD/lvgl_theme_shadcn",
+        "repository_url": "https://github.com/AlixANNERAUD/lvgl_theme_shadcn",
+        "name": "lvgl_theme_shadcn",
+        "version": "0.5.1",
+        "version_history": [
+          {
+            "version": "0.3.1",
+            "seen_at": "2026-10-15T12:03:50.503Z"
+          },
+          {
+            "version": "0.4.0",
+            "seen_at": "2026-11-19T12:02:11.747Z"
+          },
+          {
+            "version": "0.5.0",
+            "seen_at": "2026-11-19T16:01:33.144Z"
+          },
+          {
+            "version": "0.5.1",
+            "seen_at": "2026-12-02T14:02:02.311Z"
+          }
+        ],
+        "release_count": 4,
+        "first_seen_at": "2026-10-15T12:03:50.503Z",
+        "last_seen_sha": "b462d5d69f1b",
+        "author": "Alix ANNERAUD <alix@anneraud.fr>",
+        "maintainer": "Alix ANNERAUD <alix@anneraud.fr>",
+        "sentence": "Beautiful shadcn/ui-inspired theme for LVGL 9.",
+        "paragraph": "Every widget styled in every state, dark and light palettes switchable at runtime, touch-first 48 dp targets, cheap to render on microcontrollers. Requires LVGL 9.6 or newer.",
+        "category": "Display",
+        "architectures": [
+          "*"
+        ],
+        "depends": [
+          "lvgl"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/AlixANNERAUD/lvgl_theme_shadcn-0.5.1.zip",
+        "size": 598863,
+        "previous_version": "0.5.0",
+        "github_stars": 1,
+        "github_forks": 0,
+        "github_language": "C",
+        "github_updated_at": "2026-10-15T11:02:56Z"
+      },
+      "old_version": "0.5.0",
+      "new_version": "0.5.1"
+    },
+    {
+      "library": {
+        "repository_name": "MADS-NET/arduino_mads",
+        "repository_url": "https://github.com/MADS-NET/arduino_mads",
+        "name": "MadsUnoAgent",
+        "version": "0.5.0",
+        "version_history": [
+          {
+            "version": "0.4.0",
+            "seen_at": "2026-09-05T18:02:57.868Z"
+          },
+          {
+            "version": "0.5.0",
+            "seen_at": "2026-12-02T14:02:02.311Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-09-05T18:02:57.868Z",
+        "last_seen_sha": "641c2dda76f3",
+        "author": "Paolo Bosetti",
+        "maintainer": "Paolo Bosetti <paolo.bosetti@unitn.it>",
+        "sentence": "Minimal direct ZMTP client for the MADS agent framework, for Arduino UNO R4 WiFi and ESP32 boards.",
+        "paragraph": "Implements just enough of the ZeroMQ ZMTP 3.0 wire protocol (PUB/SUB/REQ) to act as a first-class MADS agent over WiFi: REQ/REP settings retrieval and PUB/SUB messaging against an unmodified mads-broker, with no host PC in between. Optionally speaks CurveZMQ (X25519 + Salsa20/Poly1305) against a broker started with --crypto, enabled at build time and costing nothing when off. JSON payloads only, uncompressed, plus publish-side binary blobs. Hardware-verified on the UNO R4 WiFi; the ESP32 port (e.g. Arduino Nesso N1) compiles and is covered by the desktop test suite but has not yet run on a board.",
+        "category": "Communication",
+        "architectures": [
+          "renesas_uno",
+          "esp32"
+        ],
+        "license": "MIT",
+        "depends": [
+          "ArduinoJson"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/MADS-NET/MadsUnoAgent-0.5.0.zip",
+        "size": 343138,
+        "previous_version": "0.4.0",
+        "github_stars": 1,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-09-05T14:45:09Z"
+      },
+      "old_version": "0.4.0",
+      "new_version": "0.5.0"
+    },
+    {
+      "library": {
+        "repository_name": "tarcinrobotics/MbedoConnect-Arduino",
+        "repository_url": "https://github.com/tarcinrobotics/MbedoConnect-Arduino",
+        "name": "MbedoConnect",
+        "version": "1.4.4",
+        "version_history": [
+          {
+            "version": "1.4.2",
+            "seen_at": "2026-12-02T12:04:01.299Z"
+          },
+          {
+            "version": "1.4.4",
+            "seen_at": "2026-12-02T14:02:02.311Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-12-02T12:04:01.299Z",
+        "last_seen_sha": "6afb97413d0b",
+        "author": "Tarcin Robotic LLP <support@tarcin.in>",
+        "maintainer": "Tarcin Robotic LLP <support@tarcin.in>",
+        "sentence": "Official lightweight HTTPS telemetry & Spaces control client for Mbedo Connect IoT platform.",
+        "paragraph": "Provides encrypted HTTPS telemetry upload, automatic Root CA verification, NVS Preferences zero-secret credential provisioning on ESP32, and bidirectional command callbacks for Spaces and 2.5D SCADA controls.",
+        "category": "Communication",
+        "architectures": [
+          "esp32",
+          "esp8266",
+          "renesas_uno"
+        ],
+        "depends": [
+          "ArduinoJson"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/tarcinrobotics/MbedoConnect-1.4.4.zip",
+        "size": 73634,
+        "previous_version": "1.4.2",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-11-30T16:42:09Z"
+      },
+      "old_version": "1.4.2",
+      "new_version": "1.4.4"
+    },
+    {
+      "library": {
+        "repository_name": "steamicc/arduino-steami",
+        "repository_url": "https://github.com/steamicc/arduino-steami",
+        "name": "STeaMi",
+        "version": "0.64.0",
+        "version_history": [
+          {
+            "version": "0.26.0",
+            "seen_at": "2026-11-24T16:01:44.587Z"
+          },
+          {
+            "version": "0.26.1",
+            "seen_at": "2026-11-24T18:01:47.502Z"
+          },
+          {
+            "version": "0.28.0",
+            "seen_at": "2026-11-24T22:01:43.272Z"
+          },
+          {
+            "version": "0.30.0",
+            "seen_at": "2026-11-25T00:04:18.967Z"
+          },
+          {
+            "version": "0.31.0",
+            "seen_at": "2026-11-25T12:03:04.397Z"
+          },
+          {
+            "version": "0.32.0",
+            "seen_at": "2026-11-25T14:01:49.503Z"
+          },
+          {
+            "version": "0.34.0",
+            "seen_at": "2026-11-25T18:01:43.813Z"
+          },
+          {
+            "version": "0.36.0",
+            "seen_at": "2026-11-26T06:03:09.865Z"
+          },
+          {
+            "version": "0.36.2",
+            "seen_at": "2026-11-26T08:01:57.399Z"
+          },
+          {
+            "version": "0.37.0",
+            "seen_at": "2026-11-26T10:01:31.462Z"
+          },
+          {
+            "version": "0.38.0",
+            "seen_at": "2026-11-26T16:01:37.350Z"
+          },
+          {
+            "version": "0.39.0",
+            "seen_at": "2026-11-26T18:01:47.875Z"
+          },
+          {
+            "version": "0.39.1",
+            "seen_at": "2026-11-27T06:03:18.909Z"
+          },
+          {
+            "version": "0.40.0",
+            "seen_at": "2026-11-27T12:03:11.693Z"
+          },
+          {
+            "version": "0.41.0",
+            "seen_at": "2026-11-27T18:01:49.125Z"
+          },
+          {
+            "version": "0.44.0",
+            "seen_at": "2026-11-28T08:01:40.302Z"
+          },
+          {
+            "version": "0.46.0",
+            "seen_at": "2026-11-28T10:01:36.452Z"
+          },
+          {
+            "version": "0.46.1",
+            "seen_at": "2026-11-28T12:02:01.806Z"
+          },
+          {
+            "version": "0.46.5",
+            "seen_at": "2026-11-28T16:01:37.039Z"
+          },
+          {
+            "version": "0.46.7",
+            "seen_at": "2026-11-28T18:01:31.846Z"
+          },
+          {
+            "version": "0.47.0",
+            "seen_at": "2026-11-28T20:01:14.646Z"
+          },
+          {
+            "version": "0.47.1",
+            "seen_at": "2026-11-29T00:04:54.753Z"
+          },
+          {
+            "version": "0.48.1",
+            "seen_at": "2026-11-29T08:01:52.454Z"
+          },
+          {
+            "version": "0.50.0",
+            "seen_at": "2026-11-29T10:01:36.943Z"
+          },
+          {
+            "version": "0.50.1",
+            "seen_at": "2026-11-30T10:01:52.782Z"
+          },
+          {
+            "version": "0.50.2",
+            "seen_at": "2026-11-30T12:03:07.037Z"
+          },
+          {
+            "version": "0.59.0",
+            "seen_at": "2026-12-02T08:02:31.951Z"
+          },
+          {
+            "version": "0.59.5",
+            "seen_at": "2026-12-02T10:01:50.909Z"
+          },
+          {
+            "version": "0.61.1",
+            "seen_at": "2026-12-02T12:04:01.299Z"
+          },
+          {
+            "version": "0.64.0",
+            "seen_at": "2026-12-02T14:02:02.311Z"
+          }
+        ],
+        "release_count": 30,
+        "first_seen_at": "2026-11-24T16:01:44.587Z",
+        "last_seen_sha": "e3e49eae7308",
+        "author": "STeaMi contributors",
+        "maintainer": "STeaMi contributors",
+        "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+        "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+        "category": "Sensors",
+        "architectures": [
+          "stm32"
+        ],
+        "depends": [
+          "STM32duinoBLE"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.64.0.zip",
+        "size": 504075,
+        "previous_version": "0.61.1",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-11-24T13:14:31Z"
+      },
+      "old_version": "0.61.1",
+      "new_version": "0.64.0"
+    }
+  ],
   "removed_libraries": []
 }

@@ -1,6 +1,204 @@
 {
-  "since": "2026-12-02T19:02:26.181Z",
+  "since": "2026-12-02T20:02:22.172Z",
   "new_libraries": [],
-  "updated_libraries": [],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "adafruit/Adafruit_EPD",
+        "repository_url": "https://github.com/adafruit/Adafruit_EPD",
+        "name": "Adafruit EPD",
+        "version": "4.6.16",
+        "version_history": [
+          {
+            "version": "4.6.10",
+            "seen_at": "2026-06-30T08:17:04Z"
+          },
+          {
+            "version": "4.6.11",
+            "seen_at": "2026-06-30T22:37:15.403Z"
+          },
+          {
+            "version": "4.6.13",
+            "seen_at": "2026-08-06T02:59:20.678Z"
+          },
+          {
+            "version": "4.6.14",
+            "seen_at": "2026-09-22T22:02:09.509Z"
+          },
+          {
+            "version": "4.6.15",
+            "seen_at": "2026-11-27T18:01:49.125Z"
+          },
+          {
+            "version": "4.6.16",
+            "seen_at": "2026-12-02T20:02:22.172Z"
+          }
+        ],
+        "release_count": 6,
+        "first_seen_at": "2026-06-30T08:17:04Z",
+        "last_seen_sha": "afe4482772fa",
+        "author": "Adafruit",
+        "maintainer": "Adafruit <info@adafruit.com>",
+        "sentence": "ePaper display driver",
+        "paragraph": "ePaper display driver",
+        "category": "Display",
+        "architectures": [
+          "*"
+        ],
+        "depends": [
+          "Adafruit GFX Library"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/adafruit/Adafruit_EPD-4.6.16.zip",
+        "size": 283118,
+        "previous_version": "4.6.15",
+        "github_stars": 180,
+        "github_forks": 64,
+        "github_language": "C++",
+        "github_updated_at": "2026-06-30T14:30:32Z"
+      },
+      "old_version": "4.6.15",
+      "new_version": "4.6.16"
+    },
+    {
+      "library": {
+        "repository_name": "dhruvkotian/esp32s3-llm-runtime",
+        "repository_url": "https://github.com/dhruvkotian/esp32s3-llm-runtime",
+        "name": "ESP32-S3 LLM Runtime",
+        "version": "0.6.2",
+        "version_history": [
+          {
+            "version": "0.6.1",
+            "seen_at": "2026-11-29T20:01:53.257Z"
+          },
+          {
+            "version": "0.6.2",
+            "seen_at": "2026-12-02T20:02:22.172Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-11-29T20:01:53.257Z",
+        "last_seen_sha": "6c9d202c93ee",
+        "author": "Dhruv Kotian",
+        "maintainer": "Dhruv Kotian",
+        "sentence": "Model-driven int8 transformer runtime for the ESP32-S3.",
+        "paragraph": "Loads .m8 models and MOE1 sidecars from SD, generates greedy tokens, and reports memory and timing. A single-worker serving layer adds streaming, cancellation, timeouts and a bounded queue. The Layer 1 engine is the validated research implementation; Layer 2 is a small Arduino adapter.",
+        "category": "Data Processing",
+        "architectures": [
+          "esp32"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/dhruvkotian/ESP32_S3_LLM_Runtime-0.6.2.zip",
+        "size": 1012975,
+        "previous_version": "0.6.1",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C",
+        "github_updated_at": "2026-11-29T18:24:07Z"
+      },
+      "old_version": "0.6.1",
+      "new_version": "0.6.2"
+    },
+    {
+      "library": {
+        "repository_name": "flova-platform/flova-firmware",
+        "repository_url": "https://github.com/flova-platform/flova-firmware",
+        "name": "FlovaSDK",
+        "version": "0.6.2",
+        "version_history": [
+          {
+            "version": "0.2.0",
+            "seen_at": "2026-09-05T22:02:05.225Z"
+          },
+          {
+            "version": "0.3.1",
+            "seen_at": "2026-09-12T12:03:14.232Z"
+          },
+          {
+            "version": "0.3.3",
+            "seen_at": "2026-09-12T14:02:11.454Z"
+          },
+          {
+            "version": "0.3.4",
+            "seen_at": "2026-09-12T20:02:25.988Z"
+          },
+          {
+            "version": "0.3.5",
+            "seen_at": "2026-09-14T12:04:01.232Z"
+          },
+          {
+            "version": "0.3.7",
+            "seen_at": "2026-09-27T16:02:46.454Z"
+          },
+          {
+            "version": "0.3.9",
+            "seen_at": "2026-10-03T14:48:43.251Z"
+          },
+          {
+            "version": "0.3.10",
+            "seen_at": "2026-10-08T12:04:02.053Z"
+          },
+          {
+            "version": "0.3.11",
+            "seen_at": "2026-10-09T20:02:49.656Z"
+          },
+          {
+            "version": "0.3.12",
+            "seen_at": "2026-10-11T22:02:27.696Z"
+          },
+          {
+            "version": "0.5.1",
+            "seen_at": "2026-11-20T14:01:30.580Z"
+          },
+          {
+            "version": "0.5.2",
+            "seen_at": "2026-11-23T18:01:49.221Z"
+          },
+          {
+            "version": "0.5.3",
+            "seen_at": "2026-11-27T18:01:49.125Z"
+          },
+          {
+            "version": "0.5.4",
+            "seen_at": "2026-11-27T22:01:44.383Z"
+          },
+          {
+            "version": "0.6.0",
+            "seen_at": "2026-12-02T10:01:50.909Z"
+          },
+          {
+            "version": "0.6.1",
+            "seen_at": "2026-12-02T14:02:02.311Z"
+          },
+          {
+            "version": "0.6.2",
+            "seen_at": "2026-12-02T20:02:22.172Z"
+          }
+        ],
+        "release_count": 17,
+        "first_seen_at": "2026-09-05T22:02:05.225Z",
+        "last_seen_sha": "8eb3cfbbc7c4",
+        "author": "Flova",
+        "maintainer": "Flova",
+        "sentence": "Connect ESP32 and ESP8266 Arduino devices to Flova with bounded local-first datastreams.",
+        "paragraph": "Provides provisioning, secure Device Link transport, persistence, scheduling, and OTA services for ESP32 and ESP8266.",
+        "category": "Communication",
+        "architectures": [
+          "esp32",
+          "esp8266"
+        ],
+        "depends": [
+          "ArduinoJson"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/flova-platform/FlovaSDK-0.6.2.zip",
+        "size": 369194,
+        "previous_version": "0.6.1",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-09-05T19:32:39Z"
+      },
+      "old_version": "0.6.1",
+      "new_version": "0.6.2"
+    }
+  ],
   "removed_libraries": []
 }

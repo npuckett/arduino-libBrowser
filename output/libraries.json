@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-02T15:02:07.964Z",
-  "total_libraries": 10550,
-  "index_etag": "W/\"c4045b9f874553e486d61c2ab771ef3f\"",
-  "index_last_modified": "Wed, 02 Dec 2026 15:00:19 GMT",
+  "enhanced_at": "2026-12-02T16:02:14.376Z",
+  "total_libraries": 10552,
+  "index_etag": "W/\"17c7fa6c668193162038bb02e1bc4329\"",
+  "index_last_modified": "Wed, 02 Dec 2026 16:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -59042,7 +59042,7 @@
       "repository_name": "CX-ArtLab/boopface-embedded",
       "repository_url": "https://github.com/CX-ArtLab/boopface-embedded",
       "name": "BoopFace Embedded",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "version_history": [
         {
           "version": "0.1.0",
@@ -59051,22 +59051,26 @@
         {
           "version": "0.2.1",
           "seen_at": "2026-11-28T04:01:39.658Z"
+        },
+        {
+          "version": "0.2.2",
+          "seen_at": "2026-12-02T16:02:11.420Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-11-05T18:01:41.424Z",
-      "last_seen_sha": "9dde44721c6c",
+      "last_seen_sha": "ec9c30bcecfd",
       "author": "CX ArtLab",
       "maintainer": "CX ArtLab",
-      "sentence": "Portable, program-controlled animated robot eyes.",
-      "paragraph": "Allocation-free C++11 expression engine with a caller-owned 1-bit framebuffer. Includes blinking, gaze, waiting, love, sleep and task feedback. Display drivers are supplied by the host.",
+      "sentence": "Expressive animated robot eyes for small screens: 33 expressions with smooth transitions.",
+      "paragraph": "The eyes blink and look around on their own; your code plays success, thinking, listening, love and 29 more. Try them in the browser first at boopface.com/hardware. ESP32, ESP32-S3, STM32 and Raspberry Pi Pico, TFT and OLED. C++11, no heap allocation; any display driver.",
       "category": "Display",
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/CX-ArtLab/BoopFace_Embedded-0.2.1.zip",
-      "size": 58865,
-      "previous_version": "0.1.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/CX-ArtLab/BoopFace_Embedded-0.2.2.zip",
+      "size": 61708,
+      "previous_version": "0.2.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -155306,6 +155310,72 @@
       "github_forks": 0,
       "github_language": "C++",
       "github_updated_at": "2026-10-13T14:16:02Z"
+    },
+    {
+      "repository_name": "iotflows/iotflows-device-arduino",
+      "repository_url": "https://github.com/iotflows/iotflows-device-arduino",
+      "name": "IoTFlows Device",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-02T16:02:11.420Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-02T16:02:11.420Z",
+      "last_seen_sha": "9d7698651d90",
+      "author": "IoTFlows",
+      "maintainer": "IoTFlows <support@iotflows.com>",
+      "sentence": "Publish machine execution state, production counts and metrics to IoTFlows from an ESP32.",
+      "paragraph": "Connects an ESP32 to IoTFlows over secure MQTT and publishes data for the assets (machines) the device is linked to.",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "license": "Apache-2.0",
+      "depends": [
+        "ArduinoJson"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/iotflows/IoTFlows_Device-1.0.0.zip",
+      "size": 14357,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-02T12:38:12Z"
+    },
+    {
+      "repository_name": "iotflows/iotflows-mtconnect-arduino",
+      "repository_url": "https://github.com/iotflows/iotflows-mtconnect-arduino",
+      "name": "IoTFlows MTConnect",
+      "version": "1.0.1",
+      "version_history": [
+        {
+          "version": "1.0.1",
+          "seen_at": "2026-12-02T16:02:11.420Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-02T16:02:11.420Z",
+      "last_seen_sha": "1f499646e1d1",
+      "author": "IoTFlows",
+      "maintainer": "IoTFlows <support@iotflows.com>",
+      "sentence": "Read each machine's execution state and part counts from an MTConnect agent on an ESP32.",
+      "paragraph": "Polls an MTConnect agent and reports RUNNING / STOPPED / UNKNOWN and parts made, ready to publish to IoTFlows with the IoTFlows Device library.",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "license": "Apache-2.0",
+      "depends": [
+        "IoTFlows Device"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/iotflows/IoTFlows_MTConnect-1.0.1.zip",
+      "size": 29531,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-02T12:38:44Z"
     },
     {
       "repository_name": "IoTGuruLive/theiotguru-arduino-library",
@@ -299015,7 +299085,7 @@
       "repository_name": "steamicc/arduino-steami",
       "repository_url": "https://github.com/steamicc/arduino-steami",
       "name": "STeaMi",
-      "version": "0.64.0",
+      "version": "0.65.0",
       "version_history": [
         {
           "version": "0.26.0",
@@ -299136,11 +299206,15 @@
         {
           "version": "0.64.0",
           "seen_at": "2026-12-02T14:02:02.311Z"
+        },
+        {
+          "version": "0.65.0",
+          "seen_at": "2026-12-02T16:02:11.420Z"
         }
       ],
-      "release_count": 30,
+      "release_count": 31,
       "first_seen_at": "2026-11-24T16:01:44.587Z",
-      "last_seen_sha": "e3e49eae7308",
+      "last_seen_sha": "6a4f043b50b9",
       "author": "STeaMi contributors",
       "maintainer": "STeaMi contributors",
       "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
@@ -299152,9 +299226,9 @@
       "depends": [
         "STM32duinoBLE"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.64.0.zip",
-      "size": 504075,
-      "previous_version": "0.61.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.65.0.zip",
+      "size": 504104,
+      "previous_version": "0.64.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -347791,7 +347865,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 160,
-    "with_github_metadata": 10345,
-    "total_dependencies": 5779
+    "with_github_metadata": 10347,
+    "total_dependencies": 5781
   }
 }

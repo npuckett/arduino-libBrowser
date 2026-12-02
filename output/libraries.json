@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-02T09:02:09.400Z",
-  "total_libraries": 10547,
-  "index_etag": "W/\"b53cadb2075af08a7ac6256f649d29c8\"",
-  "index_last_modified": "Wed, 02 Dec 2026 09:00:18 GMT",
+  "enhanced_at": "2026-12-02T10:01:52.435Z",
+  "total_libraries": 10548,
+  "index_etag": "W/\"b80f782f4b8adb36c82fbb721c08019d\"",
+  "index_last_modified": "Wed, 02 Dec 2026 10:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -118566,6 +118566,38 @@
       "download_url": "https://github.com/technosf/ESPxRGB"
     },
     {
+      "repository_name": "naruttre-hub/ESS_Motion2350Pro",
+      "repository_url": "https://github.com/naruttre-hub/ESS_Motion2350Pro",
+      "name": "ESS_Motion2350Pro",
+      "version": "0.1.0",
+      "version_history": [
+        {
+          "version": "0.1.0",
+          "seen_at": "2026-12-02T10:01:50.909Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-02T10:01:50.909Z",
+      "last_seen_sha": "017dfe2741a4",
+      "author": "ESS_Motion2350Pro contributors",
+      "maintainer": "naruttre-hub",
+      "sentence": "Classroom robot controls for the Cytron MOTION 2350 Pro.",
+      "paragraph": "Drive two or four motors, wait for onboard buttons, read line sensors, and control positional servos with one header.",
+      "category": "Device Control",
+      "architectures": [
+        "rp2040"
+      ],
+      "depends": [
+        "Cytron Motor Drivers Library"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/naruttre-hub/ESS_Motion2350Pro-0.1.0.zip",
+      "size": 50223,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-02T04:04:11Z"
+    },
+    {
       "repository_name": "elevoi/ESteme",
       "repository_url": "https://github.com/elevoi/ESteme",
       "name": "ESteme",
@@ -127728,7 +127760,7 @@
       "repository_name": "flova-platform/flova-firmware",
       "repository_url": "https://github.com/flova-platform/flova-firmware",
       "name": "FlovaSDK",
-      "version": "0.5.4",
+      "version": "0.6.0",
       "version_history": [
         {
           "version": "0.2.0",
@@ -127785,15 +127817,19 @@
         {
           "version": "0.5.4",
           "seen_at": "2026-11-27T22:01:44.383Z"
+        },
+        {
+          "version": "0.6.0",
+          "seen_at": "2026-12-02T10:01:50.909Z"
         }
       ],
-      "release_count": 14,
+      "release_count": 15,
       "first_seen_at": "2026-09-05T22:02:05.225Z",
-      "last_seen_sha": "85537c8c0875",
+      "last_seen_sha": "93c03afb239d",
       "author": "Flova",
       "maintainer": "Flova",
       "sentence": "Connect ESP32 and ESP8266 Arduino devices to Flova with bounded local-first datastreams.",
-      "paragraph": "Provides provisioning, secure Device Link transport, persistence, scheduling, hardware mapping, and OTA services for ESP32 and ESP8266.",
+      "paragraph": "Provides provisioning, secure Device Link transport, persistence, scheduling, and OTA services for ESP32 and ESP8266.",
       "category": "Communication",
       "architectures": [
         "esp32",
@@ -127802,9 +127838,9 @@
       "depends": [
         "ArduinoJson"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/flova-platform/FlovaSDK-0.5.4.zip",
-      "size": 377273,
-      "previous_version": "0.5.3",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/flova-platform/FlovaSDK-0.6.0.zip",
+      "size": 367325,
+      "previous_version": "0.5.4",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -298916,7 +298952,7 @@
       "repository_name": "steamicc/arduino-steami",
       "repository_url": "https://github.com/steamicc/arduino-steami",
       "name": "STeaMi",
-      "version": "0.59.0",
+      "version": "0.59.5",
       "version_history": [
         {
           "version": "0.26.0",
@@ -299025,11 +299061,15 @@
         {
           "version": "0.59.0",
           "seen_at": "2026-12-02T08:02:31.951Z"
+        },
+        {
+          "version": "0.59.5",
+          "seen_at": "2026-12-02T10:01:50.909Z"
         }
       ],
-      "release_count": 27,
+      "release_count": 28,
       "first_seen_at": "2026-11-24T16:01:44.587Z",
-      "last_seen_sha": "40546a9d1171",
+      "last_seen_sha": "11764d1fc613",
       "author": "STeaMi contributors",
       "maintainer": "STeaMi contributors",
       "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
@@ -299041,9 +299081,9 @@
       "depends": [
         "STM32duinoBLE"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.59.0.zip",
-      "size": 478451,
-      "previous_version": "0.50.2",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.59.5.zip",
+      "size": 480580,
+      "previous_version": "0.59.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -347651,7 +347691,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 160,
-    "with_github_metadata": 10342,
-    "total_dependencies": 5777
+    "with_github_metadata": 10343,
+    "total_dependencies": 5778
   }
 }

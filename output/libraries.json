@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-03T15:02:07.614Z",
-  "total_libraries": 10557,
-  "index_etag": "W/\"26e75b4483ee998bfaf48d1c9ff609d7\"",
-  "index_last_modified": "Thu, 03 Dec 2026 15:00:18 GMT",
+  "enhanced_at": "2026-12-03T16:02:02.759Z",
+  "total_libraries": 10562,
+  "index_etag": "W/\"cae7721a9dd62aa034cac5861ba14b34\"",
+  "index_last_modified": "Thu, 03 Dec 2026 16:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -26368,7 +26368,7 @@
       "repository_name": "shorepine/amy",
       "repository_url": "https://github.com/shorepine/amy",
       "name": "AMY Synthesizer",
-      "version": "1.2.213",
+      "version": "1.2.214",
       "version_history": [
         {
           "version": "1.2.18",
@@ -26893,11 +26893,15 @@
         {
           "version": "1.2.213",
           "seen_at": "2026-12-03T06:04:16.857Z"
+        },
+        {
+          "version": "1.2.214",
+          "seen_at": "2026-12-03T16:01:55.824Z"
         }
       ],
-      "release_count": 131,
+      "release_count": 132,
       "first_seen_at": "2026-06-30T08:15:25Z",
-      "last_seen_sha": "020662ee5ea5",
+      "last_seen_sha": "0f7e2f5087c2",
       "author": "Brian Whitman <brian@variogram.com>, DAn Ellis <dan.ellis@gmail.com>",
       "maintainer": "Brian Whitman <brian@variogram.com>",
       "sentence": "AMY, the Music Synthesizer Library",
@@ -26918,9 +26922,9 @@
         "samd",
         "avr"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/shorepine/AMY_Synthesizer-1.2.213.zip",
-      "size": 44719907,
-      "previous_version": "1.2.212",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/shorepine/AMY_Synthesizer-1.2.214.zip",
+      "size": 44722864,
+      "previous_version": "1.2.213",
       "github_stars": 652,
       "github_forks": 49,
       "github_language": "C",
@@ -91400,6 +91404,35 @@
       "download_url": "https://github.com/Init-io/DoEEP"
     },
     {
+      "repository_name": "robiduck/Donatello_v1",
+      "repository_url": "https://github.com/robiduck/Donatello_v1",
+      "name": "Donatello_v1",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-03T16:01:55.824Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-03T16:01:55.824Z",
+      "last_seen_sha": "df27137817e2",
+      "author": "robiduck",
+      "maintainer": "robiduck",
+      "sentence": "Robiduck Donatello v1 Mini Sumo Robot Controller Board Library",
+      "paragraph": "Official Arduino library for the Robiduck Donatello v1 (RD_RCUv01) Arduino Nano Mini Sumo board. Supports DRV8874 PH/EN dual motor drivers, 9 sensor inputs (with automatic A6/A7 analog handling), 3-bit tactical DIP switch, start button, IR start module, buzzer, status LED, and Bluetooth UART.",
+      "category": "Device Control",
+      "architectures": [
+        "avr"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/robiduck/Donatello_v1-1.0.0.zip",
+      "size": 10756,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-03T13:46:21Z"
+    },
+    {
       "repository_name": "Dono7/DonoLed",
       "repository_url": "https://github.com/Dono7/DonoLed",
       "name": "DonoLed",
@@ -127845,7 +127878,7 @@
       "repository_name": "flova-platform/flova-firmware",
       "repository_url": "https://github.com/flova-platform/flova-firmware",
       "name": "FlovaSDK",
-      "version": "0.6.2",
+      "version": "0.6.3",
       "version_history": [
         {
           "version": "0.2.0",
@@ -127914,11 +127947,15 @@
         {
           "version": "0.6.2",
           "seen_at": "2026-12-02T20:02:22.172Z"
+        },
+        {
+          "version": "0.6.3",
+          "seen_at": "2026-12-03T16:01:55.824Z"
         }
       ],
-      "release_count": 17,
+      "release_count": 18,
       "first_seen_at": "2026-09-05T22:02:05.225Z",
-      "last_seen_sha": "8eb3cfbbc7c4",
+      "last_seen_sha": "95758dfe287a",
       "author": "Flova",
       "maintainer": "Flova",
       "sentence": "Connect ESP32 and ESP8266 Arduino devices to Flova with bounded local-first datastreams.",
@@ -127931,9 +127968,9 @@
       "depends": [
         "ArduinoJson"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/flova-platform/FlovaSDK-0.6.2.zip",
-      "size": 369194,
-      "previous_version": "0.6.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/flova-platform/FlovaSDK-0.6.3.zip",
+      "size": 369453,
+      "previous_version": "0.6.2",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -127966,6 +128003,39 @@
       "github_language": "C++",
       "github_updated_at": "2026-05-12T17:22:56Z",
       "download_url": "https://github.com/hafidhh/FlowSensor-Arduino"
+    },
+    {
+      "repository_name": "FluxGarage/LED-Animator",
+      "repository_url": "https://github.com/FluxGarage/LED-Animator",
+      "name": "FluxGarage LED Animator",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-03T16:01:55.824Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-03T16:01:55.824Z",
+      "last_seen_sha": "c09264b9b994",
+      "author": "FluxGarage",
+      "maintainer": "FluxGarage",
+      "sentence": "Non-blocking animations for any combination of WS2812 LED modules: rings, jewels, sticks and matrices.",
+      "paragraph": "33 effects like Scanner, Raygun, Plasma Glow or Fire, made for robots and DIY builds. Works with Adafruit NeoPixel or FastLED. Design your animation in the browser with the LED Animator and copy the code.",
+      "category": "Display",
+      "architectures": [
+        "*"
+      ],
+      "depends": [
+        "Adafruit NeoPixel",
+        "FastLED"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/FluxGarage/FluxGarage_LED_Animator-1.0.0.zip",
+      "size": 305445,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-03T13:06:14Z"
     },
     {
       "repository_name": "FluxGarage/RoboEyes",
@@ -168352,6 +168422,64 @@
       "github_forks": 0,
       "github_language": "C++",
       "github_updated_at": "2026-11-03T17:41:30Z"
+    },
+    {
+      "repository_name": "robiduck/Leonardo_v1",
+      "repository_url": "https://github.com/robiduck/Leonardo_v1",
+      "name": "Leonardo_v1",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-03T16:01:55.824Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-03T16:01:55.824Z",
+      "last_seen_sha": "83c539998ee2",
+      "author": "robiduck",
+      "maintainer": "robiduck",
+      "sentence": "Robiduck Leonardo v1 General-Purpose Arduino Nano Robot Board Library",
+      "paragraph": "Official Arduino library for the Robiduck Leonardo v1 (Nano_Minikv2) general-purpose robot controller board. Supports TB6612FNG/ROB-14450 dual motor driver, D9 MOSFET PWM fan/output, 8-channel QTR-8A line sensors with calibration and PID error, digital I/O ports, 2-bit DIP switch, and Bluetooth UART control.",
+      "category": "Device Control",
+      "architectures": [
+        "avr"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/robiduck/Leonardo_v1-1.0.0.zip",
+      "size": 10938,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-03T13:56:26Z"
+    },
+    {
+      "repository_name": "robiduck/Leonardo_v2",
+      "repository_url": "https://github.com/robiduck/Leonardo_v2",
+      "name": "Leonardo_v2",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-03T16:01:55.824Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-03T16:01:55.824Z",
+      "last_seen_sha": "b04a73365198",
+      "author": "robiduck",
+      "maintainer": "robiduck",
+      "sentence": "Robiduck Leonardo v2 General-Purpose Arduino Nano Robot Board Library",
+      "paragraph": "Official Arduino library for the Robiduck Leonardo v2 (NanoMinikv3) general-purpose robot controller board. Supports AT8236 dual motor drivers, D11 MOSFET PWM fan/output, 8-channel QTR-8A line sensors with calibration and PID error, 3x digital I/O ports, 2-bit DIP switch, and Bluetooth UART control.",
+      "category": "Device Control",
+      "architectures": [
+        "avr"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/robiduck/Leonardo_v2-1.0.0.zip",
+      "size": 10739,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-03T13:33:51Z"
     },
     {
       "repository_name": "leomil72/leOS",
@@ -221277,16 +221405,20 @@
       "repository_name": "cielhaidir/openiot",
       "repository_url": "https://github.com/cielhaidir/openiot",
       "name": "OpenIoT",
-      "version": "0.3.3",
+      "version": "0.4.0",
       "version_history": [
         {
           "version": "0.3.3",
           "seen_at": "2026-12-02T06:04:17.715Z"
+        },
+        {
+          "version": "0.4.0",
+          "seen_at": "2026-12-03T16:01:55.824Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-12-02T06:04:17.715Z",
-      "last_seen_sha": "73559b8e07e4",
+      "last_seen_sha": "4fdefb5744cb",
       "author": "cielhaidir",
       "maintainer": "OpenIoT <admin@saidhr.my.id>",
       "sentence": "Connect ESP32 and ESP8266 boards to an OpenIoT cloud dashboard with Blynk-style virtual pins over MQTT/TLS.",
@@ -221299,8 +221431,9 @@
       "depends": [
         "PubSubClient"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/cielhaidir/OpenIoT-0.3.3.zip",
-      "size": 32731,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/cielhaidir/OpenIoT-0.4.0.zip",
+      "size": 34436,
+      "previous_version": "0.3.3",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -299313,7 +299446,7 @@
       "repository_name": "steamicc/arduino-steami",
       "repository_url": "https://github.com/steamicc/arduino-steami",
       "name": "STeaMi",
-      "version": "0.67.2",
+      "version": "0.67.3",
       "version_history": [
         {
           "version": "0.26.0",
@@ -299450,11 +299583,15 @@
         {
           "version": "0.67.2",
           "seen_at": "2026-12-03T14:02:18.235Z"
+        },
+        {
+          "version": "0.67.3",
+          "seen_at": "2026-12-03T16:01:55.824Z"
         }
       ],
-      "release_count": 34,
+      "release_count": 35,
       "first_seen_at": "2026-11-24T16:01:44.587Z",
-      "last_seen_sha": "95f50f721e8e",
+      "last_seen_sha": "ff7208672b6e",
       "author": "STeaMi contributors",
       "maintainer": "STeaMi contributors",
       "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
@@ -299466,9 +299603,9 @@
       "depends": [
         "STM32duinoBLE"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.67.2.zip",
-      "size": 523461,
-      "previous_version": "0.67.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.67.3.zip",
+      "size": 523534,
+      "previous_version": "0.67.2",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -312961,6 +313098,35 @@
       "download_url": "http://www.temboo.com/arduino"
     },
     {
+      "repository_name": "robiduck/temelcizgi_rushb",
+      "repository_url": "https://github.com/robiduck/temelcizgi_rushb",
+      "name": "temelcizgi_rushb",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-03T16:01:55.824Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-03T16:01:55.824Z",
+      "last_seen_sha": "8e4110c2408d",
+      "author": "robiduck",
+      "maintainer": "robiduck",
+      "sentence": "Robiduck Temel Seviye (RushB) Arduino Nano Line Follower Library",
+      "paragraph": "Official Arduino library for the Robiduck Temel Seviye (RushB) line follower robot board. Supports AT8236 dual motor drivers, 8-channel QTR-8A line sensor with dynamic black/white ground inversion and smooth PID error, 90-degree turns, active buzzer, RD50S obstacle sensor, 2-bit DIP switch, and servo output.",
+      "category": "Device Control",
+      "architectures": [
+        "avr"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/robiduck/temelcizgi_rushb-1.0.0.zip",
+      "size": 11977,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-03T13:04:48Z"
+    },
+    {
       "repository_name": "RobTillaart/Temperature",
       "repository_url": "https://github.com/RobTillaart/Temperature",
       "name": "Temperature",
@@ -315782,16 +315948,20 @@
       "repository_name": "thingsboard/thingsboard-client-sdk",
       "repository_url": "https://github.com/thingsboard/thingsboard-client-sdk",
       "name": "ThingsBoard",
-      "version": "0.15.0",
+      "version": "0.15.1",
       "version_history": [
         {
           "version": "0.15.0",
           "seen_at": "2026-06-10T08:53:37Z"
+        },
+        {
+          "version": "0.15.1",
+          "seen_at": "2026-12-03T16:01:55.824Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-06-10T08:53:37Z",
-      "last_seen_sha": "58defd1485ac",
+      "last_seen_sha": "74a5bc093756",
       "author": "ThingsBoard Team",
       "maintainer": "ThingsBoard Team",
       "sentence": "ThingsBoard library for Arduino.",
@@ -315800,16 +315970,18 @@
       "architectures": [
         "*"
       ],
-      "github_stars": 202,
-      "github_forks": 135,
-      "github_language": "C++",
-      "github_updated_at": "2026-06-09T16:43:13Z",
       "depends": [
         "ArduinoJson",
         "TBPubSubClient",
         "ArduinoHttpClient"
       ],
-      "download_url": "https://github.com/thingsboard/thingsboard-client-sdk"
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/thingsboard/ThingsBoard-0.15.1.zip",
+      "size": 331153,
+      "previous_version": "0.15.0",
+      "github_stars": 202,
+      "github_forks": 135,
+      "github_language": "C++",
+      "github_updated_at": "2026-06-09T16:43:13Z"
     },
     {
       "repository_name": "IoT-ThingsCloud/thingscloud-esp-sdk",
@@ -348172,7 +348344,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 160,
-    "with_github_metadata": 10352,
-    "total_dependencies": 5783
+    "with_github_metadata": 10357,
+    "total_dependencies": 5785
   }
 }

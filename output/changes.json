@@ -1,6 +1,1091 @@
 {
-  "since": "2026-12-03T15:02:07.472Z",
-  "new_libraries": [],
-  "updated_libraries": [],
+  "since": "2026-12-03T16:01:55.824Z",
+  "new_libraries": [
+    {
+      "repository_name": "robiduck/Donatello_v1",
+      "repository_url": "https://github.com/robiduck/Donatello_v1",
+      "name": "Donatello_v1",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-03T16:01:55.824Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-03T16:01:55.824Z",
+      "last_seen_sha": "df27137817e2",
+      "author": "robiduck",
+      "maintainer": "robiduck",
+      "sentence": "Robiduck Donatello v1 Mini Sumo Robot Controller Board Library",
+      "paragraph": "Official Arduino library for the Robiduck Donatello v1 (RD_RCUv01) Arduino Nano Mini Sumo board. Supports DRV8874 PH/EN dual motor drivers, 9 sensor inputs (with automatic A6/A7 analog handling), 3-bit tactical DIP switch, start button, IR start module, buzzer, status LED, and Bluetooth UART.",
+      "category": "Device Control",
+      "architectures": [
+        "avr"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/robiduck/Donatello_v1-1.0.0.zip",
+      "size": 10756,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-03T13:46:21Z"
+    },
+    {
+      "repository_name": "FluxGarage/LED-Animator",
+      "repository_url": "https://github.com/FluxGarage/LED-Animator",
+      "name": "FluxGarage LED Animator",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-03T16:01:55.824Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-03T16:01:55.824Z",
+      "last_seen_sha": "c09264b9b994",
+      "author": "FluxGarage",
+      "maintainer": "FluxGarage",
+      "sentence": "Non-blocking animations for any combination of WS2812 LED modules: rings, jewels, sticks and matrices.",
+      "paragraph": "33 effects like Scanner, Raygun, Plasma Glow or Fire, made for robots and DIY builds. Works with Adafruit NeoPixel or FastLED. Design your animation in the browser with the LED Animator and copy the code.",
+      "category": "Display",
+      "architectures": [
+        "*"
+      ],
+      "depends": [
+        "Adafruit NeoPixel",
+        "FastLED"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/FluxGarage/FluxGarage_LED_Animator-1.0.0.zip",
+      "size": 305445,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-03T13:06:14Z"
+    },
+    {
+      "repository_name": "robiduck/Leonardo_v1",
+      "repository_url": "https://github.com/robiduck/Leonardo_v1",
+      "name": "Leonardo_v1",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-03T16:01:55.824Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-03T16:01:55.824Z",
+      "last_seen_sha": "83c539998ee2",
+      "author": "robiduck",
+      "maintainer": "robiduck",
+      "sentence": "Robiduck Leonardo v1 General-Purpose Arduino Nano Robot Board Library",
+      "paragraph": "Official Arduino library for the Robiduck Leonardo v1 (Nano_Minikv2) general-purpose robot controller board. Supports TB6612FNG/ROB-14450 dual motor driver, D9 MOSFET PWM fan/output, 8-channel QTR-8A line sensors with calibration and PID error, digital I/O ports, 2-bit DIP switch, and Bluetooth UART control.",
+      "category": "Device Control",
+      "architectures": [
+        "avr"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/robiduck/Leonardo_v1-1.0.0.zip",
+      "size": 10938,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-03T13:56:26Z"
+    },
+    {
+      "repository_name": "robiduck/Leonardo_v2",
+      "repository_url": "https://github.com/robiduck/Leonardo_v2",
+      "name": "Leonardo_v2",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-03T16:01:55.824Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-03T16:01:55.824Z",
+      "last_seen_sha": "b04a73365198",
+      "author": "robiduck",
+      "maintainer": "robiduck",
+      "sentence": "Robiduck Leonardo v2 General-Purpose Arduino Nano Robot Board Library",
+      "paragraph": "Official Arduino library for the Robiduck Leonardo v2 (NanoMinikv3) general-purpose robot controller board. Supports AT8236 dual motor drivers, D11 MOSFET PWM fan/output, 8-channel QTR-8A line sensors with calibration and PID error, 3x digital I/O ports, 2-bit DIP switch, and Bluetooth UART control.",
+      "category": "Device Control",
+      "architectures": [
+        "avr"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/robiduck/Leonardo_v2-1.0.0.zip",
+      "size": 10739,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-03T13:33:51Z"
+    },
+    {
+      "repository_name": "robiduck/temelcizgi_rushb",
+      "repository_url": "https://github.com/robiduck/temelcizgi_rushb",
+      "name": "temelcizgi_rushb",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-03T16:01:55.824Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-03T16:01:55.824Z",
+      "last_seen_sha": "8e4110c2408d",
+      "author": "robiduck",
+      "maintainer": "robiduck",
+      "sentence": "Robiduck Temel Seviye (RushB) Arduino Nano Line Follower Library",
+      "paragraph": "Official Arduino library for the Robiduck Temel Seviye (RushB) line follower robot board. Supports AT8236 dual motor drivers, 8-channel QTR-8A line sensor with dynamic black/white ground inversion and smooth PID error, 90-degree turns, active buzzer, RD50S obstacle sensor, 2-bit DIP switch, and servo output.",
+      "category": "Device Control",
+      "architectures": [
+        "avr"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/robiduck/temelcizgi_rushb-1.0.0.zip",
+      "size": 11977,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-03T13:04:48Z"
+    }
+  ],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "shorepine/amy",
+        "repository_url": "https://github.com/shorepine/amy",
+        "name": "AMY Synthesizer",
+        "version": "1.2.214",
+        "version_history": [
+          {
+            "version": "1.2.18",
+            "seen_at": "2026-06-30T08:15:25Z"
+          },
+          {
+            "version": "1.2.18",
+            "seen_at": "2026-06-30T22:37:15.403Z"
+          },
+          {
+            "version": "1.2.19",
+            "seen_at": "2026-07-04T03:00:21.335Z"
+          },
+          {
+            "version": "1.2.20",
+            "seen_at": "2026-07-04T22:16:47.068Z"
+          },
+          {
+            "version": "1.2.21",
+            "seen_at": "2026-07-05T20:22:22.844Z"
+          },
+          {
+            "version": "1.2.22",
+            "seen_at": "2026-07-05T22:18:31.813Z"
+          },
+          {
+            "version": "1.2.24",
+            "seen_at": "2026-07-06T03:01:13.701Z"
+          },
+          {
+            "version": "1.2.26",
+            "seen_at": "2026-07-06T05:23:41.765Z"
+          },
+          {
+            "version": "1.2.27",
+            "seen_at": "2026-07-06T15:01:44.583Z"
+          },
+          {
+            "version": "1.2.28",
+            "seen_at": "2026-07-06T20:35:33.750Z"
+          },
+          {
+            "version": "1.2.29",
+            "seen_at": "2026-07-06T22:25:28.794Z"
+          },
+          {
+            "version": "1.2.31",
+            "seen_at": "2026-07-07T00:25:21.648Z"
+          },
+          {
+            "version": "1.2.32",
+            "seen_at": "2026-07-07T18:37:39.940Z"
+          },
+          {
+            "version": "1.2.33",
+            "seen_at": "2026-07-08T02:59:42.960Z"
+          },
+          {
+            "version": "1.2.34",
+            "seen_at": "2026-07-08T14:46:36.932Z"
+          },
+          {
+            "version": "1.2.37",
+            "seen_at": "2026-07-08T16:30:07.517Z"
+          },
+          {
+            "version": "1.2.38",
+            "seen_at": "2026-07-08T18:26:59.258Z"
+          },
+          {
+            "version": "1.2.39",
+            "seen_at": "2026-07-08T22:19:43.030Z"
+          },
+          {
+            "version": "1.2.40",
+            "seen_at": "2026-07-09T20:31:56.980Z"
+          },
+          {
+            "version": "1.2.41",
+            "seen_at": "2026-07-09T22:28:36.356Z"
+          },
+          {
+            "version": "1.2.43",
+            "seen_at": "2026-07-10T00:24:44.575Z"
+          },
+          {
+            "version": "1.2.45",
+            "seen_at": "2026-07-10T20:28:52.973Z"
+          },
+          {
+            "version": "1.2.47",
+            "seen_at": "2026-07-10T22:20:06.185Z"
+          },
+          {
+            "version": "1.2.51",
+            "seen_at": "2026-07-11T02:59:28.551Z"
+          },
+          {
+            "version": "1.2.54",
+            "seen_at": "2026-07-11T22:14:50.581Z"
+          },
+          {
+            "version": "1.2.55",
+            "seen_at": "2026-07-12T04:16:52.503Z"
+          },
+          {
+            "version": "1.2.58",
+            "seen_at": "2026-07-12T20:14:14.574Z"
+          },
+          {
+            "version": "1.2.59",
+            "seen_at": "2026-07-15T04:05:33.653Z"
+          },
+          {
+            "version": "1.2.60",
+            "seen_at": "2026-07-15T20:20:27.721Z"
+          },
+          {
+            "version": "1.2.61",
+            "seen_at": "2026-07-15T22:18:19.950Z"
+          },
+          {
+            "version": "1.2.63",
+            "seen_at": "2026-07-16T02:59:38.417Z"
+          },
+          {
+            "version": "1.2.64",
+            "seen_at": "2026-07-16T14:37:55.858Z"
+          },
+          {
+            "version": "1.2.67",
+            "seen_at": "2026-07-16T18:22:06.189Z"
+          },
+          {
+            "version": "1.2.68",
+            "seen_at": "2026-07-17T20:17:53.607Z"
+          },
+          {
+            "version": "1.2.69",
+            "seen_at": "2026-07-18T02:59:02.965Z"
+          },
+          {
+            "version": "1.2.72",
+            "seen_at": "2026-07-18T04:04:01.107Z"
+          },
+          {
+            "version": "1.2.74",
+            "seen_at": "2026-07-18T16:16:38.206Z"
+          },
+          {
+            "version": "1.2.75",
+            "seen_at": "2026-07-18T22:14:46.760Z"
+          },
+          {
+            "version": "1.2.76",
+            "seen_at": "2026-07-19T00:19:26.433Z"
+          },
+          {
+            "version": "1.2.77",
+            "seen_at": "2026-07-19T04:14:05.638Z"
+          },
+          {
+            "version": "1.2.79",
+            "seen_at": "2026-07-19T18:15:30.629Z"
+          },
+          {
+            "version": "1.2.81",
+            "seen_at": "2026-07-20T00:21:03.509Z"
+          },
+          {
+            "version": "1.2.83",
+            "seen_at": "2026-07-20T14:42:47.256Z"
+          },
+          {
+            "version": "1.2.84",
+            "seen_at": "2026-07-20T16:28:30.674Z"
+          },
+          {
+            "version": "1.2.86",
+            "seen_at": "2026-07-20T22:18:17.107Z"
+          },
+          {
+            "version": "1.2.87",
+            "seen_at": "2026-07-21T18:25:16.117Z"
+          },
+          {
+            "version": "1.2.88",
+            "seen_at": "2026-07-24T02:59:21.347Z"
+          },
+          {
+            "version": "1.2.89",
+            "seen_at": "2026-07-24T04:07:35.750Z"
+          },
+          {
+            "version": "1.2.90",
+            "seen_at": "2026-07-24T14:32:04.454Z"
+          },
+          {
+            "version": "1.2.92",
+            "seen_at": "2026-07-24T16:30:04.549Z"
+          },
+          {
+            "version": "1.2.93",
+            "seen_at": "2026-07-25T02:59:15.449Z"
+          },
+          {
+            "version": "1.2.96",
+            "seen_at": "2026-07-26T18:18:14.714Z"
+          },
+          {
+            "version": "1.2.99",
+            "seen_at": "2026-07-27T16:40:54.893Z"
+          },
+          {
+            "version": "1.2.101",
+            "seen_at": "2026-07-27T18:28:44.735Z"
+          },
+          {
+            "version": "1.2.102",
+            "seen_at": "2026-07-27T20:28:19.495Z"
+          },
+          {
+            "version": "1.2.104",
+            "seen_at": "2026-07-28T00:19:34.417Z"
+          },
+          {
+            "version": "1.2.106",
+            "seen_at": "2026-07-29T02:59:33.159Z"
+          },
+          {
+            "version": "1.2.108",
+            "seen_at": "2026-07-29T16:28:04.217Z"
+          },
+          {
+            "version": "1.2.110",
+            "seen_at": "2026-08-01T22:16:48.472Z"
+          },
+          {
+            "version": "1.2.111",
+            "seen_at": "2026-08-02T05:59:14.397Z"
+          },
+          {
+            "version": "1.2.115",
+            "seen_at": "2026-08-02T16:18:26.451Z"
+          },
+          {
+            "version": "1.2.117",
+            "seen_at": "2026-08-02T22:16:34.537Z"
+          },
+          {
+            "version": "1.2.118",
+            "seen_at": "2026-08-03T00:21:37.921Z"
+          },
+          {
+            "version": "1.2.119",
+            "seen_at": "2026-08-03T14:58:49.725Z"
+          },
+          {
+            "version": "1.2.120",
+            "seen_at": "2026-08-03T18:32:04.501Z"
+          },
+          {
+            "version": "1.2.121",
+            "seen_at": "2026-08-04T02:59:22.399Z"
+          },
+          {
+            "version": "1.2.123",
+            "seen_at": "2026-08-07T18:14:01.614Z"
+          },
+          {
+            "version": "1.2.126",
+            "seen_at": "2026-08-08T10:07:17.549Z"
+          },
+          {
+            "version": "1.2.129",
+            "seen_at": "2026-08-09T00:07:42.976Z"
+          },
+          {
+            "version": "1.2.130",
+            "seen_at": "2026-08-09T10:08:59.980Z"
+          },
+          {
+            "version": "1.2.132",
+            "seen_at": "2026-08-10T10:26:44.481Z"
+          },
+          {
+            "version": "1.2.133",
+            "seen_at": "2026-08-10T12:12:57.774Z"
+          },
+          {
+            "version": "1.2.135",
+            "seen_at": "2026-08-10T22:11:00.687Z"
+          },
+          {
+            "version": "1.2.136",
+            "seen_at": "2026-08-11T00:09:17.950Z"
+          },
+          {
+            "version": "1.2.137",
+            "seen_at": "2026-08-12T10:21:28.759Z"
+          },
+          {
+            "version": "1.2.138",
+            "seen_at": "2026-08-12T22:13:18.388Z"
+          },
+          {
+            "version": "1.2.141",
+            "seen_at": "2026-08-13T00:13:36.907Z"
+          },
+          {
+            "version": "1.2.142",
+            "seen_at": "2026-08-13T10:22:17.995Z"
+          },
+          {
+            "version": "1.2.143",
+            "seen_at": "2026-08-14T00:13:53.608Z"
+          },
+          {
+            "version": "1.2.144",
+            "seen_at": "2026-08-14T10:19:48.209Z"
+          },
+          {
+            "version": "1.2.145",
+            "seen_at": "2026-08-14T12:12:54.999Z"
+          },
+          {
+            "version": "1.2.148",
+            "seen_at": "2026-08-17T00:04:24.103Z"
+          },
+          {
+            "version": "1.2.150",
+            "seen_at": "2026-08-17T02:25:02.433Z"
+          },
+          {
+            "version": "1.2.151",
+            "seen_at": "2026-08-19T04:11:51.866Z"
+          },
+          {
+            "version": "1.2.152",
+            "seen_at": "2026-08-19T14:10:10.648Z"
+          },
+          {
+            "version": "1.2.153",
+            "seen_at": "2026-08-19T22:04:17.401Z"
+          },
+          {
+            "version": "1.2.154",
+            "seen_at": "2026-08-20T04:12:09.635Z"
+          },
+          {
+            "version": "1.2.155",
+            "seen_at": "2026-08-21T02:27:02.881Z"
+          },
+          {
+            "version": "1.2.157",
+            "seen_at": "2026-08-21T16:06:14.236Z"
+          },
+          {
+            "version": "1.2.158",
+            "seen_at": "2026-08-25T02:23:51.532Z"
+          },
+          {
+            "version": "1.2.159",
+            "seen_at": "2026-08-26T04:12:41.856Z"
+          },
+          {
+            "version": "1.2.160",
+            "seen_at": "2026-08-27T02:31:05.031Z"
+          },
+          {
+            "version": "1.2.162",
+            "seen_at": "2026-08-29T20:02:12.993Z"
+          },
+          {
+            "version": "1.2.163",
+            "seen_at": "2026-08-31T04:03:26.874Z"
+          },
+          {
+            "version": "1.2.164",
+            "seen_at": "2026-09-08T02:03:47.769Z"
+          },
+          {
+            "version": "1.2.165",
+            "seen_at": "2026-09-09T02:03:40.462Z"
+          },
+          {
+            "version": "1.2.166",
+            "seen_at": "2026-09-10T02:03:47.563Z"
+          },
+          {
+            "version": "1.2.167",
+            "seen_at": "2026-09-13T18:02:37.095Z"
+          },
+          {
+            "version": "1.2.168",
+            "seen_at": "2026-09-16T02:03:39.000Z"
+          },
+          {
+            "version": "1.2.171",
+            "seen_at": "2026-09-16T04:02:52.896Z"
+          },
+          {
+            "version": "1.2.172",
+            "seen_at": "2026-09-21T14:03:04.055Z"
+          },
+          {
+            "version": "1.2.173",
+            "seen_at": "2026-09-22T14:02:54.266Z"
+          },
+          {
+            "version": "1.2.174",
+            "seen_at": "2026-09-22T16:03:05.841Z"
+          },
+          {
+            "version": "1.2.176",
+            "seen_at": "2026-09-23T00:06:45.817Z"
+          },
+          {
+            "version": "1.2.178",
+            "seen_at": "2026-09-24T14:03:09.186Z"
+          },
+          {
+            "version": "1.2.179",
+            "seen_at": "2026-09-25T14:03:08.490Z"
+          },
+          {
+            "version": "1.2.180",
+            "seen_at": "2026-09-25T20:02:35.810Z"
+          },
+          {
+            "version": "1.2.182",
+            "seen_at": "2026-09-28T04:04:00.552Z"
+          },
+          {
+            "version": "1.2.183",
+            "seen_at": "2026-09-28T18:03:57.674Z"
+          },
+          {
+            "version": "1.2.184",
+            "seen_at": "2026-09-29T00:07:41.225Z"
+          },
+          {
+            "version": "1.2.185",
+            "seen_at": "2026-09-29T02:08:05.021Z"
+          },
+          {
+            "version": "1.2.187",
+            "seen_at": "2026-09-29T14:02:33.451Z"
+          },
+          {
+            "version": "1.2.188",
+            "seen_at": "2026-10-01T06:04:30.518Z"
+          },
+          {
+            "version": "1.2.189",
+            "seen_at": "2026-10-03T14:48:43.251Z"
+          },
+          {
+            "version": "1.2.190",
+            "seen_at": "2026-10-03T16:12:54.014Z"
+          },
+          {
+            "version": "1.2.191",
+            "seen_at": "2026-10-06T14:03:04.774Z"
+          },
+          {
+            "version": "1.2.192",
+            "seen_at": "2026-10-08T14:03:01.711Z"
+          },
+          {
+            "version": "1.2.196",
+            "seen_at": "2026-10-13T04:07:38.403Z"
+          },
+          {
+            "version": "1.2.197",
+            "seen_at": "2026-10-13T14:05:22.652Z"
+          },
+          {
+            "version": "1.2.199",
+            "seen_at": "2026-10-14T14:02:46.992Z"
+          },
+          {
+            "version": "1.2.200",
+            "seen_at": "2026-10-14T20:02:44.879Z"
+          },
+          {
+            "version": "1.2.203",
+            "seen_at": "2026-10-23T00:06:32.675Z"
+          },
+          {
+            "version": "1.2.204",
+            "seen_at": "2026-10-23T02:05:53.424Z"
+          },
+          {
+            "version": "1.2.206",
+            "seen_at": "2026-10-27T14:03:46.053Z"
+          },
+          {
+            "version": "1.2.207",
+            "seen_at": "2026-10-28T00:05:09.950Z"
+          },
+          {
+            "version": "1.2.208",
+            "seen_at": "2026-10-28T16:02:28.016Z"
+          },
+          {
+            "version": "1.2.209",
+            "seen_at": "2026-11-07T18:01:36.898Z"
+          },
+          {
+            "version": "1.2.210",
+            "seen_at": "2026-11-09T02:02:48.945Z"
+          },
+          {
+            "version": "1.2.211",
+            "seen_at": "2026-11-16T16:01:52.706Z"
+          },
+          {
+            "version": "1.2.212",
+            "seen_at": "2026-12-02T02:04:26.283Z"
+          },
+          {
+            "version": "1.2.213",
+            "seen_at": "2026-12-03T06:04:16.857Z"
+          },
+          {
+            "version": "1.2.214",
+            "seen_at": "2026-12-03T16:01:55.824Z"
+          }
+        ],
+        "release_count": 132,
+        "first_seen_at": "2026-06-30T08:15:25Z",
+        "last_seen_sha": "0f7e2f5087c2",
+        "author": "Brian Whitman <brian@variogram.com>, DAn Ellis <dan.ellis@gmail.com>",
+        "maintainer": "Brian Whitman <brian@variogram.com>",
+        "sentence": "AMY, the Music Synthesizer Library",
+        "paragraph": "AMY supports many types of oscillators, filters, envelopes, analog, FM, PCM, Karplus-strong, reverb, chorus, echo",
+        "category": "Signal Input/Output",
+        "architectures": [
+          "esp32",
+          "stm32",
+          "rp2040",
+          "mbed_rp2040",
+          "rp2350",
+          "mbed_rp2350",
+          "teensy",
+          "STM32F1",
+          "STM32F4",
+          "STM32H7",
+          "nrf52",
+          "samd",
+          "avr"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/shorepine/AMY_Synthesizer-1.2.214.zip",
+        "size": 44722864,
+        "previous_version": "1.2.213",
+        "github_stars": 652,
+        "github_forks": 49,
+        "github_language": "C",
+        "github_updated_at": "2026-06-30T21:59:06Z"
+      },
+      "old_version": "1.2.213",
+      "new_version": "1.2.214"
+    },
+    {
+      "library": {
+        "repository_name": "flova-platform/flova-firmware",
+        "repository_url": "https://github.com/flova-platform/flova-firmware",
+        "name": "FlovaSDK",
+        "version": "0.6.3",
+        "version_history": [
+          {
+            "version": "0.2.0",
+            "seen_at": "2026-09-05T22:02:05.225Z"
+          },
+          {
+            "version": "0.3.1",
+            "seen_at": "2026-09-12T12:03:14.232Z"
+          },
+          {
+            "version": "0.3.3",
+            "seen_at": "2026-09-12T14:02:11.454Z"
+          },
+          {
+            "version": "0.3.4",
+            "seen_at": "2026-09-12T20:02:25.988Z"
+          },
+          {
+            "version": "0.3.5",
+            "seen_at": "2026-09-14T12:04:01.232Z"
+          },
+          {
+            "version": "0.3.7",
+            "seen_at": "2026-09-27T16:02:46.454Z"
+          },
+          {
+            "version": "0.3.9",
+            "seen_at": "2026-10-03T14:48:43.251Z"
+          },
+          {
+            "version": "0.3.10",
+            "seen_at": "2026-10-08T12:04:02.053Z"
+          },
+          {
+            "version": "0.3.11",
+            "seen_at": "2026-10-09T20:02:49.656Z"
+          },
+          {
+            "version": "0.3.12",
+            "seen_at": "2026-10-11T22:02:27.696Z"
+          },
+          {
+            "version": "0.5.1",
+            "seen_at": "2026-11-20T14:01:30.580Z"
+          },
+          {
+            "version": "0.5.2",
+            "seen_at": "2026-11-23T18:01:49.221Z"
+          },
+          {
+            "version": "0.5.3",
+            "seen_at": "2026-11-27T18:01:49.125Z"
+          },
+          {
+            "version": "0.5.4",
+            "seen_at": "2026-11-27T22:01:44.383Z"
+          },
+          {
+            "version": "0.6.0",
+            "seen_at": "2026-12-02T10:01:50.909Z"
+          },
+          {
+            "version": "0.6.1",
+            "seen_at": "2026-12-02T14:02:02.311Z"
+          },
+          {
+            "version": "0.6.2",
+            "seen_at": "2026-12-02T20:02:22.172Z"
+          },
+          {
+            "version": "0.6.3",
+            "seen_at": "2026-12-03T16:01:55.824Z"
+          }
+        ],
+        "release_count": 18,
+        "first_seen_at": "2026-09-05T22:02:05.225Z",
+        "last_seen_sha": "95758dfe287a",
+        "author": "Flova",
+        "maintainer": "Flova",
+        "sentence": "Connect ESP32 and ESP8266 Arduino devices to Flova with bounded local-first datastreams.",
+        "paragraph": "Provides provisioning, secure Device Link transport, persistence, scheduling, and OTA services for ESP32 and ESP8266.",
+        "category": "Communication",
+        "architectures": [
+          "esp32",
+          "esp8266"
+        ],
+        "depends": [
+          "ArduinoJson"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/flova-platform/FlovaSDK-0.6.3.zip",
+        "size": 369453,
+        "previous_version": "0.6.2",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-09-05T19:32:39Z"
+      },
+      "old_version": "0.6.2",
+      "new_version": "0.6.3"
+    },
+    {
+      "library": {
+        "repository_name": "cielhaidir/openiot",
+        "repository_url": "https://github.com/cielhaidir/openiot",
+        "name": "OpenIoT",
+        "version": "0.4.0",
+        "version_history": [
+          {
+            "version": "0.3.3",
+            "seen_at": "2026-12-02T06:04:17.715Z"
+          },
+          {
+            "version": "0.4.0",
+            "seen_at": "2026-12-03T16:01:55.824Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-12-02T06:04:17.715Z",
+        "last_seen_sha": "4fdefb5744cb",
+        "author": "cielhaidir",
+        "maintainer": "OpenIoT <admin@saidhr.my.id>",
+        "sentence": "Connect ESP32 and ESP8266 boards to an OpenIoT cloud dashboard with Blynk-style virtual pins over MQTT/TLS.",
+        "paragraph": "Send sensor data with write(V1, value) and react to dashboard actions with ON_WRITE(V2). Includes TLS with bundled root CAs, auto-reconnect, online/offline status, state sync on reconnect, a WiFi setup portal (no credentials in code) and secure OTA firmware updates from the dashboard.",
+        "category": "Communication",
+        "architectures": [
+          "esp32",
+          "esp8266"
+        ],
+        "depends": [
+          "PubSubClient"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/cielhaidir/OpenIoT-0.4.0.zip",
+        "size": 34436,
+        "previous_version": "0.3.3",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-12-02T02:58:24Z"
+      },
+      "old_version": "0.3.3",
+      "new_version": "0.4.0"
+    },
+    {
+      "library": {
+        "repository_name": "steamicc/arduino-steami",
+        "repository_url": "https://github.com/steamicc/arduino-steami",
+        "name": "STeaMi",
+        "version": "0.67.3",
+        "version_history": [
+          {
+            "version": "0.26.0",
+            "seen_at": "2026-11-24T16:01:44.587Z"
+          },
+          {
+            "version": "0.26.1",
+            "seen_at": "2026-11-24T18:01:47.502Z"
+          },
+          {
+            "version": "0.28.0",
+            "seen_at": "2026-11-24T22:01:43.272Z"
+          },
+          {
+            "version": "0.30.0",
+            "seen_at": "2026-11-25T00:04:18.967Z"
+          },
+          {
+            "version": "0.31.0",
+            "seen_at": "2026-11-25T12:03:04.397Z"
+          },
+          {
+            "version": "0.32.0",
+            "seen_at": "2026-11-25T14:01:49.503Z"
+          },
+          {
+            "version": "0.34.0",
+            "seen_at": "2026-11-25T18:01:43.813Z"
+          },
+          {
+            "version": "0.36.0",
+            "seen_at": "2026-11-26T06:03:09.865Z"
+          },
+          {
+            "version": "0.36.2",
+            "seen_at": "2026-11-26T08:01:57.399Z"
+          },
+          {
+            "version": "0.37.0",
+            "seen_at": "2026-11-26T10:01:31.462Z"
+          },
+          {
+            "version": "0.38.0",
+            "seen_at": "2026-11-26T16:01:37.350Z"
+          },
+          {
+            "version": "0.39.0",
+            "seen_at": "2026-11-26T18:01:47.875Z"
+          },
+          {
+            "version": "0.39.1",
+            "seen_at": "2026-11-27T06:03:18.909Z"
+          },
+          {
+            "version": "0.40.0",
+            "seen_at": "2026-11-27T12:03:11.693Z"
+          },
+          {
+            "version": "0.41.0",
+            "seen_at": "2026-11-27T18:01:49.125Z"
+          },
+          {
+            "version": "0.44.0",
+            "seen_at": "2026-11-28T08:01:40.302Z"
+          },
+          {
+            "version": "0.46.0",
+            "seen_at": "2026-11-28T10:01:36.452Z"
+          },
+          {
+            "version": "0.46.1",
+            "seen_at": "2026-11-28T12:02:01.806Z"
+          },
+          {
+            "version": "0.46.5",
+            "seen_at": "2026-11-28T16:01:37.039Z"
+          },
+          {
+            "version": "0.46.7",
+            "seen_at": "2026-11-28T18:01:31.846Z"
+          },
+          {
+            "version": "0.47.0",
+            "seen_at": "2026-11-28T20:01:14.646Z"
+          },
+          {
+            "version": "0.47.1",
+            "seen_at": "2026-11-29T00:04:54.753Z"
+          },
+          {
+            "version": "0.48.1",
+            "seen_at": "2026-11-29T08:01:52.454Z"
+          },
+          {
+            "version": "0.50.0",
+            "seen_at": "2026-11-29T10:01:36.943Z"
+          },
+          {
+            "version": "0.50.1",
+            "seen_at": "2026-11-30T10:01:52.782Z"
+          },
+          {
+            "version": "0.50.2",
+            "seen_at": "2026-11-30T12:03:07.037Z"
+          },
+          {
+            "version": "0.59.0",
+            "seen_at": "2026-12-02T08:02:31.951Z"
+          },
+          {
+            "version": "0.59.5",
+            "seen_at": "2026-12-02T10:01:50.909Z"
+          },
+          {
+            "version": "0.61.1",
+            "seen_at": "2026-12-02T12:04:01.299Z"
+          },
+          {
+            "version": "0.64.0",
+            "seen_at": "2026-12-02T14:02:02.311Z"
+          },
+          {
+            "version": "0.65.0",
+            "seen_at": "2026-12-02T16:02:11.420Z"
+          },
+          {
+            "version": "0.65.1",
+            "seen_at": "2026-12-02T22:02:03.472Z"
+          },
+          {
+            "version": "0.67.1",
+            "seen_at": "2026-12-03T12:02:28.672Z"
+          },
+          {
+            "version": "0.67.2",
+            "seen_at": "2026-12-03T14:02:18.235Z"
+          },
+          {
+            "version": "0.67.3",
+            "seen_at": "2026-12-03T16:01:55.824Z"
+          }
+        ],
+        "release_count": 35,
+        "first_seen_at": "2026-11-24T16:01:44.587Z",
+        "last_seen_sha": "ff7208672b6e",
+        "author": "STeaMi contributors",
+        "maintainer": "STeaMi contributors",
+        "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+        "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+        "category": "Sensors",
+        "architectures": [
+          "stm32"
+        ],
+        "depends": [
+          "STM32duinoBLE"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.67.3.zip",
+        "size": 523534,
+        "previous_version": "0.67.2",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-11-24T13:14:31Z"
+      },
+      "old_version": "0.67.2",
+      "new_version": "0.67.3"
+    },
+    {
+      "library": {
+        "repository_name": "thingsboard/thingsboard-client-sdk",
+        "repository_url": "https://github.com/thingsboard/thingsboard-client-sdk",
+        "name": "ThingsBoard",
+        "version": "0.15.1",
+        "version_history": [
+          {
+            "version": "0.15.0",
+            "seen_at": "2026-06-10T08:53:37Z"
+          },
+          {
+            "version": "0.15.1",
+            "seen_at": "2026-12-03T16:01:55.824Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-06-10T08:53:37Z",
+        "last_seen_sha": "74a5bc093756",
+        "author": "ThingsBoard Team",
+        "maintainer": "ThingsBoard Team",
+        "sentence": "ThingsBoard library for Arduino.",
+        "paragraph": "Arduino library to connect with ThingsBoard IoT Platform over MQTT or HTTP/S",
+        "category": "Communication",
+        "architectures": [
+          "*"
+        ],
+        "depends": [
+          "ArduinoJson",
+          "TBPubSubClient",
+          "ArduinoHttpClient"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/thingsboard/ThingsBoard-0.15.1.zip",
+        "size": 331153,
+        "previous_version": "0.15.0",
+        "github_stars": 202,
+        "github_forks": 135,
+        "github_language": "C++",
+        "github_updated_at": "2026-06-09T16:43:13Z"
+      },
+      "old_version": "0.15.0",
+      "new_version": "0.15.1"
+    }
+  ],
   "removed_libraries": []
 }

@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-03T19:01:43.031Z",
+  "enhanced_at": "2026-12-03T20:02:00.381Z",
   "total_libraries": 10564,
-  "index_etag": "W/\"c72410cc5e1d738f401f285c61eb2cdb\"",
-  "index_last_modified": "Thu, 03 Dec 2026 19:00:18 GMT",
+  "index_etag": "W/\"2fd0603633e71913b2949cd7f6ba11b6\"",
+  "index_last_modified": "Thu, 03 Dec 2026 20:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -149023,7 +149023,7 @@
       "repository_name": "syntax1269/I2C-microSD-Expansion",
       "repository_url": "https://github.com/syntax1269/I2C-microSD-Expansion",
       "name": "I2C_microSD_Expansion",
-      "version": "0.1.50",
+      "version": "0.1.52",
       "version_history": [
         {
           "version": "0.1.45",
@@ -149036,11 +149036,15 @@
         {
           "version": "0.1.50",
           "seen_at": "2026-11-20T22:01:35.833Z"
+        },
+        {
+          "version": "0.1.52",
+          "seen_at": "2026-12-03T20:02:00.238Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-11-19T12:02:11.747Z",
-      "last_seen_sha": "9c2c49e57b13",
+      "last_seen_sha": "b64767709454",
       "author": "I2C microSD Expansion contributors",
       "maintainer": "I2C microSD Expansion contributors",
       "sentence": "Arduino host library for the I²C microSD Expansion — SD-card storage over just 2 wires (I2C).",
@@ -149049,9 +149053,9 @@
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/syntax1269/I2C_microSD_Expansion-0.1.50.zip",
-      "size": 162964,
-      "previous_version": "0.1.49",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/syntax1269/I2C_microSD_Expansion-0.1.52.zip",
+      "size": 209864,
+      "previous_version": "0.1.50",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -282439,29 +282443,35 @@
       "repository_name": "Gjorgjevikj/SmoothProgress",
       "repository_url": "https://github.com/Gjorgjevikj/SmoothProgress",
       "name": "SmoothProgress",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "version_history": [
         {
           "version": "1.0.1",
           "seen_at": "2025-07-21T16:15:10Z"
+        },
+        {
+          "version": "1.1.0",
+          "seen_at": "2026-12-03T20:02:00.238Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2025-07-21T16:15:10Z",
-      "last_seen_sha": "88a07e522646",
+      "last_seen_sha": "0eb96dc52265",
       "author": "Dejan Gjorgjevikj <dejan.gjorgjevikj@gmail.com>",
       "maintainer": "Dejan Gjorgjevikj <dejan.gjorgjevikj@gmail.com>",
-      "sentence": "Smooth progress bar for character LCD displays",
+      "sentence": "Smooth (pixel-by-pixel) horizontal and vertical progress bars for character LCD displays (16x2, 20x4, ...).",
       "paragraph": "Allows showing up to 4 independent smooth progress bars on a single character LCD displays like 1602, 2004, 1604, ... Supports horizontal and vertical progress bars. Supports several (predefined) or user defined visual styles for the progress bars. Enables storing data for the styles in RAM or FLASH (PROGMEM). Uses LiquidCrystal (LiquidCrystal_I2C, hd44780), or mostly any library for character LCD displays that use Hitachi HD44780 or compatible controller that implements write(uint8_t), setCursor(uint8_t, uint8_t) and createChar(uint8_t, uint8_t[]) member functions. Supports parallel use of multiple character LCD displays.",
       "category": "Display",
       "architectures": [
         "*"
       ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Gjorgjevikj/SmoothProgress-1.1.0.zip",
+      "size": 294301,
+      "previous_version": "1.0.1",
       "github_stars": 15,
       "github_forks": 2,
       "github_language": "C",
-      "github_updated_at": "2025-11-22T07:20:23Z",
-      "download_url": "https://github.com/Gjorgjevikj/SmoothProgress.git"
+      "github_updated_at": "2025-11-22T07:20:23Z"
     },
     {
       "repository_name": "giannivh/SmoothThermistor",
@@ -292432,20 +292442,24 @@
       "repository_name": "sparkfun/SparkFun_GM-X02B_Arduino_Library",
       "repository_url": "https://github.com/sparkfun/SparkFun_GM-X02B_Arduino_Library",
       "name": "SparkFun Qwiic Gas Sensor GM-X02B",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "version_history": [
         {
           "version": "1.0.0",
           "seen_at": "2026-11-13T02:01:54.012Z"
+        },
+        {
+          "version": "1.0.1",
+          "seen_at": "2026-12-03T20:02:00.238Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-11-13T02:01:54.012Z",
-      "last_seen_sha": "d1a811402b8c",
+      "last_seen_sha": "0cc4bf0b03d6",
       "author": "SparkFun Electronics <techsupport@sparkfun.com>",
-      "maintainer": "SparkFun Electronics <sparkfun.com>",
+      "maintainer": "SparkFun Electronics <https://www.sparkfun.com>",
       "sentence": "An Arduino library for the SparkFun Qwiic MEMS gas sensor breakouts built on the Winsen GM-x02B sensor family",
-      "paragraph": "One library for all nine SparkFun Qwiic MEMS gas sensor boards: GM-102B (NO2), GM-202B (alcohol and smoke), GM-302B (ethanol), GM-402B (methane and propane), GM-502B (VOC), GM-512B (breath odor), GM-602B (hydrogen sulfide, H2S), GM-702B (carbon monoxide, CO) and GM-802B (ammonia, NH3). Reads the Winsen sensing element through the onboard ADC101C021 I2C ADC and provides raw counts, output voltage, sensor resistance, a direction-normalized clean-air gas response, hardware threshold alerts, and hardware peak tracking. Handles the GM-102B's inverted response curve automatically, so one sketch works with any board in the family.",
+      "paragraph": "One library for all nine SparkFun Qwiic MEMS gas sensor boards: GM-102B (NO2), GM-202B (ethanol and smoke), GM-302B (alcohol and ethanol), GM-402B (methane and propane), GM-502B (VOC), GM-512B (breath odor), GM-602B (hydrogen sulfide, H2S), GM-702B (carbon monoxide, CO) and GM-802B (ammonia, NH3). Reads the Winsen sensing element through the onboard ADC101C021 I2C ADC and provides raw counts, output voltage, sensor resistance, a direction-normalized clean-air gas response, hardware threshold alerts, and hardware peak tracking. Handles the GM-102B's inverted response curve automatically, so one sketch works with any board in the family.",
       "category": "Sensors",
       "architectures": [
         "*"
@@ -292453,8 +292467,9 @@
       "depends": [
         "SparkFun Toolkit"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/sparkfun/SparkFun_Qwiic_Gas_Sensor_GM_X02B-1.0.0.zip",
-      "size": 746476,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/sparkfun/SparkFun_Qwiic_Gas_Sensor_GM_X02B-1.0.1.zip",
+      "size": 749030,
+      "previous_version": "1.0.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",

@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-03T13:03:51.542Z",
+  "enhanced_at": "2026-12-03T14:02:18.382Z",
   "total_libraries": 10557,
-  "index_etag": "W/\"da5c00b9c315a2a43471a5344d414a24\"",
-  "index_last_modified": "Thu, 03 Dec 2026 13:00:19 GMT",
+  "index_etag": "W/\"26e75b4483ee998bfaf48d1c9ff609d7\"",
+  "index_last_modified": "Thu, 03 Dec 2026 14:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -64391,7 +64391,7 @@
       "repository_name": "tkhoi0821-svg/Casio-classwiz-880BTG-lib",
       "repository_url": "https://github.com/tkhoi0821-svg/Casio-classwiz-880BTG-lib",
       "name": "CasioST75256",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "version_history": [
         {
           "version": "0.6.0",
@@ -64416,23 +64416,27 @@
         {
           "version": "1.2.0",
           "seen_at": "2026-10-25T10:02:37.676Z"
+        },
+        {
+          "version": "1.3.0",
+          "seen_at": "2026-12-03T14:02:18.235Z"
         }
       ],
-      "release_count": 6,
+      "release_count": 7,
       "first_seen_at": "2026-10-17T18:02:43.447Z",
-      "last_seen_sha": "a78ef8a0e91c",
+      "last_seen_sha": "1eb4a8326ba3",
       "author": "GrayKazu",
       "maintainer": "GrayKazu",
-      "sentence": "Driver for the ST75256 192x63 LCD (+ icon row) of the fake Casio fx-880BTG: Unicode fonts (VI, TH, ZH) and icons, QR codes, WraithUI widgets with keyboard, haunted FX, MJPEG and C2V video.",
+      "sentence": "Driver for the ST75256 192x63 LCD (+ icon row) of the fake Casio fx-880BTG: natural-display scientific calculator (CasioMath, CasioCalc), Unicode fonts and icons, QR codes, WraithUI widgets, haunted FX, MJPEG and C2V video.",
       "paragraph": "4-gray framebuffer with diff-based partial refresh, rotation, fonts, shapes, gauges, graphs, dithering, bitmaps, icon row, plus haunted FX (glitch, static, melt, ghost trails, CRT-off). Tested on ESP32-S3, SPI mode 0.",
       "category": "Display",
       "architectures": [
         "*"
       ],
       "license": "MIT",
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/tkhoi0821-svg/CasioST75256-1.2.0.zip",
-      "size": 1164191,
-      "previous_version": "1.1.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/tkhoi0821-svg/CasioST75256-1.3.0.zip",
+      "size": 1191620,
+      "previous_version": "1.2.0",
       "github_stars": 1,
       "github_forks": 0,
       "github_language": "C",
@@ -187113,7 +187117,7 @@
       "repository_name": "tarcinrobotics/MbedoConnect-Arduino",
       "repository_url": "https://github.com/tarcinrobotics/MbedoConnect-Arduino",
       "name": "MbedoConnect",
-      "version": "1.6.2",
+      "version": "1.6.3",
       "version_history": [
         {
           "version": "1.4.2",
@@ -187138,11 +187142,15 @@
         {
           "version": "1.6.2",
           "seen_at": "2026-12-03T12:02:28.672Z"
+        },
+        {
+          "version": "1.6.3",
+          "seen_at": "2026-12-03T14:02:18.235Z"
         }
       ],
-      "release_count": 6,
+      "release_count": 7,
       "first_seen_at": "2026-12-02T12:04:01.299Z",
-      "last_seen_sha": "95b8288f444d",
+      "last_seen_sha": "1a088f7fdc13",
       "author": "Tarcin Robotic LLP <support@tarcin.in>",
       "maintainer": "Tarcin Robotic LLP <support@tarcin.in>",
       "sentence": "Official lightweight HTTPS telemetry & Spaces control client for Mbedo Connect IoT platform.",
@@ -187154,9 +187162,9 @@
       "depends": [
         "ArduinoJson"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/tarcinrobotics/MbedoConnect-1.6.2.zip",
-      "size": 115598,
-      "previous_version": "1.6.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/tarcinrobotics/MbedoConnect-1.6.3.zip",
+      "size": 116443,
+      "previous_version": "1.6.2",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -299305,7 +299313,7 @@
       "repository_name": "steamicc/arduino-steami",
       "repository_url": "https://github.com/steamicc/arduino-steami",
       "name": "STeaMi",
-      "version": "0.67.1",
+      "version": "0.67.2",
       "version_history": [
         {
           "version": "0.26.0",
@@ -299438,11 +299446,15 @@
         {
           "version": "0.67.1",
           "seen_at": "2026-12-03T12:02:28.672Z"
+        },
+        {
+          "version": "0.67.2",
+          "seen_at": "2026-12-03T14:02:18.235Z"
         }
       ],
-      "release_count": 33,
+      "release_count": 34,
       "first_seen_at": "2026-11-24T16:01:44.587Z",
-      "last_seen_sha": "b4996bfbc366",
+      "last_seen_sha": "95f50f721e8e",
       "author": "STeaMi contributors",
       "maintainer": "STeaMi contributors",
       "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
@@ -299454,9 +299466,9 @@
       "depends": [
         "STM32duinoBLE"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.67.1.zip",
-      "size": 523063,
-      "previous_version": "0.65.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.67.2.zip",
+      "size": 523461,
+      "previous_version": "0.67.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",

@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-03T01:16:26.756Z",
-  "total_libraries": 10553,
-  "index_etag": "W/\"9652d949ef90ad205a5c50379f906d6c\"",
-  "index_last_modified": "Thu, 03 Dec 2026 01:00:19 GMT",
+  "enhanced_at": "2026-12-03T02:05:32.753Z",
+  "total_libraries": 10554,
+  "index_etag": "W/\"0c945c0b80ada8a8f205b1af3e6e1913\"",
+  "index_last_modified": "Thu, 03 Dec 2026 02:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -318864,16 +318864,20 @@
       "repository_name": "tanakamasayuki/TinyGFX",
       "repository_url": "https://github.com/tanakamasayuki/TinyGFX",
       "name": "TinyGFX",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "version_history": [
         {
           "version": "0.2.0",
           "seen_at": "2026-12-02T12:04:01.299Z"
+        },
+        {
+          "version": "0.3.0",
+          "seen_at": "2026-12-03T02:05:31.245Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-12-02T12:04:01.299Z",
-      "last_seen_sha": "8b50a5d01128",
+      "last_seen_sha": "da58e2c68176",
       "author": "TANAKA Masayuki",
       "maintainer": "TANAKA Masayuki",
       "sentence": "Small Arduino-first graphics library for SPI and I2C displays.",
@@ -318882,8 +318886,9 @@
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/tanakamasayuki/TinyGFX-0.2.0.zip",
-      "size": 264583,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/tanakamasayuki/TinyGFX-0.3.0.zip",
+      "size": 267826,
+      "previous_version": "0.2.0",
       "github_stars": 1,
       "github_forks": 0,
       "github_language": "C++",
@@ -347419,6 +347424,35 @@
       "download_url": "https://github.com/DefHam140/ZModbusRTU"
     },
     {
+      "repository_name": "dac1e/ZModemNonBlocking",
+      "repository_url": "https://github.com/dac1e/ZModemNonBlocking",
+      "name": "ZModemNonBlocking",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-03T02:05:31.245Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-03T02:05:31.245Z",
+      "last_seen_sha": "a0641ae58e3a",
+      "author": "dac1e",
+      "maintainer": "dac1e <1692-586@onlinehome.de>",
+      "sentence": "ZModem protocol sender and receiver implementation as a non blocking state machine.",
+      "paragraph": "Send and receive files via ZModem protocol while other tasks can still be perfomed without the need for an RTOS.",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/dac1e/ZModemNonBlocking-1.0.0.zip",
+      "size": 240354,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-02T18:09:18Z"
+    },
+    {
       "repository_name": "zoubworldArduino/ZMotor2",
       "repository_url": "https://github.com/zoubworldArduino/ZMotor2",
       "name": "ZMotor2 Library",
@@ -347948,7 +347982,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 160,
-    "with_github_metadata": 10348,
+    "with_github_metadata": 10349,
     "total_dependencies": 5783
   }
 }

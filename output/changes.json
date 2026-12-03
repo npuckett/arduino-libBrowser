@@ -1,6 +1,75 @@
 {
-  "since": "2026-12-03T01:16:26.647Z",
-  "new_libraries": [],
-  "updated_libraries": [],
+  "since": "2026-12-03T02:05:31.245Z",
+  "new_libraries": [
+    {
+      "repository_name": "dac1e/ZModemNonBlocking",
+      "repository_url": "https://github.com/dac1e/ZModemNonBlocking",
+      "name": "ZModemNonBlocking",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-03T02:05:31.245Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-03T02:05:31.245Z",
+      "last_seen_sha": "a0641ae58e3a",
+      "author": "dac1e",
+      "maintainer": "dac1e <1692-586@onlinehome.de>",
+      "sentence": "ZModem protocol sender and receiver implementation as a non blocking state machine.",
+      "paragraph": "Send and receive files via ZModem protocol while other tasks can still be perfomed without the need for an RTOS.",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/dac1e/ZModemNonBlocking-1.0.0.zip",
+      "size": 240354,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-02T18:09:18Z"
+    }
+  ],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "tanakamasayuki/TinyGFX",
+        "repository_url": "https://github.com/tanakamasayuki/TinyGFX",
+        "name": "TinyGFX",
+        "version": "0.3.0",
+        "version_history": [
+          {
+            "version": "0.2.0",
+            "seen_at": "2026-12-02T12:04:01.299Z"
+          },
+          {
+            "version": "0.3.0",
+            "seen_at": "2026-12-03T02:05:31.245Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-12-02T12:04:01.299Z",
+        "last_seen_sha": "da58e2c68176",
+        "author": "TANAKA Masayuki",
+        "maintainer": "TANAKA Masayuki",
+        "sentence": "Small Arduino-first graphics library for SPI and I2C displays.",
+        "paragraph": "A familiar GFX-style drawing API built on standard Arduino interfaces, sized to fit MCUs with very little flash and RAM. Bus, Panel and font format are separated, so the same drawing code runs over software SPI, hardware SPI or I2C, on a colour TFT or a monochrome OLED. No framebuffer is required, nothing is allocated dynamically, and anything you do not call is not linked in - including font formats you do not use.",
+        "category": "Display",
+        "architectures": [
+          "*"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/tanakamasayuki/TinyGFX-0.3.0.zip",
+        "size": 267826,
+        "previous_version": "0.2.0",
+        "github_stars": 1,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-10-23T17:35:38Z"
+      },
+      "old_version": "0.2.0",
+      "new_version": "0.3.0"
+    }
+  ],
   "removed_libraries": []
 }

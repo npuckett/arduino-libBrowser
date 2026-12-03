@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-03T05:02:00.558Z",
-  "total_libraries": 10555,
-  "index_etag": "W/\"f182bd3fd460788b2f0dc9ae1da188bb\"",
-  "index_last_modified": "Thu, 03 Dec 2026 05:00:19 GMT",
+  "enhanced_at": "2026-12-03T06:04:18.363Z",
+  "total_libraries": 10556,
+  "index_etag": "W/\"2e8c89217f1c27eb6b63c2f6b80e9769\"",
+  "index_last_modified": "Thu, 03 Dec 2026 06:00:18 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -26368,7 +26368,7 @@
       "repository_name": "shorepine/amy",
       "repository_url": "https://github.com/shorepine/amy",
       "name": "AMY Synthesizer",
-      "version": "1.2.212",
+      "version": "1.2.213",
       "version_history": [
         {
           "version": "1.2.18",
@@ -26889,11 +26889,15 @@
         {
           "version": "1.2.212",
           "seen_at": "2026-12-02T02:04:26.283Z"
+        },
+        {
+          "version": "1.2.213",
+          "seen_at": "2026-12-03T06:04:16.857Z"
         }
       ],
-      "release_count": 130,
+      "release_count": 131,
       "first_seen_at": "2026-06-30T08:15:25Z",
-      "last_seen_sha": "d799b686f21b",
+      "last_seen_sha": "020662ee5ea5",
       "author": "Brian Whitman <brian@variogram.com>, DAn Ellis <dan.ellis@gmail.com>",
       "maintainer": "Brian Whitman <brian@variogram.com>",
       "sentence": "AMY, the Music Synthesizer Library",
@@ -26914,9 +26918,9 @@
         "samd",
         "avr"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/shorepine/AMY_Synthesizer-1.2.212.zip",
-      "size": 44718238,
-      "previous_version": "1.2.211",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/shorepine/AMY_Synthesizer-1.2.213.zip",
+      "size": 44719907,
+      "previous_version": "1.2.212",
       "github_stars": 652,
       "github_forks": 49,
       "github_language": "C",
@@ -149635,19 +149639,23 @@
       "repository_name": "kdi6033/I2R_IoT",
       "repository_url": "https://github.com/kdi6033/I2R_IoT",
       "name": "I2R_IoT",
-      "version": "0.2.2",
+      "version": "0.3.0",
       "version_history": [
         {
           "version": "0.2.2",
           "seen_at": "2026-11-20T06:03:09.341Z"
+        },
+        {
+          "version": "0.3.0",
+          "seen_at": "2026-12-03T06:04:16.857Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-11-20T06:03:09.341Z",
-      "last_seen_sha": "bfeca5a44079",
+      "last_seen_sha": "45f77a63829f",
       "author": "i2r",
       "maintainer": "i2r",
-      "sentence": "i2r 보드(ESP32) 공통 통신 - Wi-Fi, MQTT, 시간, USB 설정",
+      "sentence": "i2r 보드(ESP32) 공통 통신과 i2r 프로토콜 처리 - Wi-Fi, MQTT, 시간, USB 설정, 프로토콜(I2R_Link)",
       "paragraph": "i2r IoT PLC(i2r-02, i2r-03, i2r-04)와 Otto 로봇 등 i2r 보드가 함께 쓰는 통신 라이브러리. Wi-Fi와 MQTT는 두 번째 코어에서 돌아서 서버에 닿지 않아도 loop()가 멈추지 않는다. 사용자가 고른 MQTT 서버(공개 시험 서버, 로컬 서버, 개인 서버)에 접속하고, 설정은 USB로 받아 보드에 저장한다.",
       "category": "Communication",
       "architectures": [
@@ -149657,8 +149665,9 @@
         "PubSubClient",
         "ArduinoJson"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/kdi6033/I2R_IoT-0.2.2.zip",
-      "size": 28270,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/kdi6033/I2R_IoT-0.3.0.zip",
+      "size": 30568,
+      "previous_version": "0.2.2",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -153898,7 +153907,7 @@
       "repository_name": "jeanloickdt/InstantIoT",
       "repository_url": "https://github.com/jeanloickdt/InstantIoT",
       "name": "InstantIoT",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "version_history": [
         {
           "version": "1.1.0",
@@ -153911,11 +153920,15 @@
         {
           "version": "2.0.0",
           "seen_at": "2026-09-26T18:02:56.971Z"
+        },
+        {
+          "version": "2.1.0",
+          "seen_at": "2026-12-03T06:04:16.857Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-04-07T07:40:04Z",
-      "last_seen_sha": "60ec6c63a726",
+      "last_seen_sha": "e7c6cd08b810",
       "author": "JeanLoick DT <jeanloickdt@gmail.com>",
       "maintainer": "JeanLoick DT <jeanloickdt@gmail.com>",
       "sentence": "Arduino client for the InstantIoT mobile app — the board writes a value at an address, the app decides what it looks like.",
@@ -153930,9 +153943,9 @@
         "avr"
       ],
       "license": "MIT",
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/jeanloickdt/InstantIoT-2.0.0.zip",
-      "size": 193850,
-      "previous_version": "1.2.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/jeanloickdt/InstantIoT-2.1.0.zip",
+      "size": 188399,
+      "previous_version": "2.0.0",
       "github_stars": 1,
       "github_forks": 1,
       "github_language": "C++",
@@ -181750,7 +181763,7 @@
       "repository_name": "m5stack/M5Unit-RS485",
       "repository_url": "https://github.com/m5stack/M5Unit-RS485",
       "name": "M5Unit-RS485",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "version_history": [
         {
           "version": "0.0.1",
@@ -181763,15 +181776,19 @@
         {
           "version": "0.2.0",
           "seen_at": "2026-10-27T10:02:46.683Z"
+        },
+        {
+          "version": "0.2.1",
+          "seen_at": "2026-12-03T06:04:16.857Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-08-03T10:15:08.794Z",
-      "last_seen_sha": "8ffce96751c8",
+      "last_seen_sha": "2ec6e32a8a89",
       "author": "M5Stack",
       "maintainer": "M5Stack",
       "sentence": "Library for M5Stack UNIT RS485 using M5UnitUnified",
-      "paragraph": "Supports UnitRS485 (SKU:U034), HatRS485 (SKU:U067), Atomic RS485 Base (SKU:A131), and M5Stack Tab5 built-in RS-485 for half-duplex RS485 serial communication via SP485EEN (auto-direction) or SIT3088 (manual DIR pin).",
+      "paragraph": "Supports UnitRS485 (SKU:U034), HatRS485 (SKU:U067), Atomic RS485 Base (SKU:A131), and M5Stack Tab5 / ToughC5 built-in RS-485 for half-duplex RS485 serial communication via SP485EEN (auto-direction) or SIT3088 (manual DIR pin).",
       "category": "Device Control",
       "architectures": [
         "esp32"
@@ -181781,9 +181798,9 @@
         "M5Utility",
         "M5HAL"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/m5stack/M5Unit_RS485-0.2.0.zip",
-      "size": 108847,
-      "previous_version": "0.1.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/m5stack/M5Unit_RS485-0.2.1.zip",
+      "size": 110878,
+      "previous_version": "0.2.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -187042,7 +187059,7 @@
       "repository_name": "tarcinrobotics/MbedoConnect-Arduino",
       "repository_url": "https://github.com/tarcinrobotics/MbedoConnect-Arduino",
       "name": "MbedoConnect",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "version_history": [
         {
           "version": "1.4.2",
@@ -187055,11 +187072,15 @@
         {
           "version": "1.5.0",
           "seen_at": "2026-12-02T18:02:29.657Z"
+        },
+        {
+          "version": "1.6.0",
+          "seen_at": "2026-12-03T06:04:16.857Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-12-02T12:04:01.299Z",
-      "last_seen_sha": "ed86619026fe",
+      "last_seen_sha": "d14f8802a6bb",
       "author": "Tarcin Robotic LLP <support@tarcin.in>",
       "maintainer": "Tarcin Robotic LLP <support@tarcin.in>",
       "sentence": "Official lightweight HTTPS telemetry & Spaces control client for Mbedo Connect IoT platform.",
@@ -187071,9 +187092,9 @@
       "depends": [
         "ArduinoJson"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/tarcinrobotics/MbedoConnect-1.5.0.zip",
-      "size": 82298,
-      "previous_version": "1.4.4",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/tarcinrobotics/MbedoConnect-1.6.0.zip",
+      "size": 114265,
+      "previous_version": "1.5.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -200092,6 +200113,35 @@
       "github_forks": 0,
       "github_language": "C++",
       "github_updated_at": "2026-12-02T22:47:20Z"
+    },
+    {
+      "repository_name": "mochawaffles/MochaWaffles_MCP9700",
+      "repository_url": "https://github.com/mochawaffles/MochaWaffles_MCP9700",
+      "name": "MochaWaffles_MCP9700",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-03T06:04:16.857Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-03T06:04:16.857Z",
+      "last_seen_sha": "f4afb0807e93",
+      "author": "MochaWaffles",
+      "maintainer": "MochaWaffles <mochawaffles.mw@gmail.com>",
+      "sentence": "Arduino library for MCP9700 temperature sensor",
+      "paragraph": "Ready to use functions for reading temperature values from Vout located on the board",
+      "category": "Sensors",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/mochawaffles/MochaWaffles_MCP9700-1.0.0.zip",
+      "size": 5014,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-03T02:32:50Z"
     },
     {
       "repository_name": "berrak/Mock",
@@ -318893,7 +318943,7 @@
       "repository_name": "tanakamasayuki/TinyGFX",
       "repository_url": "https://github.com/tanakamasayuki/TinyGFX",
       "name": "TinyGFX",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "version_history": [
         {
           "version": "0.2.0",
@@ -318902,11 +318952,15 @@
         {
           "version": "0.3.0",
           "seen_at": "2026-12-03T02:05:31.245Z"
+        },
+        {
+          "version": "0.4.0",
+          "seen_at": "2026-12-03T06:04:16.857Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-12-02T12:04:01.299Z",
-      "last_seen_sha": "da58e2c68176",
+      "last_seen_sha": "706afec746c2",
       "author": "TANAKA Masayuki",
       "maintainer": "TANAKA Masayuki",
       "sentence": "Small Arduino-first graphics library for SPI and I2C displays.",
@@ -318915,9 +318969,9 @@
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/tanakamasayuki/TinyGFX-0.3.0.zip",
-      "size": 267826,
-      "previous_version": "0.2.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/tanakamasayuki/TinyGFX-0.4.0.zip",
+      "size": 280931,
+      "previous_version": "0.3.0",
       "github_stars": 1,
       "github_forks": 0,
       "github_language": "C++",
@@ -348015,7 +348069,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 160,
-    "with_github_metadata": 10350,
+    "with_github_metadata": 10351,
     "total_dependencies": 5783
   }
 }

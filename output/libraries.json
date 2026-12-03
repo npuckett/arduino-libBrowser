@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-03T09:02:00.669Z",
-  "total_libraries": 10556,
-  "index_etag": "W/\"61f076fd3f3ba556d93f1e56621f2e3b\"",
-  "index_last_modified": "Thu, 03 Dec 2026 09:00:18 GMT",
+  "enhanced_at": "2026-12-03T10:02:14.949Z",
+  "total_libraries": 10557,
+  "index_etag": "W/\"37699179a22b08d9d534d7e060ccc5ad\"",
+  "index_last_modified": "Thu, 03 Dec 2026 10:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -50460,7 +50460,7 @@
       "repository_name": "tinyalg/BleKbdHost-Arduino",
       "repository_url": "https://github.com/tinyalg/BleKbdHost-Arduino",
       "name": "BleKbdHost",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "version_history": [
         {
           "version": "0.1.1",
@@ -50469,15 +50469,19 @@
         {
           "version": "0.2.0",
           "seen_at": "2026-12-01T08:02:43.879Z"
+        },
+        {
+          "version": "0.3.0",
+          "seen_at": "2026-12-03T10:02:13.352Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-11-30T08:03:07.220Z",
-      "last_seen_sha": "169112ce1e01",
+      "last_seen_sha": "058067318edf",
       "author": "lwgena",
       "maintainer": "lwgena",
-      "sentence": "Non-blocking BLE HID Keyboard Host (HOGP) library for ESP32 using NimBLE-Arduino.",
-      "paragraph": "It lets you connect Bluetooth Low Energy keyboards to your ESP32 projects in a few lines of code. You provide your own UI for pairing, using simple hooks for your buttons, LEDs, or display.",
+      "sentence": "Connect external BLE HID keyboards to ESP32 and M5Stack (non-blocking HOGP Central/Host).",
+      "paragraph": "Connects physical Bluetooth Low Energy keyboards to ESP32, M5Stack, and M5StickC projects in a few lines of code using NimBLE-Arduino. Supports NVS auto-reconnection, US/JIS keymaps, key-release events, and non-blocking UI hooks for displays, buttons, or LEDs.",
       "category": "Device Control",
       "architectures": [
         "esp32"
@@ -50485,9 +50489,9 @@
       "depends": [
         "NimBLE-Arduino"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/tinyalg/BleKbdHost-0.2.0.zip",
-      "size": 24395,
-      "previous_version": "0.1.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/tinyalg/BleKbdHost-0.3.0.zip",
+      "size": 26893,
+      "previous_version": "0.2.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -53327,6 +53331,35 @@
       "github_forks": 0,
       "github_language": "C++",
       "github_updated_at": "2025-11-05T07:23:51Z"
+    },
+    {
+      "repository_name": "BestModules-Libraries/BM32S212x-1",
+      "repository_url": "https://github.com/BestModules-Libraries/BM32S212x-1",
+      "name": "BM32S212x-1",
+      "version": "1.0.1",
+      "version_history": [
+        {
+          "version": "1.0.1",
+          "seen_at": "2026-12-03T10:02:13.352Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-03T10:02:13.352Z",
+      "last_seen_sha": "b8bae51d0b5c",
+      "author": "BEST MODULES CORP.",
+      "maintainer": "BEST MODULES CORP. <service@bestmodulescorp.com>",
+      "sentence": "Arduino library for I2C access to the BM32S2122-1/BM32S2123-1/BM32S2125-1/BM32S2127-1 VCSEL Proximity Module",
+      "paragraph": "We can use this library to obtain the BM32S212x-1 proximity sensing state",
+      "category": "Sensors",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/BestModules-Libraries/BM32S212x_1-1.0.1.zip",
+      "size": 578249,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-03T06:11:33Z"
     },
     {
       "repository_name": "BestModules-Libraries/BM32S3021-1",
@@ -104648,16 +104681,20 @@
       "repository_name": "ErdiTech/ErdiLRF",
       "repository_url": "https://github.com/ErdiTech/ErdiLRF",
       "name": "ErdiLRF",
-      "version": "0.1.8",
+      "version": "0.1.9",
       "version_history": [
         {
           "version": "0.1.8",
           "seen_at": "2026-11-20T20:01:37.727Z"
+        },
+        {
+          "version": "0.1.9",
+          "seen_at": "2026-12-03T10:02:13.352Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-11-20T20:01:37.727Z",
-      "last_seen_sha": "8c1e60c02376",
+      "last_seen_sha": "59299fbfa380",
       "author": "ERDI TECH LTD <tommy@erdimail.com>",
       "maintainer": "ERDI TECH LTD <tommy@erdimail.com>",
       "sentence": "Driver for ERDI 905 nm laser rangefinder modules over UART.",
@@ -104667,8 +104704,9 @@
         "*"
       ],
       "license": "MIT",
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/ErdiTech/ErdiLRF-0.1.8.zip",
-      "size": 18785,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/ErdiTech/ErdiLRF-0.1.9.zip",
+      "size": 20881,
+      "previous_version": "0.1.8",
       "github_stars": 1,
       "github_forks": 0,
       "github_language": "C++",
@@ -130928,7 +130966,7 @@
       "repository_name": "Benas09/FujitsuAC",
       "repository_url": "https://github.com/Benas09/FujitsuAC",
       "name": "FujitsuAC",
-      "version": "1.4.11",
+      "version": "1.4.12",
       "version_history": [
         {
           "version": "1.3.16",
@@ -130985,11 +131023,15 @@
         {
           "version": "1.4.11",
           "seen_at": "2026-11-13T10:01:36.535Z"
+        },
+        {
+          "version": "1.4.12",
+          "seen_at": "2026-12-03T10:02:13.352Z"
         }
       ],
-      "release_count": 14,
+      "release_count": 15,
       "first_seen_at": "2026-06-30T08:56:08Z",
-      "last_seen_sha": "36fd16df1cae",
+      "last_seen_sha": "1e7e3f4c8220",
       "author": "Benas09 <benas.rag@gmail.com>",
       "maintainer": "Benas09 <benas.rag@gmail.com>",
       "sentence": "Allows ESP32 boards to control FujitsuAC's.",
@@ -130998,9 +131040,9 @@
       "architectures": [
         "esp32"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/Benas09/FujitsuAC-1.4.11.zip",
-      "size": 33126376,
-      "previous_version": "1.4.10",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Benas09/FujitsuAC-1.4.12.zip",
+      "size": 33127411,
+      "previous_version": "1.4.11",
       "github_stars": 70,
       "github_forks": 13,
       "github_language": "C++",
@@ -248853,7 +248895,7 @@
       "repository_name": "robiduck/Raphael",
       "repository_url": "https://github.com/robiduck/Raphael",
       "name": "Raphael",
-      "version": "1.0.4",
+      "version": "1.1.0",
       "version_history": [
         {
           "version": "1.0.2",
@@ -248862,22 +248904,26 @@
         {
           "version": "1.0.4",
           "seen_at": "2026-07-01T16:45:34.127Z"
+        },
+        {
+          "version": "1.1.0",
+          "seen_at": "2026-12-03T10:02:13.352Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-06-17T09:36:25Z",
-      "last_seen_sha": "5dea217fa4a5",
+      "last_seen_sha": "09595894ace9",
       "author": "robiduck",
       "maintainer": "robiduck",
-      "sentence": "Raphael v1 Library",
-      "paragraph": "A specialized hardware library developed for the Raphael board.",
+      "sentence": "Raphael v1 Mini Sumo Robot Controller Board Library",
+      "paragraph": "Official hardware library for the Robiduck Raphael v1 (ATmega328PB) board. Provides motor driver control, sensor reading, 12V NPN inputs, rotary switch, buzzer, button, and LiPo voltage monitoring.",
       "category": "Device Control",
       "architectures": [
         "avr"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/robiduck/Raphael-1.0.4.zip",
-      "size": 6692,
-      "previous_version": "1.0.2",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/robiduck/Raphael-1.1.0.zip",
+      "size": 7602,
+      "previous_version": "1.0.4",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -347522,16 +347568,20 @@
       "repository_name": "dac1e/ZModemNonBlocking",
       "repository_url": "https://github.com/dac1e/ZModemNonBlocking",
       "name": "ZModemNonBlocking",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "version_history": [
         {
           "version": "1.0.0",
           "seen_at": "2026-12-03T02:05:31.245Z"
+        },
+        {
+          "version": "1.0.1",
+          "seen_at": "2026-12-03T10:02:13.352Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-12-03T02:05:31.245Z",
-      "last_seen_sha": "a0641ae58e3a",
+      "last_seen_sha": "a158db95bb6a",
       "author": "dac1e",
       "maintainer": "dac1e <1692-586@onlinehome.de>",
       "sentence": "ZModem protocol sender and receiver implementation as a non blocking state machine.",
@@ -347540,8 +347590,9 @@
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/dac1e/ZModemNonBlocking-1.0.0.zip",
-      "size": 240354,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/dac1e/ZModemNonBlocking-1.0.1.zip",
+      "size": 240652,
+      "previous_version": "1.0.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -348077,7 +348128,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 160,
-    "with_github_metadata": 10351,
+    "with_github_metadata": 10352,
     "total_dependencies": 5783
   }
 }

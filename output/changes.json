@@ -1,6 +1,198 @@
 {
-  "since": "2026-12-04T17:01:22.185Z",
-  "new_libraries": [],
-  "updated_libraries": [],
+  "since": "2026-12-04T18:01:43.131Z",
+  "new_libraries": [
+    {
+      "repository_name": "licheez/makers-lln-mrw",
+      "repository_url": "https://github.com/licheez/makers-lln-mrw",
+      "name": "MakersLlnMrw",
+      "version": "0.1.0",
+      "version_history": [
+        {
+          "version": "0.1.0",
+          "seen_at": "2026-12-04T18:01:43.131Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-04T18:01:43.131Z",
+      "last_seen_sha": "4351d949328c",
+      "author": "MakersLLN",
+      "maintainer": "MakersLLN <contact@makerslln.be>",
+      "sentence": "A lightweight Method Result Wrapper library.",
+      "paragraph": "Provides generic method results with severity levels and notifications for embedded applications.",
+      "category": "Other",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/licheez/MakersLlnMrw-0.1.0.zip",
+      "size": 23043,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-03T15:39:25Z"
+    },
+    {
+      "repository_name": "admin3314/Vira_WiFi_Manager",
+      "repository_url": "https://github.com/admin3314/Vira_WiFi_Manager",
+      "name": "Vira WiFi Manager",
+      "version": "2.0.1",
+      "version_history": [
+        {
+          "version": "2.0.1",
+          "seen_at": "2026-12-04T18:01:43.131Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-04T18:01:43.131Z",
+      "last_seen_sha": "0129bc2bb488",
+      "author": "Mostafa MirMousavi",
+      "maintainer": "Mostafa MirMousavi <aloneroot@gmail.com>",
+      "sentence": "Advanced WiFi Manager for ESP8266 with Captive Portal and Static IP configuration.",
+      "paragraph": "Vira WiFi Manager (ViraWM) provides automatic WiFi connection, Captive Portal configuration, EEPROM storage, Static IP, Gateway, Subnet Mask, and WiFi Profile Management for ESP8266.",
+      "category": "Communication",
+      "architectures": [
+        "esp8266"
+      ],
+      "license": "MIT",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/admin3314/Vira_WiFi_Manager-2.0.1.zip",
+      "size": 217647,
+      "github_stars": 2,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-09-07T13:55:40Z"
+    },
+    {
+      "repository_name": "admin3314/Vira_LLP",
+      "repository_url": "https://github.com/admin3314/Vira_LLP",
+      "name": "Vira_LLP",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-04T18:01:43.131Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-04T18:01:43.131Z",
+      "last_seen_sha": "d6d4362666a0",
+      "author": "Mostafa MirMousavi",
+      "maintainer": "Mostafa MirMousavi <aloneroot@gmail.com>",
+      "sentence": "Lightweight LoRa Link Protocol library for SX1278 modules.",
+      "paragraph": "Provides packet-based communication with addressing, CRC validation, session IDs, automatic acknowledgements for unicast DATA packets, broadcast support, and packet retransmission. Includes basic and advanced examples.",
+      "category": "Communication",
+      "architectures": [
+        "avr",
+        "esp8266",
+        "esp32"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/admin3314/Vira_LLP-1.0.0.zip",
+      "size": 26016,
+      "github_stars": 1,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-04T14:35:45Z"
+    }
+  ],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "GroeiAcademie/GroeiAcademie",
+        "repository_url": "https://github.com/GroeiAcademie/GroeiAcademie",
+        "name": "GroeiAcademie FrameWork",
+        "version": "2.0.0-beta.1",
+        "version_history": [
+          {
+            "version": "1.0.0",
+            "seen_at": "2026-08-01T08:43:24.404Z"
+          },
+          {
+            "version": "1.0.4",
+            "seen_at": "2026-08-07T18:14:01.614Z"
+          },
+          {
+            "version": "1.1.0",
+            "seen_at": "2026-08-23T10:03:28.391Z"
+          },
+          {
+            "version": "1.1.1",
+            "seen_at": "2026-08-25T18:06:16.764Z"
+          },
+          {
+            "version": "1.1.2",
+            "seen_at": "2026-09-18T12:03:39.422Z"
+          },
+          {
+            "version": "2.0.0-beta.1",
+            "seen_at": "2026-12-04T18:01:43.131Z"
+          }
+        ],
+        "release_count": 6,
+        "first_seen_at": "2026-08-01T08:43:24.404Z",
+        "last_seen_sha": "33af24eb761b",
+        "author": "Alex Peeters, GROEI ACADEMIE BV",
+        "maintainer": "Alex Peeters <info@groeiacademie.be>",
+        "sentence": "GroeiAcademie FrameWork als Arduino-librarypakket voor de toepassingen en systemen van GROEI ACADEMIE BV.",
+        "paragraph": "Bevat de toepassing Stimulus, de GedeeldeBus met Extenders en Sensoren, en de gedeelde Screen-, Input- en Data-lagen.",
+        "category": "Other",
+        "architectures": [
+          "renesas_uno",
+          "zephyr",
+          "esp32",
+          "rp2040",
+          "stm32"
+        ],
+        "license": "LGPL-3.0-or-later",
+        "depends": [
+          "LiquidCrystal I2C",
+          "Adafruit NeoPixel",
+          "Adafruit GFX Library",
+          "Adafruit ST7735 and ST7789 Library",
+          "ADS1X15",
+          "PCF8574",
+          "PCF8575",
+          "MCP23017_RT",
+          "TCA9548",
+          "Adafruit DS248x",
+          "IRremote",
+          "PCA9685_RT",
+          "MCP23S17",
+          "I2C_EEPROM",
+          "FRAM_I2C",
+          "I2C_SCANNER",
+          "Adafruit SPIFlash",
+          "SdFat - Adafruit Fork",
+          "Appnostic SC16IS7XX Arduino Library",
+          "LM75A Arduino library",
+          "MPU9250_WE",
+          "Sensirion I2C SDP",
+          "RTClib",
+          "RF24",
+          "DHT sensor library",
+          "Adafruit Unified Sensor",
+          "Adafruit ADXL345",
+          "Adafruit AHTX0",
+          "Adafruit BME680 Library",
+          "Adafruit BMP280 Library",
+          "Adafruit MPU6050",
+          "Adafruit_VL53L0X",
+          "Adafruit_VL6180X",
+          "DallasTemperature",
+          "OneWire",
+          "HX711 Arduino Library",
+          "SparkFun MAX3010x Pulse and Proximity Sensor Library",
+          "Sensirion I2C SCD4x",
+          "MD_MAX72XX"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/GroeiAcademie/GroeiAcademie_FrameWork-2.0.0-beta.1.zip",
+        "size": 23891995,
+        "previous_version": "1.1.2",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C",
+        "github_updated_at": "2026-07-31T18:51:22Z"
+      },
+      "old_version": "1.1.2",
+      "new_version": "2.0.0-beta.1"
+    }
+  ],
   "removed_libraries": []
 }

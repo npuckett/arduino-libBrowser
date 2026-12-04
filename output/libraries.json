@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-04T21:01:33.558Z",
-  "total_libraries": 10570,
-  "index_etag": "W/\"0ae5ed7d2b506321cd6b36fbf315987d\"",
-  "index_last_modified": "Fri, 04 Dec 2026 21:00:19 GMT",
+  "enhanced_at": "2026-12-04T22:01:20.746Z",
+  "total_libraries": 10571,
+  "index_etag": "W/\"f09feda8599309a6ef113240bb410406\"",
+  "index_last_modified": "Fri, 04 Dec 2026 22:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -220604,7 +220604,7 @@
       "repository_name": "pstolarz/OneWireNg",
       "repository_url": "https://github.com/pstolarz/OneWireNg",
       "name": "OneWireNg",
-      "version": "0.14.1",
+      "version": "0.14.2",
       "version_history": [
         {
           "version": "0.14.0",
@@ -220613,11 +220613,15 @@
         {
           "version": "0.14.1",
           "seen_at": "2026-06-30T22:37:15.403Z"
+        },
+        {
+          "version": "0.14.2",
+          "seen_at": "2026-12-04T22:01:19.242Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2025-07-21T16:25:29Z",
-      "last_seen_sha": "0b359679fd25",
+      "last_seen_sha": "806b439dd573",
       "author": "Piotr Stolarz",
       "maintainer": "Piotr Stolarz <pstolarz@o2.pl>",
       "sentence": "Arduino 1-wire service library. OneWire alternative.",
@@ -220641,9 +220645,9 @@
         "mbed_portenta",
         "mbed_rp2040"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/pstolarz/OneWireNg-0.14.1.zip",
-      "size": 208324,
-      "previous_version": "0.14.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/pstolarz/OneWireNg-0.14.2.zip",
+      "size": 209233,
+      "previous_version": "0.14.1",
       "github_stars": 104,
       "github_forks": 23,
       "github_language": "C++",
@@ -265098,6 +265102,38 @@
       "github_updated_at": "2026-01-08T18:52:09Z"
     },
     {
+      "repository_name": "FoxyTech-Git/SDArray",
+      "repository_url": "https://github.com/FoxyTech-Git/SDArray",
+      "name": "SDArray",
+      "version": "1.0.1",
+      "version_history": [
+        {
+          "version": "1.0.1",
+          "seen_at": "2026-12-04T22:01:19.242Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-04T22:01:19.242Z",
+      "last_seen_sha": "42fb90106b86",
+      "author": "FoxyTech",
+      "maintainer": "FoxyTech",
+      "sentence": "Virtual arrays stored on an SD card to save RAM.",
+      "paragraph": "Allows creating large arrays of any data type (int, float, struct) directly on an SD card with standard [] indexing, automatic file expansion, and fast batch writing support.",
+      "category": "Data Storage",
+      "architectures": [
+        "*"
+      ],
+      "depends": [
+        "SD"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/FoxyTech-Git/SDArray-1.0.1.zip",
+      "size": 19274,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-04T18:11:05Z"
+    },
+    {
       "repository_name": "LeeLeahy2/SdCardServer",
       "repository_url": "https://github.com/LeeLeahy2/SdCardServer",
       "name": "SdCardServer",
@@ -309437,7 +309473,7 @@
       "repository_name": "mathcoll/t6iot",
       "repository_url": "https://github.com/mathcoll/t6iot",
       "name": "t6iot",
-      "version": "2.0.20",
+      "version": "2.0.26",
       "version_history": [
         {
           "version": "2.0.19",
@@ -309446,11 +309482,15 @@
         {
           "version": "2.0.20",
           "seen_at": "2026-06-30T22:37:15.403Z"
+        },
+        {
+          "version": "2.0.26",
+          "seen_at": "2026-12-04T22:01:19.242Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2025-11-06T07:39:56Z",
-      "last_seen_sha": "50cae1452f03",
+      "last_seen_sha": "a815ef13aa33",
       "author": "Mathieu Lory <mathieu@internetcollaboratif.info>",
       "maintainer": "Mathieu Lory <mathieu@internetcollaboratif.info>",
       "sentence": "Library to connect Arduino Sensors to t6iot framework SaaS or On-Premise.",
@@ -309466,9 +309506,9 @@
         "base64",
         "ConfigStorage"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/mathcoll/t6iot-2.0.20.zip",
-      "size": 2091090,
-      "previous_version": "2.0.19",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/mathcoll/t6iot-2.0.26.zip",
+      "size": 2090989,
+      "previous_version": "2.0.20",
       "github_stars": 3,
       "github_forks": 1,
       "github_language": "C++",
@@ -348742,7 +348782,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10365,
-    "total_dependencies": 5821
+    "with_github_metadata": 10366,
+    "total_dependencies": 5822
   }
 }

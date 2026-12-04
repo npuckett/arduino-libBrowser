@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-04T13:01:54.038Z",
+  "enhanced_at": "2026-12-04T14:01:32.915Z",
   "total_libraries": 10566,
-  "index_etag": "W/\"dc9d9dfcfd281ef22803b93b6e42887b\"",
-  "index_last_modified": "Fri, 04 Dec 2026 13:00:19 GMT",
+  "index_etag": "W/\"fed37a595ad6b45bd8e6399b8041b1dc\"",
+  "index_last_modified": "Fri, 04 Dec 2026 14:00:36 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -26372,7 +26372,7 @@
       "repository_name": "shorepine/amy",
       "repository_url": "https://github.com/shorepine/amy",
       "name": "AMY Synthesizer",
-      "version": "1.2.215",
+      "version": "1.2.216",
       "version_history": [
         {
           "version": "1.2.18",
@@ -26905,11 +26905,15 @@
         {
           "version": "1.2.215",
           "seen_at": "2026-12-04T04:01:31.741Z"
+        },
+        {
+          "version": "1.2.216",
+          "seen_at": "2026-12-04T14:01:32.812Z"
         }
       ],
-      "release_count": 133,
+      "release_count": 134,
       "first_seen_at": "2026-06-30T08:15:25Z",
-      "last_seen_sha": "8389adadeeec",
+      "last_seen_sha": "af6e6e44ad30",
       "author": "Brian Whitman <brian@variogram.com>, DAn Ellis <dan.ellis@gmail.com>",
       "maintainer": "Brian Whitman <brian@variogram.com>",
       "sentence": "AMY, the Music Synthesizer Library",
@@ -26930,9 +26934,9 @@
         "samd",
         "avr"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/shorepine/AMY_Synthesizer-1.2.215.zip",
-      "size": 44741976,
-      "previous_version": "1.2.214",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/shorepine/AMY_Synthesizer-1.2.216.zip",
+      "size": 44745215,
+      "previous_version": "1.2.215",
       "github_stars": 652,
       "github_forks": 49,
       "github_language": "C",
@@ -343062,7 +343066,7 @@
       "repository_name": "quanhuy38/WUD_Tournaments",
       "repository_url": "https://github.com/quanhuy38/WUD_Tournaments",
       "name": "WUD_Tournaments",
-      "version": "0.8.1",
+      "version": "0.9.0",
       "version_history": [
         {
           "version": "0.1.1",
@@ -343083,25 +343087,30 @@
         {
           "version": "0.8.1",
           "seen_at": "2026-12-03T12:02:28.672Z"
+        },
+        {
+          "version": "0.9.0",
+          "seen_at": "2026-12-04T14:01:32.812Z"
         }
       ],
-      "release_count": 5,
+      "release_count": 6,
       "first_seen_at": "2026-11-22T16:01:38.299Z",
-      "last_seen_sha": "7e65fd994ee4",
+      "last_seen_sha": "cb63b7f9a1a5",
       "author": "Qhuy",
       "maintainer": "Qhuy",
-      "sentence": "Connect an ESP32 to the NQFT web gamepad over BLE or a Bluetooth Classic module (HC-05, JDY-33) and receive its control data, and report motor PWM back to the web.",
-      "paragraph": "Receive-only: joystick / D-pad direction, 8 buttons with press/release events, speed level, failsafe, per-wheel settings saved from the web (stored in flash) and single-wheel test requests, all in one CarData class. No motor control: you write the driving code yourself.",
+      "sentence": "Connect an ESP32 or Arduino (AVR) to the NQFT web gamepad over BLE or a Bluetooth UART module (MKE-M15 / JDY-33, HC-05) and receive its control data, and report motor PWM back to the web.",
+      "paragraph": "Receive-only: joystick / D-pad direction, 8 buttons with press/release events, speed level, failsafe, per-wheel settings saved from the web (flash on ESP32, EEPROM on AVR) and single-wheel test requests, all in one CarData class. No motor control: you write the driving code yourself.",
       "category": "Communication",
       "architectures": [
-        "esp32"
+        "esp32",
+        "avr"
       ],
       "depends": [
         "NimBLE-Arduino"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/quanhuy38/WUD_Tournaments-0.8.1.zip",
-      "size": 30536,
-      "previous_version": "0.7.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/quanhuy38/WUD_Tournaments-0.9.0.zip",
+      "size": 41631,
+      "previous_version": "0.8.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",

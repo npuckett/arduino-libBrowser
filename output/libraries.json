@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-04T05:01:37.265Z",
-  "total_libraries": 10564,
-  "index_etag": "W/\"4ccfdc650d98a2294ee5e2350cd7a873\"",
-  "index_last_modified": "Fri, 04 Dec 2026 05:00:18 GMT",
+  "enhanced_at": "2026-12-04T06:03:00.862Z",
+  "total_libraries": 10565,
+  "index_etag": "W/\"5aa30ad9900e07ae5f879a395aa9d350\"",
+  "index_last_modified": "Fri, 04 Dec 2026 06:00:18 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -60798,7 +60798,7 @@
       "repository_name": "GyverLibs/BSON",
       "repository_url": "https://github.com/GyverLibs/BSON",
       "name": "BSON",
-      "version": "3.0.1",
+      "version": "3.0.3",
       "version_history": [
         {
           "version": "2.3.4",
@@ -60815,11 +60815,15 @@
         {
           "version": "3.0.1",
           "seen_at": "2026-10-17T02:03:32.707Z"
+        },
+        {
+          "version": "3.0.3",
+          "seen_at": "2026-12-04T06:02:59.264Z"
         }
       ],
-      "release_count": 4,
+      "release_count": 5,
       "first_seen_at": "2026-04-18T07:48:11Z",
-      "last_seen_sha": "2ce963166cc6",
+      "last_seen_sha": "7e84fc6c6552",
       "author": "AlexGyver <alex@alexgyver.ru>",
       "maintainer": "AlexGyver <alex@alexgyver.ru>",
       "sentence": "Binary JSON packet builder for Arduino",
@@ -60831,9 +60835,9 @@
       "depends": [
         "GTL"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/GyverLibs/BSON-3.0.1.zip",
-      "size": 24694,
-      "previous_version": "3.0.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/GyverLibs/BSON-3.0.3.zip",
+      "size": 24733,
+      "previous_version": "3.0.1",
       "github_stars": 7,
       "github_forks": 0,
       "github_language": "C++",
@@ -177210,24 +177214,35 @@
       "repository_name": "algomusic/M16",
       "repository_url": "https://github.com/algomusic/M16",
       "name": "M16",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "version_history": [
         {
           "version": "1.0.1",
           "seen_at": "2026-08-31T18:03:13.512Z"
+        },
+        {
+          "version": "1.1.0",
+          "seen_at": "2026-12-04T06:02:59.264Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-08-31T18:03:13.512Z",
-      "last_seen_sha": "e91288058723",
+      "last_seen_sha": "2b0ab2bd41d1",
       "author": "Andrew R. Brown",
       "maintainer": "Andrew R. Brown",
       "sentence": "16-bit audio synthesis library for ESP8266, ESP32, RP2040/RP2350, and Teensy 4.x.",
       "paragraph": "M16 incliudes wavetable oscillators, envelopes, filters, delay, reverb, chorus, compression, sample playback, MIDI, and physical modelling. Supports dual-core audio rendering, PSRAM auto-detection, and I2S DAC/ADC output.",
       "category": "Signal Input/Output",
-      "architectures": [],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/algomusic/M16-1.0.1.zip",
-      "size": 206775,
+      "architectures": [
+        "esp8266",
+        "esp32",
+        "rp2040",
+        "rp2350",
+        "teensy4"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/algomusic/M16-1.1.0.zip",
+      "size": 265258,
+      "previous_version": "1.0.1",
       "github_stars": 35,
       "github_forks": 1,
       "github_language": "C++",
@@ -282651,6 +282666,39 @@
       "github_updated_at": "2026-06-24T19:06:36Z"
     },
     {
+      "repository_name": "cjproc/SMRT_Acceleration_Expt",
+      "repository_url": "https://github.com/cjproc/SMRT_Acceleration_Expt",
+      "name": "SMRT_Acceleration_Expt",
+      "version": "0.1.0",
+      "version_history": [
+        {
+          "version": "0.1.0",
+          "seen_at": "2026-12-04T06:02:59.264Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-04T06:02:59.264Z",
+      "last_seen_sha": "ad2052ce1261",
+      "author": "Connor P <25779697+cjproc@users.noreply.github.com>",
+      "maintainer": "Connor P <25779697+cjproc@users.noreply.github.com>>",
+      "sentence": "Acceleration experiment controller.",
+      "paragraph": "Features: provides an interface to an infrared timer gate setup to align IR gates, get traversal time, and display the results. Display controller: SH1106. IR receiver: TSOP382xx series. IR transmitter: A standard 940nm infrared LED.",
+      "category": "Timing",
+      "architectures": [
+        "avr"
+      ],
+      "depends": [
+        "IRremote",
+        "U8g2"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/cjproc/SMRT_Acceleration_Expt-0.1.0.zip",
+      "size": 6822,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-04T02:15:14Z"
+    },
+    {
       "repository_name": "copida/SmtpMini",
       "repository_url": "https://github.com/copida/SmtpMini",
       "name": "SmtpMini",
@@ -348454,8 +348502,8 @@
   ],
   "stats": {
     "total_categories": 78,
-    "total_architectures": 160,
-    "with_github_metadata": 10359,
-    "total_dependencies": 5785
+    "total_architectures": 161,
+    "with_github_metadata": 10360,
+    "total_dependencies": 5787
   }
 }

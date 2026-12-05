@@ -1,6 +1,99 @@
 {
-  "since": "2026-12-05T13:01:35.229Z",
+  "since": "2026-12-05T14:01:48.614Z",
   "new_libraries": [],
-  "updated_libraries": [],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "matthias-bs/ATC_MiThermometer",
+        "repository_url": "https://github.com/matthias-bs/ATC_MiThermometer",
+        "name": "ATC_MiThermometer",
+        "version": "0.5.3",
+        "version_history": [
+          {
+            "version": "0.5.2",
+            "seen_at": "2026-04-03T07:45:49Z"
+          },
+          {
+            "version": "0.5.3",
+            "seen_at": "2026-12-05T14:01:48.614Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-04-03T07:45:49Z",
+        "last_seen_sha": "5c8c1b76325d",
+        "author": "Matthias Prinke <matthias-bs@web.de>",
+        "maintainer": "Matthias Prinke <matthias-bs@web.de>",
+        "sentence": "Arduino library for BLE ATC_MiThermometer thermometer/hygrometer sensors.",
+        "paragraph": "Arduino library for bluetooth low energy thermometer/hygrometer sensor running ATC_MiThermometer firmware.",
+        "category": "Sensors",
+        "architectures": [
+          "esp32"
+        ],
+        "depends": [
+          "NimBLE-Arduino"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/matthias-bs/ATC_MiThermometer-0.5.3.zip",
+        "size": 43861,
+        "previous_version": "0.5.2",
+        "github_stars": 14,
+        "github_forks": 7,
+        "github_language": "C++",
+        "github_updated_at": "2026-04-02T08:21:55Z"
+      },
+      "old_version": "0.5.2",
+      "new_version": "0.5.3"
+    },
+    {
+      "library": {
+        "repository_name": "yemreeke/BlueGraysIoT",
+        "repository_url": "https://github.com/yemreeke/BlueGraysIoT",
+        "name": "BlueGraysIoT",
+        "version": "0.2.0",
+        "version_history": [
+          {
+            "version": "0.1.0",
+            "seen_at": "2026-11-06T14:01:55.288Z"
+          },
+          {
+            "version": "0.1.1",
+            "seen_at": "2026-11-08T20:01:46.242Z"
+          },
+          {
+            "version": "0.2.0",
+            "seen_at": "2026-12-05T14:01:48.614Z"
+          }
+        ],
+        "release_count": 3,
+        "first_seen_at": "2026-11-06T14:01:55.288Z",
+        "last_seen_sha": "ddd32ae46bcf",
+        "author": "Yunus Emre Eke <info@bluegrays.com>",
+        "maintainer": "BlueGrays <info@bluegrays.com>",
+        "sentence": "Control ESP32, ESP8266 and Raspberry Pi Pico W boards from the BlueGrays app over a secure WebSocket.",
+        "paragraph": "Switches, sliders, colors and live sensor values with charts in the BlueGrays mobile app. TLS with bundled root certificates, automatic Wi-Fi and server reconnects, rate limiting and state restore after a power cut. The BlueGrays app generates the code. The device key travels only in the connection header and is never printed.",
+        "category": "Communication",
+        "architectures": [
+          "esp32",
+          "esp8266",
+          "rp2040"
+        ],
+        "depends": [
+          "WebSockets",
+          "ArduinoJson",
+          "DHT sensor library",
+          "Adafruit NeoPixel",
+          "ESP32Servo"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/yemreeke/BlueGraysIoT-0.2.0.zip",
+        "size": 55490,
+        "previous_version": "0.1.1",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-11-06T01:03:30Z"
+      },
+      "old_version": "0.1.1",
+      "new_version": "0.2.0"
+    }
+  ],
   "removed_libraries": []
 }

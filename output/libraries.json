@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-05T01:01:40.724Z",
+  "enhanced_at": "2026-12-05T02:02:03.950Z",
   "total_libraries": 10572,
-  "index_etag": "W/\"da640deb2d737ab64831416800440ca9\"",
-  "index_last_modified": "Sat, 05 Dec 2026 01:00:19 GMT",
+  "index_etag": "W/\"b79561be2470330b573c63b8d8f25bf6\"",
+  "index_last_modified": "Sat, 05 Dec 2026 02:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -21418,7 +21418,7 @@
       "repository_name": "Agriculture-Service-of-Product-Farm/AgriQLEdge",
       "repository_url": "https://github.com/Agriculture-Service-of-Product-Farm/AgriQLEdge",
       "name": "AgriQLEdge",
-      "version": "3.10.2",
+      "version": "3.10.3",
       "version_history": [
         {
           "version": "3.10.1",
@@ -21427,15 +21427,19 @@
         {
           "version": "3.10.2",
           "seen_at": "2026-12-05T00:03:56.303Z"
+        },
+        {
+          "version": "3.10.3",
+          "seen_at": "2026-12-05T02:02:03.824Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-12-01T16:02:12.836Z",
-      "last_seen_sha": "23b049925733",
+      "last_seen_sha": "a3bd1d37e1d9",
       "author": "Sbruice Singh / ASPF",
       "maintainer": "Sbruice Singh / ASPF",
       "sentence": "Power-cut-safe sensor reading log on raw flash, readable by the AgriQL server.",
-      "paragraph": "Append-only, no heap, about 14 KB of flash and 664 bytes of RAM. Batches readings into checksummed frames, never programs a byte twice, recovers from torn writes, rotates erases across the partition, and forwards whole segments to a gateway. Precompiled for Cortex-M0+/M3/M4/M7/M33 (any float ABI), RISC-V (ESP32-C2/C3/C5/C6/C61/H2/P4, RP2350) and AVR Mega 2560/1280 and Nano Every (ATmega4809). Not for UNO R3 / Nano classic (too small) or Xtensa ESP32/S2/S3 yet.",
+      "paragraph": "Append-only, no heap, about 14 KB of flash and 664 bytes of RAM. Batches readings into checksummed frames, never programs a byte twice, recovers from torn writes, rotates erases across the partition, and forwards whole segments to a gateway. Precompiled for Cortex-M0+/M3/M4/M7/M33 (any float ABI), Xtensa (ESP32, ESP32-S2, ESP32-S3), RISC-V (ESP32-C2/C3/C5/C6/C61/H2/P4, RP2350) and AVR Mega 2560/1280 and Nano Every (ATmega4809). Not for UNO R3 / Nano classic (too small).",
       "category": "Data Storage",
       "architectures": [
         "avr",
@@ -21453,9 +21457,9 @@
         "stm32",
         "nrf52"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/Agriculture-Service-of-Product-Farm/AgriQLEdge-3.10.2.zip",
-      "size": 610481,
-      "previous_version": "3.10.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Agriculture-Service-of-Product-Farm/AgriQLEdge-3.10.3.zip",
+      "size": 717605,
+      "previous_version": "3.10.2",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C",

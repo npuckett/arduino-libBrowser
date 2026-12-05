@@ -1,62 +1,6 @@
 {
-  "since": "2026-12-05T02:02:03.824Z",
+  "since": "2026-12-05T03:01:35.291Z",
   "new_libraries": [],
-  "updated_libraries": [
-    {
-      "library": {
-        "repository_name": "Agriculture-Service-of-Product-Farm/AgriQLEdge",
-        "repository_url": "https://github.com/Agriculture-Service-of-Product-Farm/AgriQLEdge",
-        "name": "AgriQLEdge",
-        "version": "3.10.3",
-        "version_history": [
-          {
-            "version": "3.10.1",
-            "seen_at": "2026-12-01T16:02:12.836Z"
-          },
-          {
-            "version": "3.10.2",
-            "seen_at": "2026-12-05T00:03:56.303Z"
-          },
-          {
-            "version": "3.10.3",
-            "seen_at": "2026-12-05T02:02:03.824Z"
-          }
-        ],
-        "release_count": 3,
-        "first_seen_at": "2026-12-01T16:02:12.836Z",
-        "last_seen_sha": "a3bd1d37e1d9",
-        "author": "Sbruice Singh / ASPF",
-        "maintainer": "Sbruice Singh / ASPF",
-        "sentence": "Power-cut-safe sensor reading log on raw flash, readable by the AgriQL server.",
-        "paragraph": "Append-only, no heap, about 14 KB of flash and 664 bytes of RAM. Batches readings into checksummed frames, never programs a byte twice, recovers from torn writes, rotates erases across the partition, and forwards whole segments to a gateway. Precompiled for Cortex-M0+/M3/M4/M7/M33 (any float ABI), Xtensa (ESP32, ESP32-S2, ESP32-S3), RISC-V (ESP32-C2/C3/C5/C6/C61/H2/P4, RP2350) and AVR Mega 2560/1280 and Nano Every (ATmega4809). Not for UNO R3 / Nano classic (too small).",
-        "category": "Data Storage",
-        "architectures": [
-          "avr",
-          "megaavr",
-          "samd",
-          "sam",
-          "mbed_nano",
-          "mbed_portenta",
-          "mbed_giga",
-          "mbed_rp2040",
-          "rp2040",
-          "renesas_uno",
-          "renesas_portenta",
-          "esp32",
-          "stm32",
-          "nrf52"
-        ],
-        "download_url": "https://downloads.arduino.cc/libraries/github.com/Agriculture-Service-of-Product-Farm/AgriQLEdge-3.10.3.zip",
-        "size": 717605,
-        "previous_version": "3.10.2",
-        "github_stars": 0,
-        "github_forks": 0,
-        "github_language": "C",
-        "github_updated_at": "2026-12-01T13:55:52Z"
-      },
-      "old_version": "3.10.2",
-      "new_version": "3.10.3"
-    }
-  ],
+  "updated_libraries": [],
   "removed_libraries": []
 }

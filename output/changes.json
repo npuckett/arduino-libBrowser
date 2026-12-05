@@ -1,6 +1,172 @@
 {
-  "since": "2026-12-04T23:01:47.170Z",
-  "new_libraries": [],
-  "updated_libraries": [],
+  "since": "2026-12-05T00:03:56.303Z",
+  "new_libraries": [
+    {
+      "repository_name": "edt993/LoRaSecure",
+      "repository_url": "https://github.com/edt993/LoRaSecure",
+      "name": "LoRaSecure",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-05T00:03:56.303Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-05T00:03:56.303Z",
+      "last_seen_sha": "486fcd861280",
+      "author": "Etienne de Tocqueville",
+      "maintainer": "Etienne de Tocqueville <357487116+edt993@users.noreply.github.com>",
+      "sentence": "Authenticated LoRa messaging for ESP32 and ESP8266 with acknowledged transactions.",
+      "paragraph": "Reliable node-to-node transactions over SX1262 radios (built on RadioLib): per-transaction handshake, automatic retries, optional reply, and frames authenticated with a truncated HMAC-SHA256. Payloads are authenticated but not encrypted.",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266"
+      ],
+      "depends": [
+        "RadioLib"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/edt993/LoRaSecure-1.0.0.zip",
+      "size": 23455,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-04T20:18:03Z"
+    }
+  ],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "Agriculture-Service-of-Product-Farm/AgriQLEdge",
+        "repository_url": "https://github.com/Agriculture-Service-of-Product-Farm/AgriQLEdge",
+        "name": "AgriQLEdge",
+        "version": "3.10.2",
+        "version_history": [
+          {
+            "version": "3.10.1",
+            "seen_at": "2026-12-01T16:02:12.836Z"
+          },
+          {
+            "version": "3.10.2",
+            "seen_at": "2026-12-05T00:03:56.303Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-12-01T16:02:12.836Z",
+        "last_seen_sha": "23b049925733",
+        "author": "Sbruice Singh / ASPF",
+        "maintainer": "Sbruice Singh / ASPF",
+        "sentence": "Power-cut-safe sensor reading log on raw flash, readable by the AgriQL server.",
+        "paragraph": "Append-only, no heap, about 14 KB of flash and 664 bytes of RAM. Batches readings into checksummed frames, never programs a byte twice, recovers from torn writes, rotates erases across the partition, and forwards whole segments to a gateway. Precompiled for Cortex-M0+/M3/M4/M7/M33 (any float ABI), RISC-V (ESP32-C2/C3/C5/C6/C61/H2/P4, RP2350) and AVR Mega 2560/1280 and Nano Every (ATmega4809). Not for UNO R3 / Nano classic (too small) or Xtensa ESP32/S2/S3 yet.",
+        "category": "Data Storage",
+        "architectures": [
+          "avr",
+          "megaavr",
+          "samd",
+          "sam",
+          "mbed_nano",
+          "mbed_portenta",
+          "mbed_giga",
+          "mbed_rp2040",
+          "rp2040",
+          "renesas_uno",
+          "renesas_portenta",
+          "esp32",
+          "stm32",
+          "nrf52"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/Agriculture-Service-of-Product-Farm/AgriQLEdge-3.10.2.zip",
+        "size": 610481,
+        "previous_version": "3.10.1",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C",
+        "github_updated_at": "2026-12-01T13:55:52Z"
+      },
+      "old_version": "3.10.1",
+      "new_version": "3.10.2"
+    },
+    {
+      "library": {
+        "repository_name": "madhephaestus/ESP32Encoder",
+        "repository_url": "https://github.com/madhephaestus/ESP32Encoder",
+        "name": "ESP32Encoder",
+        "version": "6.0.0",
+        "version_history": [
+          {
+            "version": "0.12.0",
+            "seen_at": "2026-06-08T08:56:34Z"
+          },
+          {
+            "version": "5.0.0",
+            "seen_at": "2026-07-30T22:21:16.816Z"
+          },
+          {
+            "version": "6.0.0",
+            "seen_at": "2026-12-05T00:03:56.303Z"
+          }
+        ],
+        "release_count": 3,
+        "first_seen_at": "2026-06-08T08:56:34Z",
+        "last_seen_sha": "5b0a4a9d6fd5",
+        "author": "Kevin Harrington",
+        "maintainer": "Kevin Harrington <mad.hephaestus@gmail.com>",
+        "sentence": "Encoder library for the ESP32 using interrupts.",
+        "paragraph": "Encoder library for the ESP32 using interrupts. This library supports quadrature and half quadrature.",
+        "category": "Device Control",
+        "architectures": [
+          "esp32"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/madhephaestus/ESP32Encoder-6.0.0.zip",
+        "size": 43044,
+        "previous_version": "5.0.0",
+        "github_stars": 371,
+        "github_forks": 80,
+        "github_language": "C++",
+        "github_updated_at": "2026-06-06T19:35:06Z"
+      },
+      "old_version": "5.0.0",
+      "new_version": "6.0.0"
+    },
+    {
+      "library": {
+        "repository_name": "madhephaestus/ESP32Servo",
+        "repository_url": "https://github.com/madhephaestus/ESP32Servo",
+        "name": "ESP32Servo",
+        "version": "6.0.0",
+        "version_history": [
+          {
+            "version": "3.2.1",
+            "seen_at": "2026-06-12T08:48:41Z"
+          },
+          {
+            "version": "6.0.0",
+            "seen_at": "2026-12-05T00:03:56.303Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-06-12T08:48:41Z",
+        "last_seen_sha": "5a199c66aed1",
+        "author": "Kevin Harrington,John K. Bennett",
+        "maintainer": "Kevin Harrington <mad.hephaestus@gmail.com>",
+        "sentence": "Allows ESP32 PWM library with MCPWM support for optimal servo performance.",
+        "paragraph": "This library provides advanced PWM control for ESP32 boards using LEDC hardware, with enhanced MCPWM support on ESP32S3.<br />ESP32S3: 20 PWM channels (8 LEDC + 12 MCPWM) with intelligent allocation<br />All ESP32 variants: LEDC-based PWM with variable-frequency support<br />Supports variable-frequency PWM and fixed-frequency servo control<br />Automatic hardware fallback ensures maximum channel availability<br />",
+        "category": "Device Control",
+        "architectures": [
+          "esp32"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/madhephaestus/ESP32Servo-6.0.0.zip",
+        "size": 57201,
+        "previous_version": "3.2.1",
+        "github_stars": 203,
+        "github_forks": 81,
+        "github_language": "C++",
+        "github_updated_at": "2026-06-11T14:08:24Z"
+      },
+      "old_version": "3.2.1",
+      "new_version": "6.0.0"
+    }
+  ],
   "removed_libraries": []
 }

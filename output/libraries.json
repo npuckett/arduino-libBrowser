@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-05T09:01:13.133Z",
+  "enhanced_at": "2026-12-05T10:01:51.901Z",
   "total_libraries": 10572,
-  "index_etag": "W/\"e8dc81ad8de02c197b612495c98d80a3\"",
-  "index_last_modified": "Sat, 05 Dec 2026 09:00:18 GMT",
+  "index_etag": "W/\"87cf7cdd624632b9cc6fc4a7a04ae314\"",
+  "index_last_modified": "Sat, 05 Dec 2026 10:00:18 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -50500,7 +50500,7 @@
       "repository_name": "tinyalg/BleKbdHost-Arduino",
       "repository_url": "https://github.com/tinyalg/BleKbdHost-Arduino",
       "name": "BleKbdHost",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "version_history": [
         {
           "version": "0.1.1",
@@ -50513,15 +50513,19 @@
         {
           "version": "0.3.0",
           "seen_at": "2026-12-03T10:02:13.352Z"
+        },
+        {
+          "version": "0.4.0",
+          "seen_at": "2026-12-05T10:01:51.772Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-11-30T08:03:07.220Z",
-      "last_seen_sha": "058067318edf",
+      "last_seen_sha": "178af38d1e7e",
       "author": "lwgena",
       "maintainer": "lwgena",
       "sentence": "Connect external BLE HID keyboards to ESP32 and M5Stack (non-blocking HOGP Central/Host).",
-      "paragraph": "Connects physical Bluetooth Low Energy keyboards to ESP32, M5Stack, and M5StickC projects in a few lines of code using NimBLE-Arduino. Supports NVS auto-reconnection, US/JIS keymaps, key-release events, and non-blocking UI hooks for displays, buttons, or LEDs.",
+      "paragraph": "Connects physical Bluetooth Low Energy keyboards to ESP32, M5Stack, and M5StickC projects in a few lines of code using NimBLE-Arduino. Features NVS auto-reconnection, Just Works and 6-digit passcode (MITM) pairing, US/JIS keymaps, numpad/media key decoding, key-release events, and non-blocking UI hooks.",
       "category": "Device Control",
       "architectures": [
         "esp32"
@@ -50529,9 +50533,9 @@
       "depends": [
         "NimBLE-Arduino"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/tinyalg/BleKbdHost-0.3.0.zip",
-      "size": 26893,
-      "previous_version": "0.2.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/tinyalg/BleKbdHost-0.4.0.zip",
+      "size": 37135,
+      "previous_version": "0.3.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -80164,7 +80168,7 @@
       "repository_name": "deneyapkart/deneyap-sicaklik-nem-olcer-arduino-library",
       "repository_url": "https://github.com/deneyapkart/deneyap-sicaklik-nem-olcer-arduino-library",
       "name": "Deneyap Sicaklik Nem Olcer",
-      "version": "1.0.3",
+      "version": "2.0.1",
       "version_history": [
         {
           "version": "1.0.3",
@@ -80173,11 +80177,15 @@
         {
           "version": "1.0.3",
           "seen_at": "2026-06-30T22:37:15.403Z"
+        },
+        {
+          "version": "2.0.1",
+          "seen_at": "2026-12-05T10:01:51.772Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2025-07-21T16:11:58Z",
-      "last_seen_sha": "539c2593c4d0",
+      "last_seen_sha": "0afb5b15d2a9",
       "author": "Turkish Technnology Team Foundation (T3) <destek@deneyapkart.org>",
       "maintainer": "Turkish Technnology Team Foundation (T3) <destek@deneyapkart.org>",
       "sentence": "Arduino library for Deneyap Temperature Humidity SHTC3",
@@ -80186,8 +80194,8 @@
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/deneyapkart/Deneyap_Sicaklik_Nem_Olcer-1.0.3.zip",
-      "size": 9869,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/deneyapkart/Deneyap_Sicaklik_Nem_Olcer-2.0.1.zip",
+      "size": 10564,
       "previous_version": "1.0.3",
       "github_stars": 2,
       "github_forks": 1,

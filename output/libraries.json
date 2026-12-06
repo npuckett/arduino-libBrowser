@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-06T01:01:29.401Z",
-  "total_libraries": 10576,
-  "index_etag": "W/\"36ea71a383f554ebf400dd39e61c1d5f\"",
-  "index_last_modified": "Sun, 06 Dec 2026 01:00:19 GMT",
+  "enhanced_at": "2026-12-06T02:02:45.199Z",
+  "total_libraries": 10577,
+  "index_etag": "W/\"bdfc1f0d9592a2ebb9238e5f18a88cbb\"",
+  "index_last_modified": "Sun, 06 Dec 2026 02:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -230416,7 +230416,7 @@
       "repository_name": "AlfredoSystems/PestoLink-Receive",
       "repository_url": "https://github.com/AlfredoSystems/PestoLink-Receive",
       "name": "PestoLink-Receive",
-      "version": "1.0.12",
+      "version": "1.13.0",
       "version_history": [
         {
           "version": "1.13",
@@ -230425,13 +230425,17 @@
         {
           "version": "1.0.12",
           "seen_at": "2026-06-30T22:37:15.403Z"
+        },
+        {
+          "version": "1.13.0",
+          "seen_at": "2026-12-06T02:02:43.700Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-06-23T08:17:16Z",
-      "last_seen_sha": "0322b2834297",
+      "last_seen_sha": "e3bab8b9779c",
       "author": "Alfredo Systems",
-      "maintainer": "Jacob Williams (jrw4561@gmail.com)",
+      "maintainer": "Jacob Williams",
       "sentence": "Library for communicating over BLE to PestoLink-Online.",
       "paragraph": "This library runs on a robot so it can be controlled by a driver with a driverstation running PestoLink-Online.",
       "category": "Device Control",
@@ -230441,13 +230445,13 @@
       "depends": [
         "ArduinoBLE"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/AlfredoSystems/PestoLink_Receive-1.0.12.zip",
-      "size": 17866,
-      "previous_version": "1.13",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/AlfredoSystems/PestoLink_Receive-1.13.0.zip",
+      "size": 18500,
+      "previous_version": "1.0.12",
       "github_stars": 2,
       "github_forks": 3,
-      "github_updated_at": "2026-06-22T18:52:10Z",
-      "github_language": "C++"
+      "github_language": "C++",
+      "github_updated_at": "2026-06-22T18:52:10Z"
     },
     {
       "repository_name": "Embedded-Petal/Petal_IoT_Cloud",
@@ -326828,6 +326832,36 @@
       "download_url": "https://github.com/twin-science-robotics/hw_twin_aiot_module_arduino_library"
     },
     {
+      "repository_name": "lAvArt/twinlet-arduino",
+      "repository_url": "https://github.com/lAvArt/twinlet-arduino",
+      "name": "Twinlet",
+      "version": "0.1.0",
+      "version_history": [
+        {
+          "version": "0.1.0",
+          "seen_at": "2026-12-06T02:02:43.700Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-06T02:02:43.700Z",
+      "last_seen_sha": "a7e000388042",
+      "author": "Twinise and LAS Leicester Ltd",
+      "maintainer": "lAvArt Studio",
+      "sentence": "Make a board a Twinlet device: telemetry and commands over USB serial or Wi-Fi.",
+      "paragraph": "One include, no other library, never blocks. USB serial works on any board; ESP32 and ESP8266 also connect over Wi-Fi with a pairing key and over-the-air updates. MIT licence.",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "license": "MIT",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/lAvArt/Twinlet-0.1.0.zip",
+      "size": 29719,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-05T23:40:27Z"
+    },
+    {
       "repository_name": "witnessmenow/arduino_twitch_api",
       "repository_url": "https://github.com/witnessmenow/arduino_twitch_api",
       "name": "TwitchApi",
@@ -349025,7 +349059,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10371,
+    "with_github_metadata": 10372,
     "total_dependencies": 5827
   }
 }

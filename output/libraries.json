@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-06T11:01:22.402Z",
+  "enhanced_at": "2026-12-06T12:02:02.153Z",
   "total_libraries": 10578,
-  "index_etag": "W/\"c0d1da90e5f13d45dc46cc190e025f1c\"",
-  "index_last_modified": "Sun, 06 Dec 2026 11:00:19 GMT",
+  "index_etag": "W/\"dae9fe15d0e3560b1bfa2764528fef8a\"",
+  "index_last_modified": "Sun, 06 Dec 2026 12:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -64519,7 +64519,7 @@
       "repository_name": "tkhoi0821-svg/Casio-classwiz-880BTG-lib",
       "repository_url": "https://github.com/tkhoi0821-svg/Casio-classwiz-880BTG-lib",
       "name": "CasioST75256",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "version_history": [
         {
           "version": "0.6.0",
@@ -64548,23 +64548,27 @@
         {
           "version": "1.3.0",
           "seen_at": "2026-12-03T14:02:18.235Z"
+        },
+        {
+          "version": "1.4.0",
+          "seen_at": "2026-12-06T12:02:02.010Z"
         }
       ],
-      "release_count": 7,
+      "release_count": 8,
       "first_seen_at": "2026-10-17T18:02:43.447Z",
-      "last_seen_sha": "1eb4a8326ba3",
+      "last_seen_sha": "6a5fe8e6543e",
       "author": "GrayKazu",
       "maintainer": "GrayKazu",
-      "sentence": "Driver for the ST75256 192x63 LCD (+ icon row) of the fake Casio fx-880BTG: natural-display scientific calculator (CasioMath, CasioCalc), Unicode fonts and icons, QR codes, WraithUI widgets, haunted FX, MJPEG and C2V video.",
+      "sentence": "Driver for the ST75256 192x63 LCD (+ icon row) of the fake Casio fx-880BTG: WraithUI 3 (status bar, Telex typing, i18n, touch, canvas, event queue), natural-display scientific calculator (CasioMath, CasioCalc), Unicode fonts and icons, QR codes, haunted FX, MJPEG and C2V video.",
       "paragraph": "4-gray framebuffer with diff-based partial refresh, rotation, fonts, shapes, gauges, graphs, dithering, bitmaps, icon row, plus haunted FX (glitch, static, melt, ghost trails, CRT-off). Tested on ESP32-S3, SPI mode 0.",
       "category": "Display",
       "architectures": [
         "*"
       ],
       "license": "MIT",
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/tkhoi0821-svg/CasioST75256-1.3.0.zip",
-      "size": 1191620,
-      "previous_version": "1.2.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/tkhoi0821-svg/CasioST75256-1.4.0.zip",
+      "size": 1286347,
+      "previous_version": "1.3.0",
       "github_stars": 1,
       "github_forks": 0,
       "github_language": "C",
@@ -192177,26 +192181,31 @@
       "repository_name": "CostelloTechnical/MegaOpcua",
       "repository_url": "https://github.com/CostelloTechnical/MegaOpcua",
       "name": "MegaOpcua",
-      "version": "0.11.6",
+      "version": "1.1.1",
       "version_history": [
         {
           "version": "0.11.6",
           "seen_at": "2026-12-01T04:02:20.220Z"
+        },
+        {
+          "version": "1.1.1",
+          "seen_at": "2026-12-06T12:02:02.010Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-12-01T04:02:20.220Z",
-      "last_seen_sha": "8b264817b878",
-      "author": "MegaOpcua Project Contributors",
-      "maintainer": "MegaOpcua Project Contributors <megaopcua@example.com>",
-      "sentence": "OPC UA server for Arduino Mega 2560 (Ethernet W5100/W5500), SecurityPolicy#None.",
-      "paragraph": "Streaming PROGMEM-driven OPC UA Binary server: HEL/OPN framing, secure channel, anonymous sessions, Browse, Read and Write over a 5-node address space with 5 live scalar variables. Runs in about 33 KB of Flash and 2.6 KB of SRAM on a Mega 2560; no dynamic allocation. Verified against opcua-asyncio with 63 host tests (AddressSanitizer clean).",
+      "last_seen_sha": "b72c1df58733",
+      "author": "Costello Technical <youtube@costellotechnical.com>",
+      "maintainer": "Costello Technical <youtube@costellotechnical.com>",
+      "sentence": "A single-client OPC UA binary server library (SecurityPolicy#None, anonymous) supporting Browse, Read, Write, and Subscriptions, optimized for the Arduino Mega 2560 over Ethernet.",
+      "paragraph": "Streaming PROGMEM-driven OPC UA Binary server for the Mega 2560: secure channel, sessions, Browse, Read and Write, plus full Subscriptions with async DataChangeNotifications. Sketch-definable PROGMEM address spaces (inline node names), dynamic variable storage, onWrite callbacks and per-variable quality. Runs in about 33 KB of Flash and 2.4-2.6 KB of SRAM; no dynamic allocation. Verified against opcua-asyncio with 92 host tests (AddressSanitizer clean).",
       "category": "Communication",
       "architectures": [
         "avr"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/CostelloTechnical/MegaOpcua-0.11.6.zip",
-      "size": 51902,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/CostelloTechnical/MegaOpcua-1.1.1.zip",
+      "size": 53702,
+      "previous_version": "0.11.6",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C",

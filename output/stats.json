@@ -1,15 +1,15 @@
 {
   "categories": {
-    "data storage": 283,
-    "sensors": 2092,
-    "other": 857,
-    "communication": 2424,
-    "display": 921,
-    "signal input/output": 828,
+    "data storage": 285,
+    "sensors": 2099,
+    "other": 859,
+    "communication": 2441,
+    "display": 927,
+    "signal input/output": 831,
     "uncategorized": 240,
-    "device control": 1748,
-    "data processing": 634,
-    "timing": 381,
+    "device control": 1760,
+    "data processing": 635,
+    "timing": 382,
     "sensor": 11,
     "control": 4,
     "motion": 2,
@@ -822,725 +822,619 @@
   ],
   "hidden_gems": [
     {
-      "repository_name": "figamore/closed-loop-28BYJ48-AS5600",
-      "repository_url": "https://github.com/figamore/closed-loop-28BYJ48-AS5600",
-      "name": "AS5600ClosedLoopStepper",
-      "version": "0.3.0",
+      "repository_name": "lAvArt/twinlet-arduino",
+      "repository_url": "https://github.com/lAvArt/twinlet-arduino",
+      "name": "Twinlet",
+      "version": "0.1.0",
       "version_history": [
         {
-          "version": "0.3.0",
-          "seen_at": "2026-11-27T18:01:49.125Z"
+          "version": "0.1.0",
+          "seen_at": "2026-12-06T02:02:43.700Z"
         }
       ],
       "release_count": 1,
-      "first_seen_at": "2026-11-27T18:01:49.125Z",
-      "last_seen_sha": "9af8342123e9",
-      "author": "AS5600-Stepper contributors",
-      "maintainer": "figamore <90107339+figamore@users.noreply.github.com>",
-      "sentence": "Closed-loop control of up to four A4988 steppers on the original ESP32 with AS5600 feedback.",
-      "paragraph": "Supports analog and I2C feedback, active hold, and pulse-counted open-loop moves.",
-      "category": "Device Control",
-      "architectures": [
-        "esp32"
-      ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/figamore/AS5600ClosedLoopStepper-0.3.0.zip",
-      "size": 2408622,
-      "github_stars": 0,
-      "github_forks": 0,
-      "github_language": "C++",
-      "github_updated_at": "2026-11-27T15:14:34Z"
-    },
-    {
-      "repository_name": "Gejakem/TimedBounce2",
-      "repository_url": "https://github.com/Gejakem/TimedBounce2",
-      "name": "TimedBounce2",
-      "version": "1.1.0",
-      "version_history": [
-        {
-          "version": "1.1.0",
-          "seen_at": "2026-11-28T16:01:37.039Z"
-        }
-      ],
-      "release_count": 1,
-      "first_seen_at": "2026-11-28T16:01:37.039Z",
-      "last_seen_sha": "9d70bef79d83",
-      "author": "Gejakem",
-      "maintainer": "Gejakem",
-      "sentence": "Short, medium and long press detection on top of Bounce2.",
-      "paragraph": "Extends Bounce2::Button with non-blocking short, medium and long press events. Timings are configurable per button; long press fires while the button is still held.",
-      "category": "Signal Input/Output",
+      "first_seen_at": "2026-12-06T02:02:43.700Z",
+      "last_seen_sha": "a7e000388042",
+      "author": "Twinise and LAS Leicester Ltd",
+      "maintainer": "lAvArt Studio",
+      "sentence": "Make a board a Twinlet device: telemetry and commands over USB serial or Wi-Fi.",
+      "paragraph": "One include, no other library, never blocks. USB serial works on any board; ESP32 and ESP8266 also connect over Wi-Fi with a pairing key and over-the-air updates. MIT licence.",
+      "category": "Communication",
       "architectures": [
         "*"
       ],
-      "depends": [
-        "Bounce2"
-      ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/Gejakem/TimedBounce2-1.1.0.zip",
-      "size": 8651,
+      "license": "MIT",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/lAvArt/Twinlet-0.1.0.zip",
+      "size": 29719,
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
-      "github_updated_at": "2026-11-27T14:03:48Z"
+      "github_updated_at": "2026-12-05T23:40:27Z"
     },
     {
-      "repository_name": "NodexaCloud/nodexa-cloud-arduino-library",
-      "repository_url": "https://github.com/NodexaCloud/nodexa-cloud-arduino-library",
-      "name": "NodexaCloud",
-      "version": "0.11.11",
-      "version_history": [
-        {
-          "version": "0.11.11",
-          "seen_at": "2026-11-27T06:03:18.909Z"
-        }
-      ],
-      "release_count": 1,
-      "first_seen_at": "2026-11-27T06:03:18.909Z",
-      "last_seen_sha": "50f50189f763",
-      "author": "Nodexa",
-      "maintainer": "Nodexa <72380210+ASHLIE-NOBLEZA@users.noreply.github.com>",
-      "sentence": "Lightweight Nodexa ESP32 telemetry, real-time subscriptions and heartbeat.",
-      "paragraph": "Publish typed variable batches and subscribe to device values over one verified WebSocket in a low-priority FreeRTOS task.",
-      "category": "Communication",
-      "architectures": [
-        "esp32"
-      ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/NodexaCloud/NodexaCloud-0.11.11.zip",
-      "size": 49314,
-      "github_stars": 0,
-      "github_forks": 0,
-      "github_language": "C++",
-      "github_updated_at": "2026-11-27T03:11:44Z"
-    },
-    {
-      "repository_name": "KovalRM/FastLed_Nanit_Koval",
-      "repository_url": "https://github.com/KovalRM/FastLed_Nanit_Koval",
-      "name": "FastLed_Nanit_Koval",
+      "repository_name": "CanSatKit/CanSatKit-v2-library",
+      "repository_url": "https://github.com/CanSatKit/CanSatKit-v2-library",
+      "name": "CanSat Kit v2 library",
       "version": "1.0.0",
       "version_history": [
         {
           "version": "1.0.0",
-          "seen_at": "2026-11-27T00:04:03.898Z"
+          "seen_at": "2026-12-05T22:01:33.858Z"
         }
       ],
       "release_count": 1,
-      "first_seen_at": "2026-11-27T00:04:03.898Z",
-      "last_seen_sha": "9978cbe8f291",
-      "author": "David Madison, Koval",
-      "maintainer": "Koval",
-      "sentence": "FastLED adapter with Nanit compatibility fixes.",
-      "paragraph": "Provides a FastLED-backed NeoPixel-compatible interface for Nanit boards, including AVR-compatible range limiting.",
+      "first_seen_at": "2026-12-05T22:01:33.858Z",
+      "last_seen_sha": "26f18994d107",
+      "author": "Grzegorz Gajoch <grzegorz@gajoch.pl>, Michal Gumiela <michal.gumiela@gmail.com>",
+      "maintainer": "Grzegorz Gajoch <grzegorz@gajoch.pl>",
+      "sentence": "Library for the CanSat Kit v2 board (RP2350).",
+      "paragraph": "SX1278 LoRa radio driver with background receive/transmit buffers, BMP280 pressure sensor driver and pin definitions of the CanSat Kit v2 board. Requires the arduino-pico core.",
+      "category": "Communication",
+      "architectures": [
+        "rp2040"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/CanSatKit/CanSat_Kit_v2_library-1.0.0.zip",
+      "size": 47998,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-05T19:24:11Z"
+    },
+    {
+      "repository_name": "DevNgin-org/AirNgin-ESP8266-Arduino",
+      "repository_url": "https://github.com/DevNgin-org/AirNgin-ESP8266-Arduino",
+      "name": "AirNginESP8266",
+      "version": "0.1.2",
+      "version_history": [
+        {
+          "version": "0.1.2",
+          "seen_at": "2026-12-05T20:01:32.464Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-05T20:01:32.464Z",
+      "last_seen_sha": "07efd85d2f51",
+      "author": "AirNgin Team",
+      "maintainer": "AirNgin Team <dev@airngin.com>",
+      "sentence": "Connect ESP8266 Wi-Fi devices to AirNgin using MQTT over TLS.",
+      "paragraph": "Includes app provisioning by SoftAP or mDNS, command replies, telemetry, and optional AES-256-GCM payloads.",
+      "category": "Communication",
+      "architectures": [
+        "esp8266"
+      ],
+      "depends": [
+        "MQTT"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/DevNgin-org/AirNginESP8266-0.1.2.zip",
+      "size": 84349,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C",
+      "github_updated_at": "2026-12-05T15:57:29Z"
+    },
+    {
+      "repository_name": "edt993/LoRaSecure",
+      "repository_url": "https://github.com/edt993/LoRaSecure",
+      "name": "LoRaSecure",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-05T00:03:56.303Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-05T00:03:56.303Z",
+      "last_seen_sha": "486fcd861280",
+      "author": "Etienne de Tocqueville",
+      "maintainer": "Etienne de Tocqueville <357487116+edt993@users.noreply.github.com>",
+      "sentence": "Authenticated LoRa messaging for ESP32 and ESP8266 with acknowledged transactions.",
+      "paragraph": "Reliable node-to-node transactions over SX1262 radios (built on RadioLib): per-transaction handshake, automatic retries, optional reply, and frames authenticated with a truncated HMAC-SHA256. Payloads are authenticated but not encrypted.",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266"
+      ],
+      "depends": [
+        "RadioLib"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/edt993/LoRaSecure-1.0.0.zip",
+      "size": 23455,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-04T20:18:03Z"
+    },
+    {
+      "repository_name": "FoxyTech-Git/SDArray",
+      "repository_url": "https://github.com/FoxyTech-Git/SDArray",
+      "name": "SDArray",
+      "version": "1.0.1",
+      "version_history": [
+        {
+          "version": "1.0.1",
+          "seen_at": "2026-12-04T22:01:19.242Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-04T22:01:19.242Z",
+      "last_seen_sha": "42fb90106b86",
+      "author": "FoxyTech",
+      "maintainer": "FoxyTech",
+      "sentence": "Virtual arrays stored on an SD card to save RAM.",
+      "paragraph": "Allows creating large arrays of any data type (int, float, struct) directly on an SD card with standard [] indexing, automatic file expansion, and fast batch writing support.",
+      "category": "Data Storage",
+      "architectures": [
+        "*"
+      ],
+      "depends": [
+        "SD"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/FoxyTech-Git/SDArray-1.0.1.zip",
+      "size": 19274,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-04T18:11:05Z"
+    },
+    {
+      "repository_name": "jabezwinston/MicroWAP-Browser",
+      "repository_url": "https://github.com/jabezwinston/MicroWAP-Browser",
+      "name": "MicroWAP Browser",
+      "version": "0.9.5",
+      "version_history": [
+        {
+          "version": "0.9.5",
+          "seen_at": "2026-12-04T20:01:30.860Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-04T20:01:30.860Z",
+      "last_seen_sha": "b1ed68d2fd83",
+      "author": "Jabez Winston",
+      "maintainer": "Jabez Winston",
+      "sentence": "MicroWAP Browser: a WAP/WML 1.3 browser library for Arduino.",
+      "paragraph": "Renders WML pages on any Adafruit_GFX-derived display, takes input from any keypad, and fetches content over HTTP or a WAP gateway via user-supplied Client and UDP objects. Zero heap allocation in the core loop.",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266",
+        "stm32",
+        "rp2040",
+        "sam"
+      ],
+      "depends": [
+        "Adafruit GFX Library"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/jabezwinston/MicroWAP_Browser-0.9.5.zip",
+      "size": 261239,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C",
+      "github_updated_at": "2026-12-04T16:52:08Z"
+    },
+    {
+      "repository_name": "lsdlsd88/I2SRMTSerial",
+      "repository_url": "https://github.com/lsdlsd88/I2SRMTSerial",
+      "name": "I2SRMTSerial",
+      "version": "0.1.2",
+      "version_history": [
+        {
+          "version": "0.1.2",
+          "seen_at": "2026-12-04T12:02:56.567Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-04T12:02:56.567Z",
+      "last_seen_sha": "d6eea2c39bbb",
+      "author": "I2SRMTSerial contributors",
+      "maintainer": "lsdlsd88",
+      "sentence": "Arduino software UART with I2S receive and RMT transmit on ESP32.",
+      "paragraph": "An Arduino Stream with buffered 8N1 reception and blocking GPIO transmission. Receive and transmit can be enabled independently.",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/lsdlsd88/I2SRMTSerial-0.1.2.zip",
+      "size": 11694,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-04T08:58:54Z"
+    },
+    {
+      "repository_name": "cjproc/SMRT_Acceleration_Expt",
+      "repository_url": "https://github.com/cjproc/SMRT_Acceleration_Expt",
+      "name": "SMRT_Acceleration_Expt",
+      "version": "0.1.0",
+      "version_history": [
+        {
+          "version": "0.1.0",
+          "seen_at": "2026-12-04T06:02:59.264Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-04T06:02:59.264Z",
+      "last_seen_sha": "ad2052ce1261",
+      "author": "Connor P <25779697+cjproc@users.noreply.github.com>",
+      "maintainer": "Connor P <25779697+cjproc@users.noreply.github.com>>",
+      "sentence": "Acceleration experiment controller.",
+      "paragraph": "Features: provides an interface to an infrared timer gate setup to align IR gates, get traversal time, and display the results. Display controller: SH1106. IR receiver: TSOP382xx series. IR transmitter: A standard 940nm infrared LED.",
+      "category": "Timing",
+      "architectures": [
+        "avr"
+      ],
+      "depends": [
+        "IRremote",
+        "U8g2"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/cjproc/SMRT_Acceleration_Expt-0.1.0.zip",
+      "size": 6822,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-04T02:15:14Z"
+    },
+    {
+      "repository_name": "licheez/makers-lln-mrw",
+      "repository_url": "https://github.com/licheez/makers-lln-mrw",
+      "name": "MakersLlnMrw",
+      "version": "0.1.0",
+      "version_history": [
+        {
+          "version": "0.1.0",
+          "seen_at": "2026-12-04T18:01:43.131Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-04T18:01:43.131Z",
+      "last_seen_sha": "4351d949328c",
+      "author": "MakersLLN",
+      "maintainer": "MakersLLN <contact@makerslln.be>",
+      "sentence": "A lightweight Method Result Wrapper library.",
+      "paragraph": "Provides generic method results with severity levels and notifications for embedded applications.",
+      "category": "Other",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/licheez/MakersLlnMrw-0.1.0.zip",
+      "size": 23043,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-03T15:39:25Z"
+    },
+    {
+      "repository_name": "robiduck/Quack_v1",
+      "repository_url": "https://github.com/robiduck/Quack_v1",
+      "name": "Quack_v1",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-03T18:02:27.217Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-03T18:02:27.217Z",
+      "last_seen_sha": "b09a53108452",
+      "author": "robiduck",
+      "maintainer": "robiduck",
+      "sentence": "Robiduck Quack v1 Maze Solver (Labirent Cozen) Arduino Nano Library",
+      "paragraph": "Official Arduino library for the Robiduck Quack v1 Maze Solver robot board. Supports TB6612FNG dual motor driver, 4x SFH4550/SFH309 analog IR wall sensors, QRE1113GR floor finish sensor, D11 MOSFET PWM fan, MPU6050 I2C port, and optional hardware-interrupt quadrature encoders.",
+      "category": "Device Control",
+      "architectures": [
+        "avr"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/robiduck/Quack_v1-1.0.0.zip",
+      "size": 9358,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-03T14:29:31Z"
+    },
+    {
+      "repository_name": "robiduck/RD_mazesolver",
+      "repository_url": "https://github.com/robiduck/RD_mazesolver",
+      "name": "RD_mazesolver",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-03T18:02:27.217Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-03T18:02:27.217Z",
+      "last_seen_sha": "ad8553cb3e56",
+      "author": "robiduck",
+      "maintainer": "robiduck",
+      "sentence": "Robiduck Maze Solver (Labirent Cozen) Arduino Nano Robot Library",
+      "paragraph": "Official Arduino library for the Robiduck Maze Solver robot board. Supports TB6612FNG dual motor driver, 4x SFH4550/SFH309 analog IR wall sensors, QRE1113GR floor finish sensor, D11 MOSFET PWM fan, MPU6050 I2C port, and optional hardware-interrupt quadrature encoders.",
+      "category": "Device Control",
+      "architectures": [
+        "avr"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/robiduck/RD_mazesolver-1.0.0.zip",
+      "size": 9681,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-03T14:16:14Z"
+    },
+    {
+      "repository_name": "robiduck/Leonardo_v1",
+      "repository_url": "https://github.com/robiduck/Leonardo_v1",
+      "name": "Leonardo_v1",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-03T16:01:55.824Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-03T16:01:55.824Z",
+      "last_seen_sha": "83c539998ee2",
+      "author": "robiduck",
+      "maintainer": "robiduck",
+      "sentence": "Robiduck Leonardo v1 General-Purpose Arduino Nano Robot Board Library",
+      "paragraph": "Official Arduino library for the Robiduck Leonardo v1 (Nano_Minikv2) general-purpose robot controller board. Supports TB6612FNG/ROB-14450 dual motor driver, D9 MOSFET PWM fan/output, 8-channel QTR-8A line sensors with calibration and PID error, digital I/O ports, 2-bit DIP switch, and Bluetooth UART control.",
+      "category": "Device Control",
+      "architectures": [
+        "avr"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/robiduck/Leonardo_v1-1.0.0.zip",
+      "size": 10938,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-03T13:56:26Z"
+    },
+    {
+      "repository_name": "robiduck/Donatello_v1",
+      "repository_url": "https://github.com/robiduck/Donatello_v1",
+      "name": "Donatello_v1",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-03T16:01:55.824Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-03T16:01:55.824Z",
+      "last_seen_sha": "df27137817e2",
+      "author": "robiduck",
+      "maintainer": "robiduck",
+      "sentence": "Robiduck Donatello v1 Mini Sumo Robot Controller Board Library",
+      "paragraph": "Official Arduino library for the Robiduck Donatello v1 (RD_RCUv01) Arduino Nano Mini Sumo board. Supports DRV8874 PH/EN dual motor drivers, 9 sensor inputs (with automatic A6/A7 analog handling), 3-bit tactical DIP switch, start button, IR start module, buzzer, status LED, and Bluetooth UART.",
+      "category": "Device Control",
+      "architectures": [
+        "avr"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/robiduck/Donatello_v1-1.0.0.zip",
+      "size": 10756,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-03T13:46:21Z"
+    },
+    {
+      "repository_name": "robiduck/Leonardo_v2",
+      "repository_url": "https://github.com/robiduck/Leonardo_v2",
+      "name": "Leonardo_v2",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-03T16:01:55.824Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-03T16:01:55.824Z",
+      "last_seen_sha": "b04a73365198",
+      "author": "robiduck",
+      "maintainer": "robiduck",
+      "sentence": "Robiduck Leonardo v2 General-Purpose Arduino Nano Robot Board Library",
+      "paragraph": "Official Arduino library for the Robiduck Leonardo v2 (NanoMinikv3) general-purpose robot controller board. Supports AT8236 dual motor drivers, D11 MOSFET PWM fan/output, 8-channel QTR-8A line sensors with calibration and PID error, 3x digital I/O ports, 2-bit DIP switch, and Bluetooth UART control.",
+      "category": "Device Control",
+      "architectures": [
+        "avr"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/robiduck/Leonardo_v2-1.0.0.zip",
+      "size": 10739,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-03T13:33:51Z"
+    },
+    {
+      "repository_name": "FluxGarage/LED-Animator",
+      "repository_url": "https://github.com/FluxGarage/LED-Animator",
+      "name": "FluxGarage LED Animator",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-03T16:01:55.824Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-03T16:01:55.824Z",
+      "last_seen_sha": "c09264b9b994",
+      "author": "FluxGarage",
+      "maintainer": "FluxGarage",
+      "sentence": "Non-blocking animations for any combination of WS2812 LED modules: rings, jewels, sticks and matrices.",
+      "paragraph": "33 effects like Scanner, Raygun, Plasma Glow or Fire, made for robots and DIY builds. Works with Adafruit NeoPixel or FastLED. Design your animation in the browser with the LED Animator and copy the code.",
       "category": "Display",
       "architectures": [
         "*"
       ],
       "depends": [
-        "FastLED",
-        "Adafruit NeoPixel"
+        "Adafruit NeoPixel",
+        "FastLED"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/KovalRM/FastLed_Nanit_Koval-1.0.0.zip",
-      "size": 9617,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/FluxGarage/FluxGarage_LED_Animator-1.0.0.zip",
+      "size": 305445,
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
-      "github_updated_at": "2026-11-26T21:19:31Z"
+      "github_updated_at": "2026-12-03T13:06:14Z"
     },
     {
-      "repository_name": "OmnIoT/agrinovo-arduino",
-      "repository_url": "https://github.com/OmnIoT/agrinovo-arduino",
-      "name": "Agrinovo",
-      "version": "0.9.0",
-      "version_history": [
-        {
-          "version": "0.9.0",
-          "seen_at": "2026-11-26T22:01:52.296Z"
-        }
-      ],
-      "release_count": 1,
-      "first_seen_at": "2026-11-26T22:01:52.296Z",
-      "last_seen_sha": "64f578d3ff0f",
-      "author": "Agrinovo",
-      "maintainer": "Agrinovo <contact@agrinovo.io>",
-      "sentence": "Read Agrinovo water, soil and air sensors over RS485 from any Arduino board.",
-      "paragraph": "One class per sensor with values in engineering units: pH, conductivity, dissolved oxygen, ORP, turbidity, nitrate and other ions, chlorophyll, gas detectors, level, temperature and humidity. Includes address change, calibration commands, a bus scanner and an example sketch for every model. No dependencies.",
-      "category": "Sensors",
-      "architectures": [
-        "*"
-      ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/OmnIoT/Agrinovo-0.9.0.zip",
-      "size": 162300,
-      "github_stars": 0,
-      "github_forks": 0,
-      "github_language": "C++",
-      "github_updated_at": "2026-11-26T19:50:21Z"
-    },
-    {
-      "repository_name": "mugiendii/genibus-arduino",
-      "repository_url": "https://github.com/mugiendii/genibus-arduino",
-      "name": "GENIbus",
-      "version": "0.1.0",
-      "version_history": [
-        {
-          "version": "0.1.0",
-          "seen_at": "2026-11-27T00:04:03.898Z"
-        }
-      ],
-      "release_count": 1,
-      "first_seen_at": "2026-11-27T00:04:03.898Z",
-      "last_seen_sha": "10f1eb48ac9d",
-      "author": "mugiendii",
-      "maintainer": "mugiendii",
-      "sentence": "Grundfos GENIbus (RS-485) master: find pumps, drives and motor protectors, read scaled values, send commands.",
-      "paragraph": "Discovery (Connection Request), INFO scaling (standard and extended precision, 8-32 bit), raw GET/SET, class 3 commands, class 7 strings, error statistics, and checked stop/trip/reset for the Grundfos MP 204. Works with any Stream (HardwareSerial or SoftwareSerial) and an optional DE/RE pin. Data item IDs are per product: take them from the product's GENIbus functional profile.",
-      "category": "Communication",
-      "architectures": [
-        "*"
-      ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/mugiendii/GENIbus-0.1.0.zip",
-      "size": 52241,
-      "github_stars": 0,
-      "github_forks": 0,
-      "github_language": "C",
-      "github_updated_at": "2026-11-26T19:28:39Z"
-    },
-    {
-      "repository_name": "NonStopBle/RelinkIoT-Arduino",
-      "repository_url": "https://github.com/NonStopBle/RelinkIoT-Arduino",
-      "name": "RelinkIoT",
-      "version": "1.0.11",
-      "version_history": [
-        {
-          "version": "1.0.10",
-          "seen_at": "2026-11-26T20:01:24.756Z"
-        },
-        {
-          "version": "1.0.11",
-          "seen_at": "2026-11-27T00:04:03.898Z"
-        }
-      ],
-      "release_count": 2,
-      "first_seen_at": "2026-11-26T20:01:24.756Z",
-      "last_seen_sha": "5e9d4894ec2b",
-      "author": "Relink IoT",
-      "maintainer": "Relink IoT <support@relink.io>",
-      "sentence": "Build IoT projects you can monitor and control from anywhere.",
-      "paragraph": "Build your own IoT projects and monitor or control them from anywhere with ReLink IoT. Connect ESP32 and ESP8266 devices to collect sensor data, control relays and other outputs, and create connected applications using virtual pins. ReLink IoT supports encrypted communication, direct device-to-device connections, automatic relay fallback, and OTA firmware updates, with camera streaming on supported ESP32 boards.",
-      "category": "Communication",
-      "architectures": [
-        "esp32",
-        "esp8266"
-      ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/NonStopBle/RelinkIoT-1.0.11.zip",
-      "size": 2136663,
-      "previous_version": "1.0.10",
-      "github_stars": 0,
-      "github_forks": 0,
-      "github_language": "C++",
-      "github_updated_at": "2026-11-26T16:24:17Z"
-    },
-    {
-      "repository_name": "bonezegei/Bonezegei_TSL2561",
-      "repository_url": "https://github.com/bonezegei/Bonezegei_TSL2561",
-      "name": "Bonezegei_TSL2561",
+      "repository_name": "robiduck/temelcizgi_rushb",
+      "repository_url": "https://github.com/robiduck/temelcizgi_rushb",
+      "name": "temelcizgi_rushb",
       "version": "1.0.0",
       "version_history": [
         {
           "version": "1.0.0",
-          "seen_at": "2026-11-26T18:01:47.875Z"
+          "seen_at": "2026-12-03T16:01:55.824Z"
         }
       ],
       "release_count": 1,
-      "first_seen_at": "2026-11-26T18:01:47.875Z",
-      "last_seen_sha": "079647f31e7c",
-      "author": "Bonezegei (Jofel Batutay)",
-      "maintainer": "Bonezegei",
-      "sentence": "Arduino library for TSL2561 digital ambient light sensor.",
-      "paragraph": "A minimal I2C driver for measuring light intensity in Lux using the TSL2561 sensor module.",
+      "first_seen_at": "2026-12-03T16:01:55.824Z",
+      "last_seen_sha": "8e4110c2408d",
+      "author": "robiduck",
+      "maintainer": "robiduck",
+      "sentence": "Robiduck Temel Seviye (RushB) Arduino Nano Line Follower Library",
+      "paragraph": "Official Arduino library for the Robiduck Temel Seviye (RushB) line follower robot board. Supports AT8236 dual motor drivers, 8-channel QTR-8A line sensor with dynamic black/white ground inversion and smooth PID error, 90-degree turns, active buzzer, RD50S obstacle sensor, 2-bit DIP switch, and servo output.",
+      "category": "Device Control",
+      "architectures": [
+        "avr"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/robiduck/temelcizgi_rushb-1.0.0.zip",
+      "size": 11977,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-03T13:04:48Z"
+    },
+    {
+      "repository_name": "BestModules-Libraries/BM32S212x-1",
+      "repository_url": "https://github.com/BestModules-Libraries/BM32S212x-1",
+      "name": "BM32S212x-1",
+      "version": "1.0.1",
+      "version_history": [
+        {
+          "version": "1.0.1",
+          "seen_at": "2026-12-03T10:02:13.352Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-03T10:02:13.352Z",
+      "last_seen_sha": "b8bae51d0b5c",
+      "author": "BEST MODULES CORP.",
+      "maintainer": "BEST MODULES CORP. <service@bestmodulescorp.com>",
+      "sentence": "Arduino library for I2C access to the BM32S2122-1/BM32S2123-1/BM32S2125-1/BM32S2127-1 VCSEL Proximity Module",
+      "paragraph": "We can use this library to obtain the BM32S212x-1 proximity sensing state",
       "category": "Sensors",
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/bonezegei/Bonezegei_TSL2561-1.0.0.zip",
-      "size": 4839,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/BestModules-Libraries/BM32S212x_1-1.0.1.zip",
+      "size": 578249,
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
-      "github_updated_at": "2026-11-26T14:54:02Z"
+      "github_updated_at": "2026-12-03T06:11:33Z"
     },
     {
-      "repository_name": "devansh8011-oss/NowRemote",
-      "repository_url": "https://github.com/devansh8011-oss/NowRemote",
-      "name": "NowRemote",
+      "repository_name": "mochawaffles/MochaWaffles_MCP9700",
+      "repository_url": "https://github.com/mochawaffles/MochaWaffles_MCP9700",
+      "name": "MochaWaffles_MCP9700",
       "version": "1.0.0",
       "version_history": [
         {
           "version": "1.0.0",
-          "seen_at": "2026-11-26T18:01:47.875Z"
+          "seen_at": "2026-12-03T06:04:16.857Z"
         }
       ],
       "release_count": 1,
-      "first_seen_at": "2026-11-26T18:01:47.875Z",
-      "last_seen_sha": "1232c6430203",
-      "author": "Devansh",
-      "maintainer": "Devansh",
-      "sentence": "Dead-simple ESP-NOW for ESP32 robots: send and receive values in one line.",
-      "paragraph": "Set the other board's MAC address, then use send() and receive() just like Serial. Send numbers or text, with or without a name. Includes a one-line failsafe that stops your robot when the remote signal is lost.",
-      "category": "Communication",
-      "architectures": [
-        "esp32"
-      ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/devansh8011-oss/NowRemote-1.0.0.zip",
-      "size": 14092,
-      "github_stars": 0,
-      "github_forks": 0,
-      "github_language": "C++",
-      "github_updated_at": "2026-11-26T14:32:39Z"
-    },
-    {
-      "repository_name": "Freenove/Freenove_CSI_Sensor_Driver",
-      "repository_url": "https://github.com/Freenove/Freenove_CSI_Sensor_Driver",
-      "name": "Freenove_CSI_Sensor_Driver",
-      "version": "1.4.0",
-      "version_history": [
-        {
-          "version": "1.4.0",
-          "seen_at": "2026-11-26T10:01:31.462Z"
-        }
-      ],
-      "release_count": 1,
-      "first_seen_at": "2026-11-26T10:01:31.462Z",
-      "last_seen_sha": "c00c29caf0c5",
-      "author": "Freenove",
-      "maintainer": "Freenove",
-      "sentence": "Arduino wrapper for esp_cam_sensor + ESP_Video MIPI-CSI cameras on ESP32-P4.",
-      "paragraph": "Auto-detects OV5647 / IMX219 / IMX708 on ESP32-P4. Fixed per-sensor resolution (IMX 640x480, OV5647 800x640). RGB565 software flip. Vendors IMX drivers + OV5647 mode table + detect/IPA overrides for Arduino-esp32 3.3.12. Default SCCB: SDA=GPIO7, SCL=GPIO8.",
+      "first_seen_at": "2026-12-03T06:04:16.857Z",
+      "last_seen_sha": "f4afb0807e93",
+      "author": "MochaWaffles",
+      "maintainer": "MochaWaffles <mochawaffles.mw@gmail.com>",
+      "sentence": "Arduino library for MCP9700 temperature sensor",
+      "paragraph": "Ready to use functions for reading temperature values from Vout located on the board",
       "category": "Sensors",
-      "architectures": [
-        "esp32"
-      ],
-      "depends": [
-        "ESP_Video"
-      ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/Freenove/Freenove_CSI_Sensor_Driver-1.4.0.zip",
-      "size": 92942,
-      "github_stars": 0,
-      "github_forks": 0,
-      "github_language": "C",
-      "github_updated_at": "2026-11-26T06:28:00Z"
-    },
-    {
-      "repository_name": "Madmaxcoder2612/filter2c",
-      "repository_url": "https://github.com/Madmaxcoder2612/filter2c",
-      "name": "filter2c",
-      "version": "0.2.0",
-      "version_history": [
-        {
-          "version": "0.1.0",
-          "seen_at": "2026-11-26T20:01:24.756Z"
-        },
-        {
-          "version": "0.2.0",
-          "seen_at": "2026-11-29T02:02:39.476Z"
-        }
-      ],
-      "release_count": 2,
-      "first_seen_at": "2026-11-26T20:01:24.756Z",
-      "last_seen_sha": "b670bb4f3a42",
-      "author": "Abhishek Vijay Potekar",
-      "maintainer": "Abhishek Vijay Potekar <72246796+Madmaxcoder2612@users.noreply.github.com>",
-      "sentence": "Run digital filters designed in Python (SciPy) on a microcontroller.",
-      "paragraph": "Header-only biquad runtime for C and C++ that executes filter code generated by the filter2c Python tool. No dynamic memory and no dependencies.",
-      "category": "Signal Input/Output",
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/Madmaxcoder2612/filter2c-0.2.0.zip",
-      "size": 3565706,
-      "previous_version": "0.1.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/mochawaffles/MochaWaffles_MCP9700-1.0.0.zip",
+      "size": 5014,
       "github_stars": 0,
       "github_forks": 0,
-      "github_language": "Python",
-      "github_updated_at": "2026-11-26T00:06:32Z"
+      "github_language": "C++",
+      "github_updated_at": "2026-12-03T02:32:50Z"
     },
     {
-      "repository_name": "Tommy-Guo/Vertex_MPU6050",
-      "repository_url": "https://github.com/Tommy-Guo/Vertex_MPU6050",
-      "name": "Vertex_MPU6050",
+      "repository_name": "mochawaffles/MochaWaffles_TMP20_Library",
+      "repository_url": "https://github.com/mochawaffles/MochaWaffles_TMP20_Library",
+      "name": "MochaWaffles TMP20 Library",
       "version": "1.0.0",
       "version_history": [
         {
           "version": "1.0.0",
-          "seen_at": "2026-11-26T00:04:13.324Z"
+          "seen_at": "2026-12-03T04:02:25.152Z"
         }
       ],
       "release_count": 1,
-      "first_seen_at": "2026-11-26T00:04:13.324Z",
-      "last_seen_sha": "d0bb1c13e93f",
-      "author": "Tommy Guo",
-      "maintainer": "Tommy Guo",
-      "sentence": "Standalone MPU6050 driver with an Adafruit_MPU6050-style API that supports MPU6050 clones and variants.",
-      "paragraph": "Same API as Adafruit_MPU6050 (methods, enums, units and sensors_event_t output) under the class name Vertex_MPU6050. Accepts MPU6050 clones.",
+      "first_seen_at": "2026-12-03T04:02:25.152Z",
+      "last_seen_sha": "afeed76d6ae6",
+      "author": "Christopher Malek",
+      "maintainer": "Christopher Malek <mochawaffles.mw@gmail.com>",
+      "sentence": "Arduino library for TMP20 temperature sensor",
+      "paragraph": "Arduino library for TMP20 temeprature sensor",
       "category": "Sensors",
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/Tommy-Guo/Vertex_MPU6050-1.0.0.zip",
-      "size": 25362,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/mochawaffles/MochaWaffles_TMP20_Library-1.0.0.zip",
+      "size": 4206,
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
-      "github_updated_at": "2026-11-25T21:27:21Z"
+      "github_updated_at": "2026-12-02T22:47:20Z"
     },
     {
-      "repository_name": "rmingon/EchoGuard8-Library",
-      "repository_url": "https://github.com/rmingon/EchoGuard8-Library",
-      "name": "EchoGuard8",
-      "version": "0.1.0",
-      "version_history": [
-        {
-          "version": "0.1.0",
-          "seen_at": "2026-11-25T20:01:49.955Z"
-        }
-      ],
-      "release_count": 1,
-      "first_seen_at": "2026-11-25T20:01:49.955Z",
-      "last_seen_sha": "83167b4804f8",
-      "author": "rmingon",
-      "maintainer": "rmingon <https://github.com/rmingon>",
-      "sentence": "Read the fused position of an EchoGuard-8 GNSS array over SPI.",
-      "paragraph": "EchoGuard-8 is an open hardware board that fuses 8 GNSS receivers into one position with outlier rejection and a trust status. This library reads its CRC-protected SPI packet and gives you latitude, longitude, altitude, HDOP, the number of receivers used and rejected, and an OK / DEGRADED / INTERFERENCE / NO_FIX status.",
-      "category": "Sensors",
-      "architectures": [
-        "*"
-      ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/rmingon/EchoGuard8-0.1.0.zip",
-      "size": 18336,
-      "github_stars": 0,
-      "github_forks": 0,
-      "github_language": "C++",
-      "github_updated_at": "2026-11-25T15:50:35Z"
-    },
-    {
-      "repository_name": "mzwesh-1/soga-arduino",
-      "repository_url": "https://github.com/mzwesh-1/soga-arduino",
-      "name": "Soga",
-      "version": "0.9.0",
-      "version_history": [
-        {
-          "version": "0.9.0",
-          "seen_at": "2026-11-25T17:01:27.701Z"
-        }
-      ],
-      "release_count": 1,
-      "first_seen_at": "2026-11-25T17:01:27.701Z",
-      "last_seen_sha": "fc5947f60706",
-      "author": "Mzwandile Zulu, CMT Robotic Industries",
-      "maintainer": "Mzwandile Zulu",
-      "sentence": "Write Arduino sketches in isiZulu, isiXhosa, siSwati, isiNdebele, Sesotho, Setswana, Sepedi, Xitsonga, Tshivenda and Afrikaans.",
-      "paragraph": "Add #include <isiZulu.h> (or your language) as the first line and write setup, loop, pinMode, digitalWrite, Serial, Servo, Stepper, LCD, DHT11, RFID, RTC, IR remote, keypad, MAX7219 and 7-segment code in your home language. Includes 26 starter-kit examples in every language.",
-      "category": "Other",
-      "architectures": [
-        "*"
-      ],
-      "depends": [
-        "Servo",
-        "Stepper",
-        "LiquidCrystal",
-        "DHT sensor library",
-        "Adafruit Unified Sensor",
-        "MFRC522",
-        "RTClib",
-        "IRremote",
-        "Keypad",
-        "LedControl",
-        "SevSeg"
-      ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/mzwesh-1/Soga-0.9.0.zip",
-      "size": 318984,
-      "github_stars": 0,
-      "github_forks": 0,
-      "github_language": "C++",
-      "github_updated_at": "2026-11-25T11:57:05Z"
-    },
-    {
-      "repository_name": "DevNgin-org/AirNgin-Arduino",
-      "repository_url": "https://github.com/DevNgin-org/AirNgin-Arduino",
-      "name": "AirNginESP32SDK",
-      "version": "1.6.2",
-      "version_history": [
-        {
-          "version": "1.6.2",
-          "seen_at": "2026-11-25T12:03:04.397Z"
-        }
-      ],
-      "release_count": 1,
-      "first_seen_at": "2026-11-25T12:03:04.397Z",
-      "last_seen_sha": "e1da3e4d9b97",
-      "author": "AirNgin Team",
-      "maintainer": "AirNgin Team <dev@airngin.com>",
-      "sentence": "Connect ESP32 devices to AirNgin over MQTT with TLS.",
-      "paragraph": "Provision Wi-Fi, publish telemetry, handle device commands and optionally enable application-layer AES, notifications and cloud storage. Includes managed and application-owned network examples.",
-      "category": "Communication",
-      "architectures": [
-        "esp32"
-      ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/DevNgin-org/AirNginESP32SDK-1.6.2.zip",
-      "size": 188597,
-      "github_stars": 0,
-      "github_forks": 0,
-      "github_language": "C",
-      "github_updated_at": "2026-11-25T08:47:38Z"
-    },
-    {
-      "repository_name": "mhmdrameez/TinyGsmA7670E",
-      "repository_url": "https://github.com/mhmdrameez/TinyGsmA7670E",
-      "name": "TinyGsmA7670E",
-      "version": "1.2.0",
-      "version_history": [
-        {
-          "version": "1.2.0",
-          "seen_at": "2026-11-25T12:03:04.397Z"
-        }
-      ],
-      "release_count": 1,
-      "first_seen_at": "2026-11-25T12:03:04.397Z",
-      "last_seen_sha": "211e562b24c0",
-      "author": "fwino",
-      "maintainer": "mhmdrameez <31467986+mhmdrameez@users.noreply.github.com>",
-      "sentence": "TinyGSM modem driver for the SIMCom A7670E (LTE Cat-1).",
-      "paragraph": "Socket (TCP) driver with NETOPEN settle delay and CIPOPEN retries, one-call LTE/2G connect with fallback, strict LTE-only mode, battery/brownout diagnostics that tell a power problem from a modem problem, plus a raw HTTP helper that sends the same bytes as curl. Needs TinyGSM 0.12.x.",
-      "category": "Communication",
-      "architectures": [
-        "*"
-      ],
-      "depends": [
-        "TinyGSM"
-      ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/mhmdrameez/TinyGsmA7670E-1.2.0.zip",
-      "size": 218395,
-      "github_stars": 0,
-      "github_forks": 0,
-      "github_language": "C++",
-      "github_updated_at": "2026-11-25T08:01:12Z"
-    },
-    {
-      "repository_name": "firozkhandeveloper-prog/AetheriumIOT",
-      "repository_url": "https://github.com/firozkhandeveloper-prog/AetheriumIOT",
-      "name": "AetheriumIoT",
-      "version": "1.0.0",
-      "version_history": [
-        {
-          "version": "1.0.0",
-          "seen_at": "2026-11-25T06:03:15.085Z"
-        }
-      ],
-      "release_count": 1,
-      "first_seen_at": "2026-11-25T06:03:15.085Z",
-      "last_seen_sha": "9f1467063aaa",
-      "author": "Aetherium Labs",
-      "maintainer": "Aetherium Labs",
-      "sentence": "Connect ESP32 / ESP8266 to an Aetherium IoT dashboard with one API key.",
-      "paragraph": "Send and receive keywords (bool, int, long, float, double, string) over MQTT, get control values from the dashboard, rules and schedules, and receive OTA firmware updates.",
-      "category": "Communication",
-      "architectures": [
-        "esp32",
-        "esp8266"
-      ],
-      "depends": [
-        "PubSubClient"
-      ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/firozkhandeveloper-prog/AetheriumIoT-1.0.0.zip",
-      "size": 12774,
-      "github_stars": 0,
-      "github_forks": 0,
-      "github_language": "C++",
-      "github_updated_at": "2026-11-25T01:53:52Z"
-    },
-    {
-      "repository_name": "AJArnovitz/ArnoTek_Serial",
-      "repository_url": "https://github.com/AJArnovitz/ArnoTek_Serial",
-      "name": "ArnoTek_Serial",
+      "repository_name": "dac1e/ZModemNonBlocking",
+      "repository_url": "https://github.com/dac1e/ZModemNonBlocking",
+      "name": "ZModemNonBlocking",
       "version": "1.0.2",
       "version_history": [
         {
           "version": "1.0.0",
-          "seen_at": "2026-11-25T00:04:18.967Z"
+          "seen_at": "2026-12-03T02:05:31.245Z"
         },
         {
           "version": "1.0.1",
-          "seen_at": "2026-11-25T02:03:18.335Z"
+          "seen_at": "2026-12-03T10:02:13.352Z"
         },
         {
           "version": "1.0.2",
-          "seen_at": "2026-11-26T02:02:45.393Z"
+          "seen_at": "2026-12-03T12:02:28.672Z"
         }
       ],
       "release_count": 3,
-      "first_seen_at": "2026-11-25T00:04:18.967Z",
-      "last_seen_sha": "77b26dba0811",
-      "author": "Anthony Arnovitz, aarnovitz@arnotek.com",
-      "maintainer": "Anthony Arnovitz, aarnovitz@arnotek.com",
-      "sentence": "Serial interface utility for Arduino.",
-      "paragraph": "This utility is used to obtain data from the serial bus.",
-      "category": "Other",
+      "first_seen_at": "2026-12-03T02:05:31.245Z",
+      "last_seen_sha": "1c6dcbb6763a",
+      "author": "dac1e",
+      "maintainer": "dac1e <1692-586@onlinehome.de>",
+      "sentence": "ZModem protocol sender and receiver implementation as a non blocking state machine.",
+      "paragraph": "Send and receive files via ZModem protocol while other tasks can still be perfomed without the need for an RTOS.",
+      "category": "Communication",
       "architectures": [
-        "avr"
+        "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/AJArnovitz/ArnoTek_Serial-1.0.2.zip",
-      "size": 183682,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/dac1e/ZModemNonBlocking-1.0.2.zip",
+      "size": 242718,
       "previous_version": "1.0.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
-      "github_updated_at": "2026-11-24T20:31:14Z"
-    },
-    {
-      "repository_name": "antipovdanilo17-bot/CYD3D",
-      "repository_url": "https://github.com/antipovdanilo17-bot/CYD3D",
-      "name": "CYD3D",
-      "version": "1.0.0",
-      "version_history": [
-        {
-          "version": "1.0.0",
-          "seen_at": "2026-11-24T22:01:43.272Z"
-        }
-      ],
-      "release_count": 1,
-      "first_seen_at": "2026-11-24T22:01:43.272Z",
-      "last_seen_sha": "2b93c22a2146",
-      "author": "Ваше Ім'я <antipovdanilo17@gmail.com>",
-      "maintainer": "Ваше Ім'я <antipovdanilo17@gmail.com>",
-      "sentence": "Lightweight 3D software rendering engine for ESP32 Cheap Yellow Display (CYD).",
-      "paragraph": "Provides 3D triangle rasterization, double buffering via TFT_eSprite, and resistive touch handling for ESP32-2432S028R boards.",
-      "category": "Display",
-      "architectures": [
-        "esp32"
-      ],
-      "depends": [
-        "TFT_eSPI"
-      ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/antipovdanilo17-bot/CYD3D-1.0.0.zip",
-      "size": 11856,
-      "github_stars": 0,
-      "github_forks": 0,
-      "github_language": "C++",
-      "github_updated_at": "2026-11-24T17:52:47Z"
-    },
-    {
-      "repository_name": "steamicc/arduino-steami",
-      "repository_url": "https://github.com/steamicc/arduino-steami",
-      "name": "STeaMi",
-      "version": "0.47.1",
-      "version_history": [
-        {
-          "version": "0.26.0",
-          "seen_at": "2026-11-24T16:01:44.587Z"
-        },
-        {
-          "version": "0.26.1",
-          "seen_at": "2026-11-24T18:01:47.502Z"
-        },
-        {
-          "version": "0.28.0",
-          "seen_at": "2026-11-24T22:01:43.272Z"
-        },
-        {
-          "version": "0.30.0",
-          "seen_at": "2026-11-25T00:04:18.967Z"
-        },
-        {
-          "version": "0.31.0",
-          "seen_at": "2026-11-25T12:03:04.397Z"
-        },
-        {
-          "version": "0.32.0",
-          "seen_at": "2026-11-25T14:01:49.503Z"
-        },
-        {
-          "version": "0.34.0",
-          "seen_at": "2026-11-25T18:01:43.813Z"
-        },
-        {
-          "version": "0.36.0",
-          "seen_at": "2026-11-26T06:03:09.865Z"
-        },
-        {
-          "version": "0.36.2",
-          "seen_at": "2026-11-26T08:01:57.399Z"
-        },
-        {
-          "version": "0.37.0",
-          "seen_at": "2026-11-26T10:01:31.462Z"
-        },
-        {
-          "version": "0.38.0",
-          "seen_at": "2026-11-26T16:01:37.350Z"
-        },
-        {
-          "version": "0.39.0",
-          "seen_at": "2026-11-26T18:01:47.875Z"
-        },
-        {
-          "version": "0.39.1",
-          "seen_at": "2026-11-27T06:03:18.909Z"
-        },
-        {
-          "version": "0.40.0",
-          "seen_at": "2026-11-27T12:03:11.693Z"
-        },
-        {
-          "version": "0.41.0",
-          "seen_at": "2026-11-27T18:01:49.125Z"
-        },
-        {
-          "version": "0.44.0",
-          "seen_at": "2026-11-28T08:01:40.302Z"
-        },
-        {
-          "version": "0.46.0",
-          "seen_at": "2026-11-28T10:01:36.452Z"
-        },
-        {
-          "version": "0.46.1",
-          "seen_at": "2026-11-28T12:02:01.806Z"
-        },
-        {
-          "version": "0.46.5",
-          "seen_at": "2026-11-28T16:01:37.039Z"
-        },
-        {
-          "version": "0.46.7",
-          "seen_at": "2026-11-28T18:01:31.846Z"
-        },
-        {
-          "version": "0.47.0",
-          "seen_at": "2026-11-28T20:01:14.646Z"
-        },
-        {
-          "version": "0.47.1",
-          "seen_at": "2026-11-29T00:04:54.753Z"
-        }
-      ],
-      "release_count": 22,
-      "first_seen_at": "2026-11-24T16:01:44.587Z",
-      "last_seen_sha": "579c2934bb09",
-      "author": "STeaMi contributors",
-      "maintainer": "STeaMi contributors",
-      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
-      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
-      "category": "Sensors",
-      "architectures": [
-        "stm32"
-      ],
-      "depends": [
-        "STM32duinoBLE"
-      ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.47.1.zip",
-      "size": 408594,
-      "previous_version": "0.47.0",
-      "github_stars": 0,
-      "github_forks": 0,
-      "github_language": "C++",
-      "github_updated_at": "2026-11-24T13:14:31Z"
+      "github_updated_at": "2026-12-02T18:09:18Z"
     }
   ],
   "most_depended_on": [
@@ -1901,68 +1795,6 @@
       "github_updated_at": "2026-07-02T06:26:43Z"
     },
     {
-      "repository_name": "Links2004/arduinoWebSockets",
-      "repository_url": "https://github.com/Links2004/arduinoWebSockets",
-      "name": "WebSockets",
-      "version": "2.7.2",
-      "version_history": [
-        {
-          "version": "2.7.3",
-          "seen_at": "2026-06-24T08:27:05Z"
-        },
-        {
-          "version": "2.7.2",
-          "seen_at": "2026-06-30T22:37:15.403Z"
-        }
-      ],
-      "release_count": 2,
-      "first_seen_at": "2026-06-24T08:27:05Z",
-      "last_seen_sha": "19d48c4c8e9c",
-      "author": "Markus Sattler",
-      "maintainer": "Markus Sattler",
-      "sentence": "WebSockets for Arduino (Server + Client)",
-      "paragraph": "use 2.x.x for ESP and 1.3 for AVR",
-      "category": "Communication",
-      "architectures": [
-        "*"
-      ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/Links2004/WebSockets-2.7.2.zip",
-      "size": 260178,
-      "previous_version": "2.7.3",
-      "github_stars": 2057,
-      "github_forks": 595,
-      "github_updated_at": "2026-07-01T11:43:47Z",
-      "github_language": "C++"
-    },
-    {
-      "repository_name": "PaulStoffregen/OneWire",
-      "repository_url": "https://github.com/PaulStoffregen/OneWire",
-      "name": "OneWire",
-      "version": "2.3.8",
-      "version_history": [
-        {
-          "version": "2.3.8",
-          "seen_at": "2026-06-29T09:02:52Z"
-        }
-      ],
-      "release_count": 1,
-      "first_seen_at": "2026-06-29T09:02:52Z",
-      "last_seen_sha": "160a2e2387a4",
-      "author": "Jim Studt, Tom Pollard, Robin James, Glenn Trewitt, Jason Dangel, Guillermo Lovato, Paul Stoffregen, Scott Roberts, Bertrik Sikken, Mark Tillotson, Ken Butcher, Roger Clark, Love Nystrom",
-      "maintainer": "Paul Stoffregen",
-      "sentence": "Access 1-wire temperature sensors, memory and other chips.",
-      "paragraph": "",
-      "category": "Communication",
-      "architectures": [
-        "*"
-      ],
-      "github_stars": 663,
-      "github_forks": 420,
-      "github_updated_at": "2026-07-02T03:37:42Z",
-      "download_url": "http://www.pjrc.com/teensy/td_libs_OneWire.html",
-      "github_language": "C++"
-    },
-    {
       "repository_name": "h2zero/NimBLE-Arduino",
       "repository_url": "https://github.com/h2zero/NimBLE-Arduino",
       "name": "NimBLE-Arduino",
@@ -2010,6 +1842,96 @@
       "github_updated_at": "2026-06-30T12:40:16Z"
     },
     {
+      "repository_name": "PaulStoffregen/OneWire",
+      "repository_url": "https://github.com/PaulStoffregen/OneWire",
+      "name": "OneWire",
+      "version": "2.3.8",
+      "version_history": [
+        {
+          "version": "2.3.8",
+          "seen_at": "2026-06-29T09:02:52Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-06-29T09:02:52Z",
+      "last_seen_sha": "160a2e2387a4",
+      "author": "Jim Studt, Tom Pollard, Robin James, Glenn Trewitt, Jason Dangel, Guillermo Lovato, Paul Stoffregen, Scott Roberts, Bertrik Sikken, Mark Tillotson, Ken Butcher, Roger Clark, Love Nystrom",
+      "maintainer": "Paul Stoffregen",
+      "sentence": "Access 1-wire temperature sensors, memory and other chips.",
+      "paragraph": "",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "github_stars": 663,
+      "github_forks": 420,
+      "github_updated_at": "2026-07-02T03:37:42Z",
+      "download_url": "http://www.pjrc.com/teensy/td_libs_OneWire.html",
+      "github_language": "C++"
+    },
+    {
+      "repository_name": "Links2004/arduinoWebSockets",
+      "repository_url": "https://github.com/Links2004/arduinoWebSockets",
+      "name": "WebSockets",
+      "version": "2.7.2",
+      "version_history": [
+        {
+          "version": "2.7.3",
+          "seen_at": "2026-06-24T08:27:05Z"
+        },
+        {
+          "version": "2.7.2",
+          "seen_at": "2026-06-30T22:37:15.403Z"
+        }
+      ],
+      "release_count": 2,
+      "first_seen_at": "2026-06-24T08:27:05Z",
+      "last_seen_sha": "19d48c4c8e9c",
+      "author": "Markus Sattler",
+      "maintainer": "Markus Sattler",
+      "sentence": "WebSockets for Arduino (Server + Client)",
+      "paragraph": "use 2.x.x for ESP and 1.3 for AVR",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Links2004/WebSockets-2.7.2.zip",
+      "size": 260178,
+      "previous_version": "2.7.3",
+      "github_stars": 2057,
+      "github_forks": 595,
+      "github_updated_at": "2026-07-01T11:43:47Z",
+      "github_language": "C++"
+    },
+    {
+      "repository_name": "arduino-libraries/SD",
+      "repository_url": "https://github.com/arduino-libraries/SD",
+      "name": "SD",
+      "version": "1.3.0",
+      "version_history": [
+        {
+          "version": "1.3.0",
+          "seen_at": "2026-06-19T08:59:36Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-06-19T08:59:36Z",
+      "last_seen_sha": "5171085aa80d",
+      "author": "Arduino, SparkFun",
+      "maintainer": "Arduino <info@arduino.cc>",
+      "sentence": "Enables reading and writing on SD cards.",
+      "paragraph": "Once an SD memory card is connected to the SPI interface of the Arduino board you can create files and read/write on them. You can also move through directories on the SD card.",
+      "category": "Data Storage",
+      "architectures": [
+        "*"
+      ],
+      "github_stars": 205,
+      "github_forks": 173,
+      "github_language": "C++",
+      "github_updated_at": "2026-06-18T21:05:37Z",
+      "download_url": "http://www.arduino.cc/en/Reference/SD"
+    },
+    {
       "repository_name": "sensirion/arduino-core",
       "repository_url": "https://github.com/sensirion/arduino-core",
       "name": "Sensirion Core",
@@ -2040,34 +1962,6 @@
       "github_forks": 19,
       "github_language": "C++",
       "github_updated_at": "2026-04-10T23:16:29Z"
-    },
-    {
-      "repository_name": "arduino-libraries/SD",
-      "repository_url": "https://github.com/arduino-libraries/SD",
-      "name": "SD",
-      "version": "1.3.0",
-      "version_history": [
-        {
-          "version": "1.3.0",
-          "seen_at": "2026-06-19T08:59:36Z"
-        }
-      ],
-      "release_count": 1,
-      "first_seen_at": "2026-06-19T08:59:36Z",
-      "last_seen_sha": "5171085aa80d",
-      "author": "Arduino, SparkFun",
-      "maintainer": "Arduino <info@arduino.cc>",
-      "sentence": "Enables reading and writing on SD cards.",
-      "paragraph": "Once an SD memory card is connected to the SPI interface of the Arduino board you can create files and read/write on them. You can also move through directories on the SD card.",
-      "category": "Data Storage",
-      "architectures": [
-        "*"
-      ],
-      "github_stars": 205,
-      "github_forks": 173,
-      "github_language": "C++",
-      "github_updated_at": "2026-06-18T21:05:37Z",
-      "download_url": "http://www.arduino.cc/en/Reference/SD"
     },
     {
       "repository_name": "khoih-prog/ESP_DoubleResetDetector",
@@ -2408,6 +2302,41 @@
       "github_language": "C++",
       "github_updated_at": "2025-11-24T13:39:15Z",
       "download_url": "http://www.github.com/johnnyb/Eventually"
+    },
+    {
+      "repository_name": "shurillu/CTBot",
+      "repository_url": "https://github.com/shurillu/CTBot",
+      "name": "CTBot",
+      "version": "2.1.15",
+      "version_history": [
+        {
+          "version": "2.1.14",
+          "seen_at": "2025-07-21T16:29:46Z"
+        },
+        {
+          "version": "2.1.15",
+          "seen_at": "2026-11-20T20:01:37.727Z"
+        }
+      ],
+      "release_count": 2,
+      "first_seen_at": "2025-07-21T16:29:46Z",
+      "last_seen_sha": "b4e5d7230116",
+      "author": "Stefano Ledda <shurillu@tiscalinet.it>",
+      "maintainer": "Stefano Ledda <shurillu@tiscalinet.it>",
+      "sentence": "Simple Arduino Telegram BOT library for ESP8266/ESP32",
+      "paragraph": "A simple, easy to use and strightforward Arduino library for using Telegram bots on ESP8266/ESP32 chips. In order to use this library you need the ArduinoJson library (release 5.13.5 or greater) installed. Inline and Reply keyboard supported. Localization messages supported. Fingerprint authentication and 2.5.0+ ESP8266 Toolchain/Library supported. NEW: ArduinoJson version 6 supperted!",
+      "category": "Communication",
+      "architectures": [
+        "esp8266",
+        "esp32"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/shurillu/CTBot-2.1.15.zip",
+      "size": 43344,
+      "previous_version": "2.1.14",
+      "github_stars": 153,
+      "github_forks": 34,
+      "github_language": "C++",
+      "github_updated_at": "2025-12-02T08:32:28Z"
     },
     {
       "repository_name": "rfetick/Kalman",
@@ -2761,44 +2690,9 @@
     }
   ],
   "activity": {
-    "generated_at": "2026-11-29T04:12:33.234Z",
-    "total_libraries": 10526,
+    "generated_at": "2026-12-06T04:11:38.009Z",
+    "total_libraries": 10577,
     "daily": [
-      {
-        "date": "2026-10-31",
-        "new": 11,
-        "updated": 23
-      },
-      {
-        "date": "2026-11-01",
-        "new": 4,
-        "updated": 20
-      },
-      {
-        "date": "2026-11-02",
-        "new": 49,
-        "updated": 24
-      },
-      {
-        "date": "2026-11-03",
-        "new": 5,
-        "updated": 22
-      },
-      {
-        "date": "2026-11-04",
-        "new": 8,
-        "updated": 22
-      },
-      {
-        "date": "2026-11-05",
-        "new": 7,
-        "updated": 28
-      },
-      {
-        "date": "2026-11-06",
-        "new": 5,
-        "updated": 36
-      },
       {
         "date": "2026-11-07",
         "new": 7,
@@ -2911,16 +2805,46 @@
       },
       {
         "date": "2026-11-29",
-        "new": 0,
-        "updated": 5
+        "new": 4,
+        "updated": 33
+      },
+      {
+        "date": "2026-11-30",
+        "new": 5,
+        "updated": 25
+      },
+      {
+        "date": "2026-12-01",
+        "new": 6,
+        "updated": 39
+      },
+      {
+        "date": "2026-12-02",
+        "new": 12,
+        "updated": 32
+      },
+      {
+        "date": "2026-12-03",
+        "new": 11,
+        "updated": 42
+      },
+      {
+        "date": "2026-12-04",
+        "new": 7,
+        "updated": 19
+      },
+      {
+        "date": "2026-12-05",
+        "new": 5,
+        "updated": 16
+      },
+      {
+        "date": "2026-12-06",
+        "new": 1,
+        "updated": 4
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-07",
-        "new": 34,
-        "updated": 131
-      },
       {
         "week_start": "2026-09-14",
         "new": 27,
@@ -2973,65 +2897,70 @@
       },
       {
         "week_start": "2026-11-23",
-        "new": 34,
-        "updated": 202
+        "new": 38,
+        "updated": 230
+      },
+      {
+        "week_start": "2026-11-30",
+        "new": 47,
+        "updated": 177
       }
     ],
     "categories_top": [
       {
         "category": "Communication",
-        "count": 2424,
-        "share": 0.23028690860725823
+        "count": 2441,
+        "share": 0.23078377611799186
       },
       {
         "category": "Sensors",
-        "count": 2092,
-        "share": 0.19874596237887138
+        "count": 2099,
+        "share": 0.19844946582206674
       },
       {
         "category": "Device Control",
-        "count": 1748,
-        "share": 0.16606498194945848
+        "count": 1760,
+        "share": 0.16639878982698308
       },
       {
         "category": "Display",
-        "count": 921,
-        "share": 0.08749762492874787
+        "count": 927,
+        "share": 0.08764299896000756
       },
       {
         "category": "Other",
-        "count": 857,
-        "share": 0.0814174425232757
+        "count": 859,
+        "share": 0.0812139548076014
       },
       {
         "category": "Signal Input/output",
-        "count": 828,
-        "share": 0.07866235987079613
+        "count": 831,
+        "share": 0.07856670133308122
       },
       {
         "category": "Data Processing",
-        "count": 634,
-        "share": 0.06023180695420863
+        "count": 635,
+        "share": 0.060035927011439914
       },
       {
         "category": "Timing",
-        "count": 381,
-        "share": 0.03619608588257648
+        "count": 382,
+        "share": 0.0361161009738111
       },
       {
         "category": "Data Storage",
-        "count": 283,
-        "share": 0.026885806574197226
+        "count": 285,
+        "share": 0.0269452585799376
       },
       {
         "category": "Uncategorized",
         "count": 240,
-        "share": 0.022800684020520615
+        "share": 0.022690744067315874
       },
       {
         "category": "Other categories",
         "count": 107,
-        "share": 0.010165304959148774
+        "share": 0.010116290063344994
       }
     ]
   }

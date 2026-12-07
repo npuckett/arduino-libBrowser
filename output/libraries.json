@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-07T21:01:18.484Z",
-  "total_libraries": 10584,
-  "index_etag": "W/\"88e0d18003cb3d69522a871ef5b613e4\"",
-  "index_last_modified": "Mon, 07 Dec 2026 21:00:19 GMT",
+  "enhanced_at": "2026-12-07T22:01:23.549Z",
+  "total_libraries": 10585,
+  "index_etag": "W/\"8a2e86daa8d842edfa028f7493a62809\"",
+  "index_last_modified": "Mon, 07 Dec 2026 22:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -113985,6 +113985,41 @@
       "github_updated_at": "2026-06-29T21:58:38Z",
       "download_url": "https://github.com/chegewara/EspTinyUSB",
       "github_language": "C++"
+    },
+    {
+      "repository_name": "jon-arduino/ESP32WebDisplay",
+      "repository_url": "https://github.com/jon-arduino/ESP32WebDisplay",
+      "name": "ESP32WebDisplay",
+      "version": "1.1.0",
+      "version_history": [
+        {
+          "version": "1.1.0",
+          "seen_at": "2026-12-07T22:01:22.087Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-07T22:01:22.087Z",
+      "last_seen_sha": "cebcb1487064",
+      "author": "Jon Lotz",
+      "maintainer": "Jon Lotz",
+      "sentence": "Use any web browser as a remote Adafruit_GFX display and touch screen for ESP32.",
+      "paragraph": "Add-on for ESP32PhoneDisplay: the ESP32 serves a page that renders the same graphics protocol over a WebSocket.",
+      "category": "Display",
+      "architectures": [
+        "esp32"
+      ],
+      "depends": [
+        "ESP32PhoneDisplay",
+        "ESPAsyncWebServer",
+        "AsyncTCP",
+        "Adafruit GFX Library"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/jon-arduino/ESP32WebDisplay-1.1.0.zip",
+      "size": 122421,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C",
+      "github_updated_at": "2026-11-18T19:22:24Z"
     },
     {
       "repository_name": "madhephaestus/ESP32WebRemoteControl",
@@ -349447,7 +349482,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10379,
-    "total_dependencies": 5831
+    "with_github_metadata": 10380,
+    "total_dependencies": 5835
   }
 }

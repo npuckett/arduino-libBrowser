@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-07T05:01:50.077Z",
+  "enhanced_at": "2026-12-07T06:03:45.173Z",
   "total_libraries": 10580,
-  "index_etag": "W/\"819f6e2df78600e0b051539deb31ef1b\"",
-  "index_last_modified": "Mon, 07 Dec 2026 05:00:19 GMT",
+  "index_etag": "W/\"be063f50ab1635192a3a6594a299d3b8\"",
+  "index_last_modified": "Mon, 07 Dec 2026 06:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -64531,7 +64531,7 @@
       "repository_name": "tkhoi0821-svg/Casio-classwiz-880BTG-lib",
       "repository_url": "https://github.com/tkhoi0821-svg/Casio-classwiz-880BTG-lib",
       "name": "CasioST75256",
-      "version": "1.4.0",
+      "version": "1.6.0",
       "version_history": [
         {
           "version": "0.6.0",
@@ -64564,23 +64564,27 @@
         {
           "version": "1.4.0",
           "seen_at": "2026-12-06T12:02:02.010Z"
+        },
+        {
+          "version": "1.6.0",
+          "seen_at": "2026-12-07T06:03:45.046Z"
         }
       ],
-      "release_count": 8,
+      "release_count": 9,
       "first_seen_at": "2026-10-17T18:02:43.447Z",
-      "last_seen_sha": "6a5fe8e6543e",
+      "last_seen_sha": "5805e7403bc8",
       "author": "GrayKazu",
       "maintainer": "GrayKazu",
-      "sentence": "Driver for the ST75256 192x63 LCD (+ icon row) of the fake Casio fx-880BTG: WraithUI 3 (status bar, Telex typing, i18n, touch, canvas, event queue), natural-display scientific calculator (CasioMath, CasioCalc), Unicode fonts and icons, QR codes, haunted FX, MJPEG and C2V video.",
+      "sentence": "Driver for the ST75256 192x63 LCD (+ icon row) of the fake Casio fx-880BTG: WraithUI 3 (status bar, Telex typing, i18n, touch, canvas, event queue), natural-display scientific calculator (CasioMath, CasioCalc), Unicode fonts and icons, QR codes, haunted FX, MJPEG and C2V video. Also builds as a plain ESP-IDF component (no Arduino core).",
       "paragraph": "4-gray framebuffer with diff-based partial refresh, rotation, fonts, shapes, gauges, graphs, dithering, bitmaps, icon row, plus haunted FX (glitch, static, melt, ghost trails, CRT-off). Tested on ESP32-S3, SPI mode 0.",
       "category": "Display",
       "architectures": [
         "*"
       ],
       "license": "MIT",
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/tkhoi0821-svg/CasioST75256-1.4.0.zip",
-      "size": 1286347,
-      "previous_version": "1.3.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/tkhoi0821-svg/CasioST75256-1.6.0.zip",
+      "size": 1336837,
+      "previous_version": "1.4.0",
       "github_stars": 1,
       "github_forks": 0,
       "github_language": "C",
@@ -172819,7 +172823,7 @@
       "repository_name": "Xylopyrographer/LiteLED",
       "repository_url": "https://github.com/Xylopyrographer/LiteLED",
       "name": "LiteLED",
-      "version": "3.3.1",
+      "version": "3.4.0",
       "version_history": [
         {
           "version": "3.2.0",
@@ -172832,11 +172836,15 @@
         {
           "version": "3.3.1",
           "seen_at": "2026-11-18T18:01:37.059Z"
+        },
+        {
+          "version": "3.4.0",
+          "seen_at": "2026-12-07T06:03:45.046Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-06-17T09:27:37Z",
-      "last_seen_sha": "52307424afd6",
+      "last_seen_sha": "82ac6fcb61d2",
       "author": "Xylopyrographer",
       "maintainer": "Xylopyrographer <xylopyrographer@gmail.com>",
       "sentence": "High performance library for driving one or more WS2812 and other types of RGB LED strips via the RMT or PARLIO peripheral.",
@@ -172845,9 +172853,9 @@
       "architectures": [
         "esp32"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/Xylopyrographer/LiteLED-3.3.1.zip",
-      "size": 110704,
-      "previous_version": "3.3.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Xylopyrographer/LiteLED-3.4.0.zip",
+      "size": 104949,
+      "previous_version": "3.3.1",
       "github_stars": 30,
       "github_forks": 4,
       "github_language": "C++",
@@ -300148,7 +300156,7 @@
       "repository_name": "steamicc/arduino-steami",
       "repository_url": "https://github.com/steamicc/arduino-steami",
       "name": "STeaMi",
-      "version": "0.68.4",
+      "version": "0.68.5",
       "version_history": [
         {
           "version": "0.26.0",
@@ -300309,11 +300317,15 @@
         {
           "version": "0.68.4",
           "seen_at": "2026-12-06T22:01:24.376Z"
+        },
+        {
+          "version": "0.68.5",
+          "seen_at": "2026-12-07T06:03:45.046Z"
         }
       ],
-      "release_count": 40,
+      "release_count": 41,
       "first_seen_at": "2026-11-24T16:01:44.587Z",
-      "last_seen_sha": "e709eff79262",
+      "last_seen_sha": "7ae2c37a00d5",
       "author": "STeaMi contributors",
       "maintainer": "STeaMi contributors",
       "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
@@ -300325,9 +300337,9 @@
       "depends": [
         "STM32duinoBLE"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.68.4.zip",
-      "size": 433026,
-      "previous_version": "0.68.3",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.68.5.zip",
+      "size": 433613,
+      "previous_version": "0.68.4",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",

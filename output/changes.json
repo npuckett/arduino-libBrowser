@@ -1,6 +1,108 @@
 {
-  "since": "2026-12-07T11:01:40.642Z",
+  "since": "2026-12-07T12:02:36.730Z",
   "new_libraries": [],
-  "updated_libraries": [],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "m5stack/M5Unit-INFRARED",
+        "repository_url": "https://github.com/m5stack/M5Unit-INFRARED",
+        "name": "M5Unit-INFRARED",
+        "version": "0.4.0",
+        "version_history": [
+          {
+            "version": "0.2.0",
+            "seen_at": "2026-05-14T08:04:17Z"
+          },
+          {
+            "version": "0.2.0",
+            "seen_at": "2026-06-30T22:37:15.403Z"
+          },
+          {
+            "version": "0.3.0",
+            "seen_at": "2026-10-08T16:03:20.184Z"
+          },
+          {
+            "version": "0.3.1",
+            "seen_at": "2026-10-19T12:04:30.322Z"
+          },
+          {
+            "version": "0.4.0",
+            "seen_at": "2026-12-07T12:02:36.730Z"
+          }
+        ],
+        "release_count": 5,
+        "first_seen_at": "2026-05-14T08:04:17Z",
+        "last_seen_sha": "1bf36dd382e8",
+        "author": "M5Stack",
+        "maintainer": "M5Stack",
+        "sentence": "Library for M5Stack UNIT INFRARED using M5UnitUnified",
+        "paragraph": "Supports TMOS PIR (SKU:U185), PIR (SKU:U004/U054), OP photointerrupter (SKU:U057/U058), Reflective IR (SKU:U175), and IR remote (SKU:U002).",
+        "category": "Device Control",
+        "architectures": [
+          "esp32"
+        ],
+        "depends": [
+          "M5UnitUnified",
+          "M5Utility",
+          "M5HAL"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/m5stack/M5Unit_INFRARED-0.4.0.zip",
+        "size": 198783,
+        "previous_version": "0.3.1",
+        "github_stars": 1,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-05-13T18:39:58Z"
+      },
+      "old_version": "0.3.1",
+      "new_version": "0.4.0"
+    },
+    {
+      "library": {
+        "repository_name": "stm32duino/STM32RTC",
+        "repository_url": "https://github.com/stm32duino/STM32RTC",
+        "name": "STM32duino RTC",
+        "version": "2.0.1",
+        "version_history": [
+          {
+            "version": "1.9.0",
+            "seen_at": "2026-05-20T08:44:10Z"
+          },
+          {
+            "version": "1.9.0",
+            "seen_at": "2026-06-30T22:37:15.403Z"
+          },
+          {
+            "version": "2.0.0",
+            "seen_at": "2026-07-24T20:27:43.049Z"
+          },
+          {
+            "version": "2.0.1",
+            "seen_at": "2026-12-07T12:02:36.730Z"
+          }
+        ],
+        "release_count": 4,
+        "first_seen_at": "2026-05-20T08:44:10Z",
+        "last_seen_sha": "051a400fbee0",
+        "author": "STMicroelectronics",
+        "maintainer": "stm32duino",
+        "sentence": "Allows to use the RTC functionalities of STM32 based boards.",
+        "paragraph": "With this library you can use the RTC peripheral in order to program actions related to date and time.",
+        "category": "Timing",
+        "architectures": [
+          "stm32"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/stm32duino/STM32duino_RTC-2.0.1.zip",
+        "size": 51018,
+        "previous_version": "2.0.0",
+        "github_stars": 158,
+        "github_forks": 54,
+        "github_language": "C",
+        "github_updated_at": "2026-06-28T07:49:05Z"
+      },
+      "old_version": "2.0.0",
+      "new_version": "2.0.1"
+    }
+  ],
   "removed_libraries": []
 }

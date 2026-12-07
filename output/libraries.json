@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-07T15:01:41.508Z",
+  "enhanced_at": "2026-12-07T16:01:42.071Z",
   "total_libraries": 10583,
-  "index_etag": "W/\"777652c2bd09a025e75ae4c5e6d74242\"",
-  "index_last_modified": "Mon, 07 Dec 2026 15:00:18 GMT",
+  "index_etag": "W/\"27f9925faa58ba9b4f15e88028558e75\"",
+  "index_last_modified": "Mon, 07 Dec 2026 16:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -50558,7 +50558,7 @@
       "repository_name": "tinyalg/BleKbdHost-Arduino",
       "repository_url": "https://github.com/tinyalg/BleKbdHost-Arduino",
       "name": "BleKbdHost",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "version_history": [
         {
           "version": "0.1.1",
@@ -50575,15 +50575,19 @@
         {
           "version": "0.4.0",
           "seen_at": "2026-12-05T10:01:51.772Z"
+        },
+        {
+          "version": "0.5.0",
+          "seen_at": "2026-12-07T16:01:41.940Z"
         }
       ],
-      "release_count": 4,
+      "release_count": 5,
       "first_seen_at": "2026-11-30T08:03:07.220Z",
-      "last_seen_sha": "178af38d1e7e",
-      "author": "lwgena",
-      "maintainer": "lwgena",
-      "sentence": "Connect external BLE HID keyboards to ESP32 and M5Stack (non-blocking HOGP Central/Host).",
-      "paragraph": "Connects physical Bluetooth Low Energy keyboards to ESP32, M5Stack, and M5StickC projects in a few lines of code using NimBLE-Arduino. Features NVS auto-reconnection, Just Works and 6-digit passcode (MITM) pairing, US/JIS keymaps, numpad/media key decoding, key-release events, and non-blocking UI hooks.",
+      "last_seen_sha": "f341645cf009",
+      "author": "TinyAlg",
+      "maintainer": "TinyAlg",
+      "sentence": "Connect external BLE HID keyboards to ESP32 and M5Stack.",
+      "paragraph": "Non-blocking BLE Central/Host (HOGP) library built on NimBLE-Arduino. Supports Just Works and 6-digit passcode pairing, automatic NVS reconnection, US/JIS keymaps, numpad and media keys, key-release events, and UI-agnostic hooks.",
       "category": "Device Control",
       "architectures": [
         "esp32"
@@ -50591,9 +50595,9 @@
       "depends": [
         "NimBLE-Arduino"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/tinyalg/BleKbdHost-0.4.0.zip",
-      "size": 37135,
-      "previous_version": "0.3.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/tinyalg/BleKbdHost-0.5.0.zip",
+      "size": 37509,
+      "previous_version": "0.4.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -155334,7 +155338,7 @@
       "repository_name": "remocons/iosignal-arduino",
       "repository_url": "https://github.com/remocons/iosignal-arduino",
       "name": "IOSignal",
-      "version": "10.4.1",
+      "version": "10.18.0",
       "version_history": [
         {
           "version": "5.0.0",
@@ -155415,11 +155419,15 @@
         {
           "version": "10.4.1",
           "seen_at": "2026-12-01T18:02:23.703Z"
+        },
+        {
+          "version": "10.18.0",
+          "seen_at": "2026-12-07T16:01:41.940Z"
         }
       ],
-      "release_count": 20,
+      "release_count": 21,
       "first_seen_at": "2025-12-12T07:32:27Z",
-      "last_seen_sha": "221893890d1e",
+      "last_seen_sha": "6e72b0f57c6e",
       "author": "Taeo Lee <sixgen@gmail.com>",
       "maintainer": "Taeo Lee <sixgen@gmail.com>",
       "sentence": "IOSignal Arduino Client.",
@@ -155432,9 +155440,9 @@
         "Crypto",
         "Bounce2"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/remocons/IOSignal-10.4.1.zip",
-      "size": 916001,
-      "previous_version": "10.4.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/remocons/IOSignal-10.18.0.zip",
+      "size": 930280,
+      "previous_version": "10.4.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -332036,7 +332044,7 @@
       "repository_name": "GyverLibs/uPID",
       "repository_url": "https://github.com/GyverLibs/uPID",
       "name": "uPID",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "version_history": [
         {
           "version": "1.0.3",
@@ -332045,11 +332053,15 @@
         {
           "version": "1.0.4",
           "seen_at": "2026-06-30T22:37:15.403Z"
+        },
+        {
+          "version": "1.0.5",
+          "seen_at": "2026-12-07T16:01:41.940Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-06-03T08:51:33Z",
-      "last_seen_sha": "710d372f30be",
+      "last_seen_sha": "edfd8558f1d1",
       "author": "AlexGyver <alex@alexgyver.ru>",
       "maintainer": "AlexGyver <alex@alexgyver.ru>",
       "sentence": "Light and universal PID implementation",
@@ -332058,9 +332070,9 @@
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/GyverLibs/uPID-1.0.4.zip",
-      "size": 12212,
-      "previous_version": "1.0.3",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/GyverLibs/uPID-1.0.5.zip",
+      "size": 12306,
+      "previous_version": "1.0.4",
       "github_stars": 10,
       "github_forks": 0,
       "github_language": "C++",
@@ -338419,16 +338431,20 @@
       "repository_name": "microbotsio/Wavelit",
       "repository_url": "https://github.com/microbotsio/Wavelit",
       "name": "Wavelit",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "version_history": [
         {
           "version": "1.0.0",
           "seen_at": "2026-11-21T12:01:55.526Z"
+        },
+        {
+          "version": "1.0.1",
+          "seen_at": "2026-12-07T16:01:41.940Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-11-21T12:01:55.526Z",
-      "last_seen_sha": "6217dd961ae9",
+      "last_seen_sha": "da306a7af47d",
       "author": "Microbots <info@microbots.io>",
       "maintainer": "Microbots <info@microbots.io>",
       "sentence": "Wavelit Arduino Library",
@@ -338441,8 +338457,9 @@
         "BLEOTA",
         "Adafruit NeoPixel"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/microbotsio/Wavelit-1.0.0.zip",
-      "size": 653441,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/microbotsio/Wavelit-1.0.1.zip",
+      "size": 466125,
+      "previous_version": "1.0.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C",

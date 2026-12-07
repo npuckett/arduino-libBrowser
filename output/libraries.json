@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-07T13:01:48.791Z",
-  "total_libraries": 10581,
-  "index_etag": "W/\"0b094899f01e77af335bcb9ffb373565\"",
-  "index_last_modified": "Mon, 07 Dec 2026 13:00:19 GMT",
+  "enhanced_at": "2026-12-07T14:01:43.039Z",
+  "total_libraries": 10583,
+  "index_etag": "W/\"777652c2bd09a025e75ae4c5e6d74242\"",
+  "index_last_modified": "Mon, 07 Dec 2026 14:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -154169,7 +154169,7 @@
       "repository_name": "e-radionicacom/Inkplate-6-Arduino-library",
       "repository_url": "https://github.com/e-radionicacom/Inkplate-6-Arduino-library",
       "name": "InkplateLibrary",
-      "version": "11.2.2",
+      "version": "11.2.3",
       "version_history": [
         {
           "version": "11.1.1",
@@ -154202,11 +154202,15 @@
         {
           "version": "11.2.2",
           "seen_at": "2026-11-27T12:03:11.693Z"
+        },
+        {
+          "version": "11.2.3",
+          "seen_at": "2026-12-07T14:01:40.154Z"
         }
       ],
-      "release_count": 8,
+      "release_count": 9,
       "first_seen_at": "2026-06-24T08:20:10Z",
-      "last_seen_sha": "f3d0d1ff6308",
+      "last_seen_sha": "9c7b8cfd9eab",
       "author": "Soldered <hello@soldered.com>",
       "maintainer": "David Zovko <hello@soldered.com>",
       "sentence": "Inkplate boards driver library",
@@ -154215,9 +154219,9 @@
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/e-radionicacom/InkplateLibrary-11.2.2.zip",
-      "size": 53329059,
-      "previous_version": "11.2.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/e-radionicacom/InkplateLibrary-11.2.3.zip",
+      "size": 53339721,
+      "previous_version": "11.2.2",
       "github_stars": 303,
       "github_forks": 93,
       "github_language": "C",
@@ -214851,6 +214855,38 @@
       "download_url": "https://github.com/sstaub/NextionX3"
     },
     {
+      "repository_name": "nextreeid/nextree-iot-firmware",
+      "repository_url": "https://github.com/nextreeid/nextree-iot-firmware",
+      "name": "NextreeIoT",
+      "version": "0.2.1",
+      "version_history": [
+        {
+          "version": "0.2.1",
+          "seen_at": "2026-12-07T14:01:40.154Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-07T14:01:40.154Z",
+      "last_seen_sha": "b5ef7f6e7423",
+      "author": "Nextree",
+      "maintainer": "Nextree <support@nextree.id>",
+      "sentence": "Hubungkan ESP32 ke Nextree IoT Cloud: pairing lewat portal WiFi, data realtime, kontrol relay, riwayat, dan update OTA.",
+      "paragraph": "Data live ke Firebase RTDB, perintah kontrol via streaming, riwayat ke API Nextree dengan store & forward. Hanya bergantung pada ArduinoJson.",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "depends": [
+        "ArduinoJson"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/nextreeid/NextreeIoT-0.2.1.zip",
+      "size": 26791,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-07T06:55:38Z"
+    },
+    {
       "repository_name": "Nezaemmy/Neza74HC165",
       "repository_url": "https://github.com/Nezaemmy/Neza74HC165",
       "name": "Neza74HC165",
@@ -218637,6 +218673,39 @@
       "github_language": "C++",
       "github_updated_at": "2023-11-10T17:35:04Z",
       "download_url": "https://github.com/thexperiments/NukiClientESP"
+    },
+    {
+      "repository_name": "nulllab-arduino/nulllab_ab_encoder_arduino_lib",
+      "repository_url": "https://github.com/nulllab-arduino/nulllab_ab_encoder_arduino_lib",
+      "name": "nulllab_ab_encoder",
+      "version": "1.0.1",
+      "version_history": [
+        {
+          "version": "1.0.1",
+          "seen_at": "2026-12-07T14:01:40.154Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-07T14:01:40.154Z",
+      "last_seen_sha": "bb1ec49001a2",
+      "author": "anka",
+      "maintainer": "anka",
+      "sentence": "Arduino library for AB quadrature encoder counters on ESP32 PCNT",
+      "paragraph": "Provides a 64-bit count for AB quadrature encoders with consistent reads and a selectable phase relation. Currently implements 1x decoding. C++ library for the ESP32 Arduino core.",
+      "category": "Sensors",
+      "architectures": [
+        "esp32"
+      ],
+      "license": "MIT",
+      "depends": [
+        "cyfney-cpp"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/nulllab-arduino/nulllab_ab_encoder-1.0.1.zip",
+      "size": 12322,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-07T10:09:43Z"
     },
     {
       "repository_name": "nulllab-arduino/aq01_arduino_lib",
@@ -349310,7 +349379,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10376,
-    "total_dependencies": 5828
+    "with_github_metadata": 10378,
+    "total_dependencies": 5830
   }
 }

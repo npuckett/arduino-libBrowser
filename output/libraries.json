@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-08T11:01:32.807Z",
-  "total_libraries": 10589,
-  "index_etag": "W/\"976e88d3d05e00d782bb87179289a2c2\"",
-  "index_last_modified": "Tue, 08 Dec 2026 11:00:19 GMT",
+  "enhanced_at": "2026-12-08T12:03:05.002Z",
+  "total_libraries": 10590,
+  "index_etag": "W/\"2e61b30648208924a4e1f6c5abb9087f\"",
+  "index_last_modified": "Tue, 08 Dec 2026 12:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -112238,7 +112238,7 @@
       "repository_name": "tanakamasayuki/ESP32CertBundle",
       "repository_url": "https://github.com/tanakamasayuki/ESP32CertBundle",
       "name": "ESP32CertBundle",
-      "version": "20261105.0.0",
+      "version": "20261203.0.0",
       "version_history": [
         {
           "version": "20260514.0.0",
@@ -112263,11 +112263,15 @@
         {
           "version": "20261105.0.0",
           "seen_at": "2026-11-08T06:02:56.443Z"
+        },
+        {
+          "version": "20261203.0.0",
+          "seen_at": "2026-12-08T12:03:03.509Z"
         }
       ],
-      "release_count": 6,
+      "release_count": 7,
       "first_seen_at": "2026-05-16T08:10:10Z",
-      "last_seen_sha": "0efa9f0d4b46",
+      "last_seen_sha": "b802b430835f",
       "author": "TANAKA Masayuki",
       "maintainer": "TANAKA Masayuki",
       "sentence": "ESP32 certificate bundle generated from the ESP-IDF root store.",
@@ -112277,9 +112281,9 @@
         "esp32"
       ],
       "license": "MPL-2.0",
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/tanakamasayuki/ESP32CertBundle-20261105.0.0.zip",
-      "size": 143500,
-      "previous_version": "20261020.0.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/tanakamasayuki/ESP32CertBundle-20261203.0.0.zip",
+      "size": 136080,
+      "previous_version": "20261105.0.0",
       "github_stars": 7,
       "github_forks": 1,
       "github_language": "C",
@@ -133768,6 +133772,35 @@
       "github_forks": 12,
       "github_language": "C++",
       "github_updated_at": "2026-03-02T22:01:23Z"
+    },
+    {
+      "repository_name": "nickfmbg/GeorgianLCD",
+      "repository_url": "https://github.com/nickfmbg/GeorgianLCD",
+      "name": "GeorgianLCD",
+      "version": "1.1.0",
+      "version_history": [
+        {
+          "version": "1.1.0",
+          "seen_at": "2026-12-08T12:03:03.509Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-08T12:03:03.509Z",
+      "last_seen_sha": "fad04dbc6b3a",
+      "author": "nickfmbg",
+      "maintainer": "nickfmbg",
+      "sentence": "Georgian (Mkhedruli) UTF-8 text on character LCDs (16x2, 20x4) and OLED / TFT displays.",
+      "paragraph": "Works on top of LiquidCrystal, LiquidCrystal_I2C, hd44780 and similar libraries. Loads only the Georgian letters on screen into the 8 custom characters and falls back to Latin keys when a screen needs more. GeorgianGFX draws unlimited Georgian text with word wrap on any Adafruit GFX display (SSD1306, SH1106, ST7735, ILI9341...) or TFT_eSPI. Includes a full 33-letter 5x8 font, custom glyphs and a browser glyph editor.",
+      "category": "Display",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/nickfmbg/GeorgianLCD-1.1.0.zip",
+      "size": 34325,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-08T09:34:16Z"
     },
     {
       "repository_name": "Seeed-Studio/Gesture_PAJ7620",
@@ -349636,7 +349669,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10384,
+    "with_github_metadata": 10385,
     "total_dependencies": 5837
   }
 }

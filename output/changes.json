@@ -1,6 +1,178 @@
 {
-  "since": "2026-12-08T07:01:19.167Z",
-  "new_libraries": [],
-  "updated_libraries": [],
+  "since": "2026-12-08T08:02:00.182Z",
+  "new_libraries": [
+    {
+      "repository_name": "mochawaffles/MochaWaffles_MCP9808",
+      "repository_url": "https://github.com/mochawaffles/MochaWaffles_MCP9808",
+      "name": "MochaWaffles_MCP9808",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-08T08:02:00.182Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-08T08:02:00.182Z",
+      "last_seen_sha": "1da6135ac369",
+      "author": "MochaWaffles",
+      "maintainer": "MochaWaffles <mochawaffles.mw@gmail.com>",
+      "sentence": "Arduino library for MCP9808 I2C temperature sensor",
+      "paragraph": "Ready to use functions for reading temperature via I2C bus",
+      "category": "Sensors",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/mochawaffles/MochaWaffles_MCP9808-1.0.0.zip",
+      "size": 4958,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-08T03:59:46Z"
+    },
+    {
+      "repository_name": "koustubh-007/RIOT-ESP32-Arduino",
+      "repository_url": "https://github.com/koustubh-007/RIOT-ESP32-Arduino",
+      "name": "RIOT ESP32 Client",
+      "version": "0.1.0",
+      "version_history": [
+        {
+          "version": "0.1.0",
+          "seen_at": "2026-12-08T08:02:00.182Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-08T08:02:00.182Z",
+      "last_seen_sha": "34720e1be67a",
+      "author": "LI Blocks",
+      "maintainer": "LI Blocks <liblocksint09@gmail.com>",
+      "sentence": "Connect ESP32 Arduino projects to the RIOT IoT platform.",
+      "paragraph": "Authenticated MQTT device connection, telemetry streams, dashboard controls, onboard LED helpers, manifests, heartbeat, and reconnect handling for RIOT.",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "license": "MIT",
+      "depends": [
+        "PubSubClient",
+        "ArduinoJson"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/koustubh-007/RIOT_ESP32_Client-0.1.0.zip",
+      "size": 11316,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-08T04:49:34Z"
+    }
+  ],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "soosp/NetworkManager",
+        "repository_url": "https://github.com/soosp/NetworkManager",
+        "name": "NetworkManager",
+        "version": "0.6.1",
+        "version_history": [
+          {
+            "version": "0.1.0",
+            "seen_at": "2026-07-16T16:27:07.554Z"
+          },
+          {
+            "version": "0.1.1",
+            "seen_at": "2026-07-23T08:50:01.000Z"
+          },
+          {
+            "version": "0.1.2",
+            "seen_at": "2026-07-23T12:29:28.524Z"
+          },
+          {
+            "version": "0.1.4",
+            "seen_at": "2026-07-24T16:30:04.549Z"
+          },
+          {
+            "version": "0.1.5",
+            "seen_at": "2026-07-30T14:44:22.538Z"
+          },
+          {
+            "version": "0.1.6",
+            "seen_at": "2026-07-30T16:29:03.361Z"
+          },
+          {
+            "version": "0.1.8",
+            "seen_at": "2026-08-05T16:30:30.639Z"
+          },
+          {
+            "version": "0.2.0",
+            "seen_at": "2026-08-06T00:18:43.270Z"
+          },
+          {
+            "version": "0.3.0",
+            "seen_at": "2026-08-26T22:58:36.675Z"
+          },
+          {
+            "version": "0.4.0",
+            "seen_at": "2026-10-07T08:04:27.357Z"
+          },
+          {
+            "version": "0.4.1",
+            "seen_at": "2026-10-12T20:03:06.925Z"
+          },
+          {
+            "version": "0.5.0",
+            "seen_at": "2026-10-28T10:02:01.303Z"
+          },
+          {
+            "version": "0.5.1",
+            "seen_at": "2026-10-28T20:02:08.360Z"
+          },
+          {
+            "version": "0.5.2",
+            "seen_at": "2026-10-29T00:04:58.405Z"
+          },
+          {
+            "version": "0.5.3",
+            "seen_at": "2026-11-03T00:04:45.083Z"
+          },
+          {
+            "version": "0.6.0",
+            "seen_at": "2026-11-10T10:01:39.639Z"
+          },
+          {
+            "version": "0.6.1",
+            "seen_at": "2026-12-08T08:02:00.182Z"
+          }
+        ],
+        "release_count": 17,
+        "first_seen_at": "2026-07-16T16:27:07.554Z",
+        "last_seen_sha": "31ff73ea1dd9",
+        "author": "Péter Soós <https://github.com/soosp>",
+        "maintainer": "Péter Soós <https://github.com/soosp>",
+        "sentence": "Priority-based network connection manager with automatic fallback.",
+        "paragraph": "Supports WiFi and Ethernet on ESP32, ESP8266 and AVR. Manages multiple network adapters with priority-based fallback, NTP configuration and thread-safe operation.",
+        "category": "Communication",
+        "architectures": [
+          "esp32",
+          "esp8266",
+          "avr"
+        ],
+        "depends": [
+          "Host",
+          "NetworkProfile",
+          "Preferences",
+          "EEPROMPreferences",
+          "Ethernet"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/soosp/NetworkManager-0.6.1.zip",
+        "size": 169252,
+        "previous_version": "0.6.0",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-07-16T15:01:40Z"
+      },
+      "old_version": "0.6.0",
+      "new_version": "0.6.1"
+    }
+  ],
   "removed_libraries": []
 }

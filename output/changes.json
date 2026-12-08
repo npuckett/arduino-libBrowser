@@ -1,6 +1,53 @@
 {
-  "since": "2026-12-08T05:01:27.559Z",
+  "since": "2026-12-08T06:03:05.517Z",
   "new_libraries": [],
-  "updated_libraries": [],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "nextreeid/nextree-iot-firmware",
+        "repository_url": "https://github.com/nextreeid/nextree-iot-firmware",
+        "name": "NextreeIoT",
+        "version": "0.4.0",
+        "version_history": [
+          {
+            "version": "0.2.1",
+            "seen_at": "2026-12-07T14:01:40.154Z"
+          },
+          {
+            "version": "0.3.0",
+            "seen_at": "2026-12-07T18:01:44.403Z"
+          },
+          {
+            "version": "0.4.0",
+            "seen_at": "2026-12-08T06:03:05.517Z"
+          }
+        ],
+        "release_count": 3,
+        "first_seen_at": "2026-12-07T14:01:40.154Z",
+        "last_seen_sha": "d7301a3d6f0b",
+        "author": "Nextree",
+        "maintainer": "Nextree <support@nextree.id>",
+        "sentence": "Hubungkan ESP32 ke Nextree IoT Cloud: setup WiFi & pairing lewat aplikasi (Bluetooth), data realtime, kontrol relay, riwayat, dan update OTA.",
+        "paragraph": "Data live ke Firebase RTDB, perintah kontrol via streaming, riwayat ke API Nextree dengan store & forward. Bergantung pada ArduinoJson dan NimBLE-Arduino.",
+        "category": "Communication",
+        "architectures": [
+          "esp32"
+        ],
+        "depends": [
+          "ArduinoJson",
+          "NimBLE-Arduino"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/nextreeid/NextreeIoT-0.4.0.zip",
+        "size": 34867,
+        "previous_version": "0.3.0",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-12-07T06:55:38Z"
+      },
+      "old_version": "0.3.0",
+      "new_version": "0.4.0"
+    }
+  ],
   "removed_libraries": []
 }

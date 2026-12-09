@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-09T11:01:40.222Z",
-  "total_libraries": 10607,
-  "index_etag": "W/\"bfe8bf27487391b87ecb9f5ac5f2959a\"",
-  "index_last_modified": "Wed, 09 Dec 2026 11:00:19 GMT",
+  "enhanced_at": "2026-12-09T12:03:05.033Z",
+  "total_libraries": 10608,
+  "index_etag": "W/\"056d654304c929fa67140ab2d3d0f1e8\"",
+  "index_last_modified": "Wed, 09 Dec 2026 12:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -77411,7 +77411,7 @@
       "repository_name": "Unical-A/DashlyClient",
       "repository_url": "https://github.com/Unical-A/DashlyClient",
       "name": "DashlyClient",
-      "version": "2.4.0",
+      "version": "2.4.1",
       "version_history": [
         {
           "version": "2.1.0",
@@ -77428,23 +77428,32 @@
         {
           "version": "2.4.0",
           "seen_at": "2026-10-30T14:02:03.823Z"
+        },
+        {
+          "version": "2.4.1",
+          "seen_at": "2026-12-09T12:03:03.477Z"
         }
       ],
-      "release_count": 4,
+      "release_count": 5,
       "first_seen_at": "2026-06-30T22:37:15.403Z",
-      "last_seen_sha": "3ac3de1d3a77",
-      "author": "Arsen Vardanyan",
-      "maintainer": "Smart Stack Solutions <support@dashlyiot.com>",
-      "sentence": "Official Arduino client for DashlyIoT.com.",
-      "paragraph": "A fast and lightweight library to connect your ESP32 or ESP8266 to DashlyIoT dashboards. Send sensor data and receive real-time commands with ease.",
+      "last_seen_sha": "6b71d81ac2a9",
+      "author": "Arsen Vardanyan (DashlyIoT)",
+      "maintainer": "DashlyIoT <info@dashlyiot.com>",
+      "sentence": "Connect ESP32/ESP8266 devices to the DashlyIoT dashboard.",
+      "paragraph": "Official Apache-2.0 transport for DashlyIoT. Virtual pins, real-time WebSocket sync with command-queue polling fallback, and bidirectional device control. On ESP32 all network I/O runs in background tasks (non-blocking loop), with an HTTPS keep-alive, an offline telemetry buffer that backdates readings after an outage, and SHA-256-verified firmware updates over Wi-Fi (OTA). The base URL is configurable, so the same firmware works against hosted dashlyiot.com or a self-hosted Dashly deployment.",
       "category": "Communication",
       "architectures": [
         "esp32",
         "esp8266"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/Unical-A/DashlyClient-2.4.0.zip",
-      "size": 23322,
-      "previous_version": "2.2.0",
+      "license": "Apache-2.0",
+      "depends": [
+        "ArduinoJson",
+        "WebSockets"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Unical-A/DashlyClient-2.4.1.zip",
+      "size": 33373,
+      "previous_version": "2.4.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -255569,16 +255578,20 @@
       "repository_name": "koustubh-007/RIOT-ESP32-Arduino",
       "repository_url": "https://github.com/koustubh-007/RIOT-ESP32-Arduino",
       "name": "RIOT ESP32 Client",
-      "version": "0.1.0",
+      "version": "0.4.0",
       "version_history": [
         {
           "version": "0.1.0",
           "seen_at": "2026-12-08T08:02:00.182Z"
+        },
+        {
+          "version": "0.4.0",
+          "seen_at": "2026-12-09T12:03:03.477Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-12-08T08:02:00.182Z",
-      "last_seen_sha": "34720e1be67a",
+      "last_seen_sha": "3542f17ba047",
       "author": "LI Blocks",
       "maintainer": "LI Blocks <liblocksint09@gmail.com>",
       "sentence": "Connect ESP32 Arduino projects to the RIOT IoT platform.",
@@ -255592,8 +255605,9 @@
         "PubSubClient",
         "ArduinoJson"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/koustubh-007/RIOT_ESP32_Client-0.1.0.zip",
-      "size": 11316,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/koustubh-007/RIOT_ESP32_Client-0.4.0.zip",
+      "size": 12062,
+      "previous_version": "0.1.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -341979,6 +341993,35 @@
       "github_updated_at": "2022-10-28T15:08:55Z"
     },
     {
+      "repository_name": "tomorrow56/WiFiManagerLite",
+      "repository_url": "https://github.com/tomorrow56/WiFiManagerLite",
+      "name": "WiFiManagerLite",
+      "version": "2.0.2",
+      "version_history": [
+        {
+          "version": "2.0.2",
+          "seen_at": "2026-12-09T12:03:03.477Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-09T12:03:03.477Z",
+      "last_seen_sha": "14f6b08ad301",
+      "author": "tomorrow56",
+      "maintainer": "tomorrow56 <tomorrow56@gmail.com>",
+      "sentence": "A WiFiManager-like library with separated WebUI for ESP32.",
+      "paragraph": "This library provides an easy way to configure WiFi credentials for ESP32 devices using a captive portal, with its WebUI components separated into distinct files.",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/tomorrow56/WiFiManagerLite-2.0.2.zip",
+      "size": 26068,
+      "github_stars": 1,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-09T09:24:34Z"
+    },
+    {
       "repository_name": "tobozo/WiFiManagerTz",
       "repository_url": "https://github.com/tobozo/WiFiManagerTz",
       "name": "WiFiManagerTz",
@@ -350321,7 +350364,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10402,
-    "total_dependencies": 5846
+    "with_github_metadata": 10403,
+    "total_dependencies": 5848
   }
 }

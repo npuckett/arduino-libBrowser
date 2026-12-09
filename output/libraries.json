@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-09T17:01:51.280Z",
+  "enhanced_at": "2026-12-09T18:01:42.578Z",
   "total_libraries": 10611,
-  "index_etag": "W/\"784cf15cc0a8bfbce55420899341449f\"",
-  "index_last_modified": "Wed, 09 Dec 2026 17:00:20 GMT",
+  "index_etag": "W/\"d6157a97aaf2eb33e332041ef1b2138c\"",
+  "index_last_modified": "Wed, 09 Dec 2026 18:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -59565,7 +59565,7 @@
       "repository_name": "NOXUSTIC/BOTGyro",
       "repository_url": "https://github.com/NOXUSTIC/BOTGyro",
       "name": "BOTGyro",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "version_history": [
         {
           "version": "2.0.0",
@@ -59574,23 +59574,27 @@
         {
           "version": "2.1.0",
           "seen_at": "2026-11-29T16:01:41.450Z"
+        },
+        {
+          "version": "2.2.0",
+          "seen_at": "2026-12-09T18:01:42.475Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-11-10T02:02:07.775Z",
-      "last_seen_sha": "6072525bc0a7",
+      "last_seen_sha": "8dbe4c153d94",
       "author": "noxustic",
       "maintainer": "Saadat S. Rahman <saadat20022002@gmail.com>",
       "sentence": "Adaptive, calibrated gyroscope readings for the BOTGyro IMU.",
-      "paragraph": "Self-contained driver for the BOTGyro 6-axis IMU (communicates directly over I2C or SPI, no external sensor library needed). Provides raw accelerometer and gyroscope data, optional zero-rate bias calibration with disturbance validation, an optional per-axis adaptive Kalman filter, optional fused pitch/roll orientation, a non-blocking state machine, live diagnostics, and automatic sensor fault recovery.",
+      "paragraph": "Self-contained driver for the BOTGyro 6-axis IMU (communicates directly over I2C or SPI, no external sensor library needed). Provides raw accelerometer and gyroscope data, optional zero-rate bias calibration with disturbance validation, temperature-compensated bias with continuous tracking, 6-pose accelerometer calibration, mounting (level) calibration, calibration save/restore, an optional per-axis adaptive Kalman filter, optional fused pitch/roll orientation, a non-blocking state machine, live diagnostics, and automatic sensor fault recovery.",
       "category": "Sensors",
       "architectures": [
         "*"
       ],
       "license": "MIT",
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/NOXUSTIC/BOTGyro-2.1.0.zip",
-      "size": 29001,
-      "previous_version": "2.0.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/NOXUSTIC/BOTGyro-2.2.0.zip",
+      "size": 37258,
+      "previous_version": "2.1.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -301253,7 +301257,7 @@
       "repository_name": "steamicc/arduino-steami",
       "repository_url": "https://github.com/steamicc/arduino-steami",
       "name": "STeaMi",
-      "version": "0.69.1",
+      "version": "0.70.0",
       "version_history": [
         {
           "version": "0.26.0",
@@ -301422,11 +301426,15 @@
         {
           "version": "0.69.1",
           "seen_at": "2026-12-09T10:02:11.274Z"
+        },
+        {
+          "version": "0.70.0",
+          "seen_at": "2026-12-09T18:01:42.475Z"
         }
       ],
-      "release_count": 42,
+      "release_count": 43,
       "first_seen_at": "2026-11-24T16:01:44.587Z",
-      "last_seen_sha": "82d478d84121",
+      "last_seen_sha": "c3abca479181",
       "author": "STeaMi contributors",
       "maintainer": "STeaMi contributors",
       "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
@@ -301438,9 +301446,9 @@
       "depends": [
         "STM32duinoBLE"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.69.1.zip",
-      "size": 446151,
-      "previous_version": "0.68.5",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.70.0.zip",
+      "size": 446481,
+      "previous_version": "0.69.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",

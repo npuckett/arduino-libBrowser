@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-09T01:01:40.119Z",
-  "total_libraries": 10595,
-  "index_etag": "W/\"6a50b8223c2a55444fe9f8b3d84aa3c4\"",
-  "index_last_modified": "Wed, 09 Dec 2026 01:00:19 GMT",
+  "enhanced_at": "2026-12-09T02:03:06.734Z",
+  "total_libraries": 10602,
+  "index_etag": "W/\"fbb2b101fbefc6ee93003f1700df2c06\"",
+  "index_last_modified": "Wed, 09 Dec 2026 02:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -215150,6 +215150,238 @@
       "download_url": "https://github.com/sstaub/NextionX3"
     },
     {
+      "repository_name": "nextlabs-iot/nextiot-arduino",
+      "repository_url": "https://github.com/nextlabs-iot/nextiot-arduino",
+      "name": "NextIoT",
+      "version": "0.6.1",
+      "version_history": [
+        {
+          "version": "0.6.1",
+          "seen_at": "2026-12-09T02:02:57.339Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-09T02:02:57.339Z",
+      "last_seen_sha": "be09ea3ffc93",
+      "author": "NextLabs",
+      "maintainer": "NextLabs",
+      "sentence": "Connects ESP32, ESP8266, Raspberry Pi Pico W and Arduino UNO R4 WiFi devices to NextIoT: data, dashboard controls, logs and updates over the air. Needs no other library.",
+      "paragraph": "One NextIoT object sends timestamped values over HTTPS or MQTT, follows dashboard switches and commands, sends logs, takes settings from the console, and installs signed updates with rollback. Works with any NextIoT: the sketch, the Serial Monitor or a phone gives the server and the device credentials; the device remembers them across updates.",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266",
+        "rp2040",
+        "renesas_uno"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/nextlabs-iot/NextIoT-0.6.1.zip",
+      "size": 147351,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-08T22:26:47Z"
+    },
+    {
+      "repository_name": "nextlabs-iot/nextiot-arduino-control",
+      "repository_url": "https://github.com/nextlabs-iot/nextiot-arduino-control",
+      "name": "NextIoTControl",
+      "version": "0.6.1",
+      "version_history": [
+        {
+          "version": "0.6.1",
+          "seen_at": "2026-12-09T02:02:57.339Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-09T02:02:57.339Z",
+      "last_seen_sha": "3894b14769d8",
+      "author": "NextLabs",
+      "maintainer": "NextLabs",
+      "sentence": "Dashboard switches, your own commands and settings from the NextIoT console. Needs NextIoT Core.",
+      "paragraph": "Switches drive pins with bindOutput(), sliders and buttons run your own commands, set_config stores settings on the device, and every command is answered. The console's Commands tab lists what the device understands.",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266",
+        "rp2040",
+        "renesas_uno"
+      ],
+      "depends": [
+        "NextIoTCore"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/nextlabs-iot/NextIoTControl-0.6.1.zip",
+      "size": 20630,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-08T22:27:54Z"
+    },
+    {
+      "repository_name": "nextlabs-iot/nextiot-arduino-core",
+      "repository_url": "https://github.com/nextlabs-iot/nextiot-arduino-core",
+      "name": "NextIoTCore",
+      "version": "0.6.1",
+      "version_history": [
+        {
+          "version": "0.6.1",
+          "seen_at": "2026-12-09T02:02:57.339Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-09T02:02:57.339Z",
+      "last_seen_sha": "b16c466ac45b",
+      "author": "NextLabs",
+      "maintainer": "NextLabs",
+      "sentence": "Connects ESP32, ESP8266, Raspberry Pi Pico W and Arduino UNO R4 WiFi devices to NextIoT and sends data: Wi-Fi, HTTPS, the clock, an outbox, logs and deep sleep (ESP32, ESP8266).",
+      "paragraph": "The base of the NextIoT libraries and all a sensor needs: values with their time and unit, an outbox that survives outages, heartbeats, logs and deep sleep. NextIoT Control, MQTT, OTA and Setup attach to it. Needs no other library.",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266",
+        "rp2040",
+        "renesas_uno"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/nextlabs-iot/NextIoTCore-0.6.1.zip",
+      "size": 52979,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-08T22:27:26Z"
+    },
+    {
+      "repository_name": "nextlabs-iot/nextiot-arduino-mqtt",
+      "repository_url": "https://github.com/nextlabs-iot/nextiot-arduino-mqtt",
+      "name": "NextIoTMqtt",
+      "version": "0.6.1",
+      "version_history": [
+        {
+          "version": "0.6.1",
+          "seen_at": "2026-12-09T02:02:57.339Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-09T02:02:57.339Z",
+      "last_seen_sha": "8753b6ffe66d",
+      "author": "NextLabs",
+      "maintainer": "NextLabs",
+      "sentence": "NextIoT data and commands over one MQTT connection. Needs NextIoT Core.",
+      "paragraph": "Its own small MQTT 3.1.1 client: one connection for data and commands, receipts before a batch leaves the outbox, optional HTTPS fallback. Commands also need NextIoT Control.",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266",
+        "rp2040",
+        "renesas_uno"
+      ],
+      "depends": [
+        "NextIoTCore"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/nextlabs-iot/NextIoTMqtt-0.6.1.zip",
+      "size": 22196,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-08T22:28:17Z"
+    },
+    {
+      "repository_name": "nextlabs-iot/nextiot-arduino-ota",
+      "repository_url": "https://github.com/nextlabs-iot/nextiot-arduino-ota",
+      "name": "NextIoTOta",
+      "version": "0.6.1",
+      "version_history": [
+        {
+          "version": "0.6.1",
+          "seen_at": "2026-12-09T02:02:57.339Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-09T02:02:57.339Z",
+      "last_seen_sha": "28ca69c9a1f3",
+      "author": "NextLabs",
+      "maintainer": "NextLabs",
+      "sentence": "Signed NextIoT updates over the air with rollback, and CA changes from the console. Needs NextIoT Core.",
+      "paragraph": "Every update is checked against NextIoT's Ed25519 key before a byte is written and its SHA-256 before it is installed; a build that cannot reach NextIoT rolls back on ESP32. The Ed25519 check is built in.",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266"
+      ],
+      "depends": [
+        "NextIoTCore"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/nextlabs-iot/NextIoTOta-0.6.1.zip",
+      "size": 32640,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-08T22:29:18Z"
+    },
+    {
+      "repository_name": "nextlabs-iot/nextiot-arduino-radio",
+      "repository_url": "https://github.com/nextlabs-iot/nextiot-arduino-radio",
+      "name": "NextIoTRadio",
+      "version": "0.6.1",
+      "version_history": [
+        {
+          "version": "0.6.1",
+          "seen_at": "2026-12-09T02:02:57.339Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-09T02:02:57.339Z",
+      "last_seen_sha": "46d955fddfbb",
+      "author": "NextLabs",
+      "maintainer": "NextLabs",
+      "sentence": "The encrypted ESP-NOW sensor protocol of NextIoT gateways. Needs no other library.",
+      "paragraph": "AES-128-GCM keys per sensor (HKDF from a site key), replay protection, temperature and humidity records, send slots, the gateway's serial lines and a self-test against the protocol's test vectors. No String, no heap.",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/nextlabs-iot/NextIoTRadio-0.6.1.zip",
+      "size": 21378,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-08T22:31:02Z"
+    },
+    {
+      "repository_name": "nextlabs-iot/nextiot-arduino-setup",
+      "repository_url": "https://github.com/nextlabs-iot/nextiot-arduino-setup",
+      "name": "NextIoTSetup",
+      "version": "0.6.1",
+      "version_history": [
+        {
+          "version": "0.6.1",
+          "seen_at": "2026-12-09T02:02:57.339Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-09T02:02:57.339Z",
+      "last_seen_sha": "0ff98a834331",
+      "author": "NextLabs",
+      "maintainer": "NextLabs",
+      "sentence": "Set a NextIoT device up over the Serial Monitor or from a phone, without changing its code. Needs NextIoT Core.",
+      "paragraph": "One firmware for a whole fleet: Wi-Fi, server, device ID, secret and CA are typed over Serial or into the device's own setup page from a phone, and kept across updates.",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266",
+        "rp2040",
+        "renesas_uno"
+      ],
+      "depends": [
+        "NextIoTCore"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/nextlabs-iot/NextIoTSetup-0.6.1.zip",
+      "size": 19333,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-08T22:28:37Z"
+    },
+    {
       "repository_name": "nextreeid/nextree-iot-firmware",
       "repository_url": "https://github.com/nextreeid/nextree-iot-firmware",
       "name": "NextreeIoT",
@@ -349902,7 +350134,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10390,
-    "total_dependencies": 5837
+    "with_github_metadata": 10397,
+    "total_dependencies": 5841
   }
 }

@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-09T13:01:50.946Z",
-  "total_libraries": 10608,
-  "index_etag": "W/\"056d654304c929fa67140ab2d3d0f1e8\"",
-  "index_last_modified": "Wed, 09 Dec 2026 13:00:19 GMT",
+  "enhanced_at": "2026-12-09T14:01:59.617Z",
+  "total_libraries": 10609,
+  "index_etag": "W/\"8da02b718ad7c6533157ca45f77becd1\"",
+  "index_last_modified": "Wed, 09 Dec 2026 14:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -172355,6 +172355,35 @@
       "github_forks": 0,
       "github_language": "C++",
       "github_updated_at": "2026-07-01T03:10:32Z"
+    },
+    {
+      "repository_name": "freeleex/LipoGauge",
+      "repository_url": "https://github.com/freeleex/LipoGauge",
+      "name": "LipoGauge",
+      "version": "0.4.0",
+      "version_history": [
+        {
+          "version": "0.4.0",
+          "seen_at": "2026-12-09T14:01:58.145Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-09T14:01:58.145Z",
+      "last_seen_sha": "128241767d57",
+      "author": "Alex Maza",
+      "maintainer": "Alex Maza",
+      "sentence": "Battery percentage of a 1-cell LiPo from voltage only, with automatic load detection, a Kalman filter and a self-adjusting curve.",
+      "paragraph": "No fuel-gauge chip or current sensor: detects loads from the voltage and corrects for them, learns each load's step and drain per device, filters charge and time, gives minutes left, detects an empty cell and moves its curve toward the battery after each full discharge.",
+      "category": "Sensors",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/freeleex/LipoGauge-0.4.0.zip",
+      "size": 65789,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-09T10:17:22Z"
     },
     {
       "repository_name": "ethanjli/liquid-handling-robotics",
@@ -350364,7 +350393,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10403,
+    "with_github_metadata": 10404,
     "total_dependencies": 5848
   }
 }

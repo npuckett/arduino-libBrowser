@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-09T15:01:56.560Z",
-  "total_libraries": 10609,
-  "index_etag": "W/\"8da02b718ad7c6533157ca45f77becd1\"",
-  "index_last_modified": "Wed, 09 Dec 2026 15:00:19 GMT",
+  "enhanced_at": "2026-12-09T16:02:01.239Z",
+  "total_libraries": 10611,
+  "index_etag": "W/\"784cf15cc0a8bfbce55420899341449f\"",
+  "index_last_modified": "Wed, 09 Dec 2026 16:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -48605,6 +48605,36 @@
       "github_forks": 1,
       "github_language": "C",
       "github_updated_at": "2025-08-11T20:15:20Z"
+    },
+    {
+      "repository_name": "Beszuuu/BespLib",
+      "repository_url": "https://github.com/Beszuuu/BespLib",
+      "name": "BespLib",
+      "version": "1.0.2",
+      "version_history": [
+        {
+          "version": "1.0.2",
+          "seen_at": "2026-12-09T16:01:58.425Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-09T16:01:58.425Z",
+      "last_seen_sha": "ccff8017148d",
+      "author": "Beszuuu",
+      "maintainer": "Beszuuu <jakub.besz@gmail.com>",
+      "sentence": "Lightweight Layer-1 HAL core library for ESP8266 and ESP32.",
+      "paragraph": "Provides Platform, Logger (PROGMEM), Watchdog, Crc16, NonBlockingTimer, and ConfigStore (EEPROM/NVS with CRC16) without heap allocations or blocking calls.",
+      "category": "Other",
+      "architectures": [
+        "esp8266",
+        "esp32"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Beszuuu/BespLib-1.0.2.zip",
+      "size": 10639,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-09T12:36:46Z"
     },
     {
       "repository_name": "lionrocker/better-joystick",
@@ -184977,6 +185007,57 @@
       "download_url": "https://github.com/dycodex/MakestroCloudClient"
     },
     {
+      "repository_name": "Make-Your-School/mks-library",
+      "repository_url": "https://github.com/Make-Your-School/mks-library",
+      "name": "MakeYourSchool",
+      "version": "1.1.1",
+      "version_history": [
+        {
+          "version": "1.1.1",
+          "seen_at": "2026-12-09T16:01:58.425Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-09T16:01:58.425Z",
+      "last_seen_sha": "258a895edf12",
+      "author": "Stefan Krüger (s-light) <git@s-light.eu>",
+      "maintainer": "Stefan Krüger (s-light) <git@s-light.eu>",
+      "sentence": "Beispiele für den MakeYourSchool Materialkoffer.",
+      "paragraph": "Zu jedem Bauteil des Materialkoffers gibt es fertige Beispiele. Diese Bibliothek installiert auch alle Bibliotheken, die die Beispiele brauchen. Die Beispiele findest du in der Arduino IDE unter Datei > Beispiele > MakeYourSchool.",
+      "category": "Other",
+      "architectures": [
+        "*"
+      ],
+      "depends": [
+        "Adafruit NeoPixel",
+        "Adafruit TCS34725",
+        "Arduino_CapacitiveTouch",
+        "ArduinoGraphics",
+        "DFR0534",
+        "Digital Infrared Temperature Sensor MLX90615",
+        "Gesture PAJ7620",
+        "Grove - Air quality sensor",
+        "Grove - Barometer Sensor BMP280",
+        "Grove - LCD RGB Backlight",
+        "Grove I2C Motor Driver v1.3",
+        "Grove Temperature And Humidity Sensor",
+        "Grove Ultrasonic Ranger",
+        "IRremote",
+        "Keypad",
+        "NTPClient",
+        "Servo",
+        "Stepper",
+        "TinyGPSPlus",
+        "U8g2"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Make-Your-School/MakeYourSchool-1.1.1.zip",
+      "size": 2022032,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-09T12:21:44Z"
+    },
+    {
       "repository_name": "airuyoshii-ai/makotalk-arduino",
       "repository_url": "https://github.com/airuyoshii-ai/makotalk-arduino",
       "name": "MakoTalk",
@@ -215498,7 +215579,7 @@
       "repository_name": "nextreeid/nextree-iot-firmware",
       "repository_url": "https://github.com/nextreeid/nextree-iot-firmware",
       "name": "NextreeIoT",
-      "version": "0.5.1",
+      "version": "0.5.2",
       "version_history": [
         {
           "version": "0.2.1",
@@ -215519,11 +215600,15 @@
         {
           "version": "0.5.1",
           "seen_at": "2026-12-09T08:03:13.033Z"
+        },
+        {
+          "version": "0.5.2",
+          "seen_at": "2026-12-09T16:01:58.425Z"
         }
       ],
-      "release_count": 5,
+      "release_count": 6,
       "first_seen_at": "2026-12-07T14:01:40.154Z",
-      "last_seen_sha": "8ea318831b1e",
+      "last_seen_sha": "19a64b28ed08",
       "author": "Nextree",
       "maintainer": "Nextree <support@nextree.id>",
       "sentence": "Hubungkan ESP32 ke Nextree IoT Cloud: setup WiFi & pairing lewat aplikasi (Bluetooth), data realtime, kontrol relay, riwayat, dan update OTA.",
@@ -215536,9 +215621,9 @@
         "ArduinoJson",
         "NimBLE-Arduino"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/nextreeid/NextreeIoT-0.5.1.zip",
-      "size": 43475,
-      "previous_version": "0.5.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/nextreeid/NextreeIoT-0.5.2.zip",
+      "size": 45752,
+      "previous_version": "0.5.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -350393,7 +350478,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10404,
-    "total_dependencies": 5848
+    "with_github_metadata": 10406,
+    "total_dependencies": 5868
   }
 }

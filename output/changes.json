@@ -1,6 +1,65 @@
 {
-  "since": "2026-12-10T17:01:50.299Z",
+  "since": "2026-12-10T18:01:44.066Z",
   "new_libraries": [],
-  "updated_libraries": [],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "UNIT-Electronics-MX/unit_devlab_gt365xx_library",
+        "repository_url": "https://github.com/UNIT-Electronics-MX/unit_devlab_gt365xx_library",
+        "name": "DevLab_GT365xx",
+        "version": "1.1.1",
+        "version_history": [
+          {
+            "version": "1.0.1",
+            "seen_at": "2026-09-25T20:02:35.810Z"
+          },
+          {
+            "version": "1.0.2",
+            "seen_at": "2026-10-07T16:03:41.490Z"
+          },
+          {
+            "version": "1.0.3",
+            "seen_at": "2026-11-24T18:01:47.502Z"
+          },
+          {
+            "version": "1.0.4",
+            "seen_at": "2026-11-26T02:02:45.393Z"
+          },
+          {
+            "version": "1.1.0",
+            "seen_at": "2026-11-27T00:04:03.898Z"
+          },
+          {
+            "version": "1.1.1",
+            "seen_at": "2026-12-10T18:01:44.066Z"
+          }
+        ],
+        "release_count": 6,
+        "first_seen_at": "2026-09-25T20:02:35.810Z",
+        "last_seen_sha": "a208f422607b",
+        "author": "UNIT Electronics MX",
+        "maintainer": "Adrian Rabadan, Cesar Bautista, Jonathan Mejorado, Fernando Flores",
+        "sentence": "Arduino library for the GT365xx light sensor (LDR) using DDP over I2C.",
+        "paragraph": "DevLab GT365xx library for light acquisition through the DevLab Device Protocol (DDP) over I2C. Reads the 12-bit ADC value of the LDR voltage divider.",
+        "category": "Sensors",
+        "architectures": [
+          "*"
+        ],
+        "depends": [
+          "DevLabDDP",
+          "DevLab_Interface"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/UNIT-Electronics-MX/DevLab_GT365xx-1.1.1.zip",
+        "size": 6361126,
+        "previous_version": "1.1.0",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-09-25T17:52:23Z"
+      },
+      "old_version": "1.1.0",
+      "new_version": "1.1.1"
+    }
+  ],
   "removed_libraries": []
 }

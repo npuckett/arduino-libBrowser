@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-10T05:01:52.239Z",
-  "total_libraries": 10614,
-  "index_etag": "W/\"3807ff5a10176af3698c059c7b680ce5\"",
-  "index_last_modified": "Thu, 10 Dec 2026 05:00:19 GMT",
+  "enhanced_at": "2026-12-10T06:03:48.588Z",
+  "total_libraries": 10615,
+  "index_etag": "W/\"37013c38dcb289d49de280b8bcfe5796\"",
+  "index_last_modified": "Thu, 10 Dec 2026 06:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -86174,6 +86174,40 @@
       "download_url": "https://github.com/DFRobot/DFRobot_PAJ7620U2"
     },
     {
+      "repository_name": "DFRobot/DFRobot_PeristalticPump_V2",
+      "repository_url": "https://github.com/DFRobot/DFRobot_PeristalticPump_V2",
+      "name": "DFRobot_PeristalticPump_V2",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-10T06:03:46.862Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-10T06:03:46.862Z",
+      "last_seen_sha": "5eae11d0a939",
+      "author": "DFRobot",
+      "maintainer": "JiaLi <zhixin.liu@dfrobot.com>",
+      "sentence": "DFRobot Peristaltic Pump with Servo and ESP32Servo.",
+      "paragraph": "Compatible with Arduino and ESP32. Supports timed run, flow-rate calibration in EEPROM, and fixed-volume pumping.",
+      "category": "Device Control",
+      "architectures": [
+        "*"
+      ],
+      "depends": [
+        "ESP32Servo",
+        "Servo",
+        "EEPROM"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/DFRobot/DFRobot_PeristalticPump_V2-1.0.0.zip",
+      "size": 163731,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-09T01:42:55Z"
+    },
+    {
       "repository_name": "DFRobot/DFRobot_PH",
       "repository_url": "https://github.com/DFRobot/DFRobot_PH",
       "name": "DFRobot_PH",
@@ -117205,7 +117239,7 @@
       "repository_name": "hpwit/new-parser",
       "repository_url": "https://github.com/hpwit/new-parser",
       "name": "ESPLiveScript2",
-      "version": "2.3.0",
+      "version": "2.4.0",
       "version_history": [
         {
           "version": "2.0.0",
@@ -117230,11 +117264,15 @@
         {
           "version": "2.3.0",
           "seen_at": "2026-12-02T02:04:26.283Z"
+        },
+        {
+          "version": "2.4.0",
+          "seen_at": "2026-12-10T06:03:46.862Z"
         }
       ],
-      "release_count": 6,
+      "release_count": 7,
       "first_seen_at": "2026-11-07T10:01:31.353Z",
-      "last_seen_sha": "7db427336355",
+      "last_seen_sha": "c1715cef695b",
       "author": "Yves BAZIN",
       "maintainer": "Yves BAZIN",
       "sentence": "Compile C-like scripts to Xtensa machine code on the ESP32 itself, and run them.",
@@ -117243,9 +117281,9 @@
       "architectures": [
         "esp32"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/hpwit/ESPLiveScript2-2.3.0.zip",
-      "size": 21127068,
-      "previous_version": "2.2.2",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/hpwit/ESPLiveScript2-2.4.0.zip",
+      "size": 33284817,
+      "previous_version": "2.3.0",
       "github_stars": 1,
       "github_forks": 0,
       "github_language": "C++",
@@ -202598,7 +202636,7 @@
       "repository_name": "modest-iot/modest-iot-nano-framework",
       "repository_url": "https://github.com/modest-iot/modest-iot-nano-framework",
       "name": "Modest-IoT-Nano-Framework",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "version_history": [
         {
           "version": "1.0.0",
@@ -202631,11 +202669,15 @@
         {
           "version": "2.0.0",
           "seen_at": "2026-12-02T18:02:29.657Z"
+        },
+        {
+          "version": "2.1.0",
+          "seen_at": "2026-12-10T06:03:46.862Z"
         }
       ],
-      "release_count": 8,
+      "release_count": 9,
       "first_seen_at": "2026-11-14T18:01:25.863Z",
-      "last_seen_sha": "b64e663a2d38",
+      "last_seen_sha": "a820eaf956cd",
       "author": "Angel Velasquez",
       "maintainer": "Angel Velasquez <avelasquezn@gmail.com>",
       "sentence": "An event-driven, asynchronous IoT framework for ESP32, approved by Arduino and available in the Arduino Library Manager.",
@@ -202648,9 +202690,9 @@
       "depends": [
         "MQTT"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/modest-iot/Modest_IoT_Nano_Framework-2.0.0.zip",
-      "size": 959539,
-      "previous_version": "1.3.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/modest-iot/Modest_IoT_Nano_Framework-2.1.0.zip",
+      "size": 1163868,
+      "previous_version": "2.0.0",
       "github_stars": 3,
       "github_forks": 0,
       "github_language": "C++",
@@ -350603,7 +350645,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10409,
-    "total_dependencies": 5868
+    "with_github_metadata": 10410,
+    "total_dependencies": 5871
   }
 }

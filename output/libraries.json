@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-10T19:01:46.400Z",
-  "total_libraries": 10618,
-  "index_etag": "W/\"6e95be24f46598e33c501888b278ec3b\"",
-  "index_last_modified": "Thu, 10 Dec 2026 19:00:18 GMT",
+  "enhanced_at": "2026-12-10T20:01:46.791Z",
+  "total_libraries": 10619,
+  "index_etag": "W/\"8de1f0adba1b24263204c576eed1e592\"",
+  "index_last_modified": "Thu, 10 Dec 2026 20:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -16656,7 +16656,7 @@
       "repository_name": "adafruit/Adafruit_TinyUSB_Arduino",
       "repository_url": "https://github.com/adafruit/Adafruit_TinyUSB_Arduino",
       "name": "Adafruit TinyUSB Library",
-      "version": "3.8.1",
+      "version": "3.8.2",
       "version_history": [
         {
           "version": "3.7.7",
@@ -16669,11 +16669,15 @@
         {
           "version": "3.8.1",
           "seen_at": "2026-11-20T22:01:35.833Z"
+        },
+        {
+          "version": "3.8.2",
+          "seen_at": "2026-12-10T20:01:45.295Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-06-23T08:16:24Z",
-      "last_seen_sha": "5a2834482cfa",
+      "last_seen_sha": "1e1bd9fff086",
       "author": "Adafruit",
       "maintainer": "Adafruit <info@adafruit.com>",
       "sentence": "TinyUSB library for Arduino",
@@ -16687,9 +16691,9 @@
         "MIDI Library",
         "SdFat - Adafruit Fork"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/adafruit/Adafruit_TinyUSB_Library-3.8.1.zip",
-      "size": 996558,
-      "previous_version": "3.7.7",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/adafruit/Adafruit_TinyUSB_Library-3.8.2.zip",
+      "size": 996355,
+      "previous_version": "3.8.1",
       "github_stars": 649,
       "github_forks": 177,
       "github_language": "C",
@@ -81952,16 +81956,20 @@
       "repository_name": "UNIT-Electronics-MX/unit_devlab_button_library",
       "repository_url": "https://github.com/UNIT-Electronics-MX/unit_devlab_button_library",
       "name": "DevLab_Button",
-      "version": "1.0.0",
+      "version": "1.1.2",
       "version_history": [
         {
           "version": "1.0.0",
           "seen_at": "2026-10-06T20:03:09.237Z"
+        },
+        {
+          "version": "1.1.2",
+          "seen_at": "2026-12-10T20:01:45.295Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-10-06T20:03:09.237Z",
-      "last_seen_sha": "0992e78719ba",
+      "last_seen_sha": "86891b4d7746",
       "author": "UNIT Electronics MX",
       "maintainer": "Adrian Rabadan, Cesar Bautista, Jonathan Mejorado, Fernando Flores",
       "sentence": "Arduino library for the I2C push-button module using the DevLab Device Protocol (DDP).",
@@ -81974,8 +81982,9 @@
         "DevLabDDP",
         "DevLab_Interface"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/UNIT-Electronics-MX/DevLab_Button-1.0.0.zip",
-      "size": 11644,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/UNIT-Electronics-MX/DevLab_Button-1.1.2.zip",
+      "size": 29676,
+      "previous_version": "1.0.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -82153,6 +82162,39 @@
       "github_forks": 0,
       "github_language": "C++",
       "github_updated_at": "2026-10-06T15:19:46Z"
+    },
+    {
+      "repository_name": "UNIT-Electronics-MX/unit_devlab_hx0805c2_library",
+      "repository_url": "https://github.com/UNIT-Electronics-MX/unit_devlab_hx0805c2_library",
+      "name": "DevLab_HX0805C2",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-10T20:01:45.295Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-10T20:01:45.295Z",
+      "last_seen_sha": "8ab17170f7ee",
+      "author": "UNIT Electronics MX",
+      "maintainer": "Adrian Rabadan, Cesar Bautista, Jonathan Mejorado, Fernando Flores",
+      "sentence": "Arduino library for the HX0805-C2 vibration sensor using DDP over I2C.",
+      "paragraph": "Reads raw ADC values and vibration activity, configures event detection, and manages I2C addresses and the indicator LED.",
+      "category": "Sensors",
+      "architectures": [
+        "*"
+      ],
+      "depends": [
+        "DevLabDDP",
+        "DevLab_Interface"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/UNIT-Electronics-MX/DevLab_HX0805C2-1.0.0.zip",
+      "size": 23893,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-10T17:18:41Z"
     },
     {
       "repository_name": "UNIT-Electronics-MX/unit_devlab_icm20948_library",
@@ -301562,7 +301604,7 @@
       "repository_name": "steamicc/arduino-steami",
       "repository_url": "https://github.com/steamicc/arduino-steami",
       "name": "STeaMi",
-      "version": "0.70.0",
+      "version": "0.72.0",
       "version_history": [
         {
           "version": "0.26.0",
@@ -301735,11 +301777,15 @@
         {
           "version": "0.70.0",
           "seen_at": "2026-12-09T18:01:42.475Z"
+        },
+        {
+          "version": "0.72.0",
+          "seen_at": "2026-12-10T20:01:45.295Z"
         }
       ],
-      "release_count": 43,
+      "release_count": 44,
       "first_seen_at": "2026-11-24T16:01:44.587Z",
-      "last_seen_sha": "c3abca479181",
+      "last_seen_sha": "40acac74e3b3",
       "author": "STeaMi contributors",
       "maintainer": "STeaMi contributors",
       "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
@@ -301751,9 +301797,9 @@
       "depends": [
         "STM32duinoBLE"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.70.0.zip",
-      "size": 446481,
-      "previous_version": "0.69.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.72.0.zip",
+      "size": 458454,
+      "previous_version": "0.70.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -350809,7 +350855,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10413,
-    "total_dependencies": 5873
+    "with_github_metadata": 10414,
+    "total_dependencies": 5875
   }
 }

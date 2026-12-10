@@ -1,6 +1,173 @@
 {
-  "since": "2026-12-10T09:01:52.422Z",
+  "since": "2026-12-10T10:01:55.982Z",
   "new_libraries": [],
-  "updated_libraries": [],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "tinyalg/BleKbdHost-Arduino",
+        "repository_url": "https://github.com/tinyalg/BleKbdHost-Arduino",
+        "name": "BleKbdHost",
+        "version": "0.5.2",
+        "version_history": [
+          {
+            "version": "0.1.1",
+            "seen_at": "2026-11-30T08:03:07.220Z"
+          },
+          {
+            "version": "0.2.0",
+            "seen_at": "2026-12-01T08:02:43.879Z"
+          },
+          {
+            "version": "0.3.0",
+            "seen_at": "2026-12-03T10:02:13.352Z"
+          },
+          {
+            "version": "0.4.0",
+            "seen_at": "2026-12-05T10:01:51.772Z"
+          },
+          {
+            "version": "0.5.0",
+            "seen_at": "2026-12-07T16:01:41.940Z"
+          },
+          {
+            "version": "0.5.1",
+            "seen_at": "2026-12-08T14:01:38.847Z"
+          },
+          {
+            "version": "0.5.2",
+            "seen_at": "2026-12-10T10:01:55.982Z"
+          }
+        ],
+        "release_count": 7,
+        "first_seen_at": "2026-11-30T08:03:07.220Z",
+        "last_seen_sha": "7a7311603ede",
+        "author": "TinyAlg",
+        "maintainer": "TinyAlg",
+        "sentence": "Connect external BLE HID keyboards to ESP32 and M5Stack.",
+        "paragraph": "Non-blocking BLE Central/Host (HOGP) library built on NimBLE-Arduino. Supports Just Works and 6-digit passcode pairing, automatic NVS reconnection, US/JIS keymaps, numpad and media keys, key-release events, and UI-agnostic hooks.",
+        "category": "Device Control",
+        "architectures": [
+          "esp32"
+        ],
+        "depends": [
+          "NimBLE-Arduino"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/tinyalg/BleKbdHost-0.5.2.zip",
+        "size": 45833,
+        "previous_version": "0.5.1",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-11-30T04:51:24Z"
+      },
+      "old_version": "0.5.1",
+      "new_version": "0.5.2"
+    },
+    {
+      "library": {
+        "repository_name": "Unical-A/DashlyClient",
+        "repository_url": "https://github.com/Unical-A/DashlyClient",
+        "name": "DashlyClient",
+        "version": "2.4.3",
+        "version_history": [
+          {
+            "version": "2.1.0",
+            "seen_at": "2026-06-30T22:37:15.403Z"
+          },
+          {
+            "version": "2.1.2",
+            "seen_at": "2026-10-01T20:03:28.309Z"
+          },
+          {
+            "version": "2.2.0",
+            "seen_at": "2026-10-03T10:02:35.109Z"
+          },
+          {
+            "version": "2.4.0",
+            "seen_at": "2026-10-30T14:02:03.823Z"
+          },
+          {
+            "version": "2.4.1",
+            "seen_at": "2026-12-09T12:03:03.477Z"
+          },
+          {
+            "version": "2.4.2",
+            "seen_at": "2026-12-10T08:02:48.623Z"
+          },
+          {
+            "version": "2.4.3",
+            "seen_at": "2026-12-10T10:01:55.982Z"
+          }
+        ],
+        "release_count": 7,
+        "first_seen_at": "2026-06-30T22:37:15.403Z",
+        "last_seen_sha": "77a675c6a6e9",
+        "author": "Arsen Vardanyan (DashlyIoT)",
+        "maintainer": "DashlyIoT <info@dashlyiot.com>",
+        "sentence": "Connect ESP32/ESP8266 devices to the DashlyIoT dashboard.",
+        "paragraph": "Official Apache-2.0 transport for DashlyIoT. Virtual pins, real-time WebSocket sync with command-queue polling fallback, and bidirectional device control. On ESP32 all network I/O runs in background tasks (non-blocking loop), with an HTTPS keep-alive, an offline telemetry buffer that backdates readings after an outage, and SHA-256-verified firmware updates over Wi-Fi (OTA). The base URL is configurable, so the same firmware works against hosted dashlyiot.com or a self-hosted Dashly deployment.",
+        "category": "Communication",
+        "architectures": [
+          "esp32",
+          "esp8266"
+        ],
+        "license": "Apache-2.0",
+        "depends": [
+          "ArduinoJson",
+          "WebSockets"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/Unical-A/DashlyClient-2.4.3.zip",
+        "size": 36528,
+        "previous_version": "2.4.2",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-05-27T17:15:49Z"
+      },
+      "old_version": "2.4.2",
+      "new_version": "2.4.3"
+    },
+    {
+      "library": {
+        "repository_name": "12ib21/ESP32-Mqtt",
+        "repository_url": "https://github.com/12ib21/ESP32-Mqtt",
+        "name": "ESP32-Mqtt",
+        "version": "1.3.0",
+        "version_history": [
+          {
+            "version": "1.0.1",
+            "seen_at": "2026-11-28T16:01:37.039Z"
+          },
+          {
+            "version": "1.3.0",
+            "seen_at": "2026-12-10T10:01:55.982Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-11-28T16:01:37.039Z",
+        "last_seen_sha": "f60b7b937a79",
+        "author": "12ib21",
+        "maintainer": "12ib21",
+        "sentence": "ESP32 MQTT client with automatic reconnection and subscription recovery",
+        "paragraph": "An ESP32 Arduino library using PubSubClient with a FreeRTOS background loop, automatic broker reconnection, and remembered subscriptions restored after reconnects.",
+        "category": "Communication",
+        "architectures": [
+          "esp32"
+        ],
+        "depends": [
+          "PubSubClient"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/12ib21/ESP32_Mqtt-1.3.0.zip",
+        "size": 14982,
+        "previous_version": "1.0.1",
+        "github_stars": 1,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-11-28T13:43:08Z"
+      },
+      "old_version": "1.0.1",
+      "new_version": "1.3.0"
+    }
+  ],
   "removed_libraries": []
 }

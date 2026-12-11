@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-11T11:01:44.675Z",
+  "enhanced_at": "2026-12-11T12:03:28.087Z",
   "total_libraries": 10624,
-  "index_etag": "W/\"bc794d062c99603f5716508220e7b6cc\"",
-  "index_last_modified": "Fri, 11 Dec 2026 11:00:19 GMT",
+  "index_etag": "W/\"78b4b84e20f7748a26aca2a7cb565b6e\"",
+  "index_last_modified": "Fri, 11 Dec 2026 12:00:18 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -130906,7 +130906,7 @@
       "repository_name": "mitra42/frugal-iot",
       "repository_url": "https://github.com/mitra42/frugal-iot",
       "name": "Frugal-IoT",
-      "version": "2.0.20",
+      "version": "2.1.1",
       "version_history": [
         {
           "version": "0.0.22",
@@ -131023,11 +131023,15 @@
         {
           "version": "2.0.20",
           "seen_at": "2026-12-04T00:05:34.191Z"
+        },
+        {
+          "version": "2.1.1",
+          "seen_at": "2026-12-11T12:03:27.948Z"
         }
       ],
-      "release_count": 29,
+      "release_count": 30,
       "first_seen_at": "2026-06-27T08:37:59Z",
-      "last_seen_sha": "fc6a2340666e",
+      "last_seen_sha": "0fc65be2a769",
       "author": "Mitra Ardron",
       "maintainer": "Mitra Ardron <mitra@mitra.biz>",
       "sentence": "Platform for affordable sensors",
@@ -131051,11 +131055,13 @@
         "ESP Async TCP",
         "Adafruit GFX Library",
         "Adafruit SSD1306",
-        "Adafruit SSD1327"
+        "Adafruit SSD1327",
+        "LoRaMesher",
+        "RadioLib"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/mitra42/Frugal_IoT-2.0.20.zip",
-      "size": 1365424,
-      "previous_version": "2.0.19",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/mitra42/Frugal_IoT-2.1.1.zip",
+      "size": 1485873,
+      "previous_version": "2.0.20",
       "github_stars": 10,
       "github_forks": 7,
       "github_language": "C++",
@@ -219867,16 +219873,20 @@
       "repository_name": "nulllab-arduino/nulllab_ab_encoder_arduino_lib",
       "repository_url": "https://github.com/nulllab-arduino/nulllab_ab_encoder_arduino_lib",
       "name": "nulllab_ab_encoder",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "version_history": [
         {
           "version": "1.0.1",
           "seen_at": "2026-12-07T14:01:40.154Z"
+        },
+        {
+          "version": "1.0.2",
+          "seen_at": "2026-12-11T12:03:27.948Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-12-07T14:01:40.154Z",
-      "last_seen_sha": "bb1ec49001a2",
+      "last_seen_sha": "48010984cb31",
       "author": "anka",
       "maintainer": "anka",
       "sentence": "Arduino library for AB quadrature encoder counters on ESP32 PCNT",
@@ -219889,8 +219899,9 @@
       "depends": [
         "cyfney-cpp"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/nulllab-arduino/nulllab_ab_encoder-1.0.1.zip",
-      "size": 12322,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/nulllab-arduino/nulllab_ab_encoder-1.0.2.zip",
+      "size": 12323,
+      "previous_version": "1.0.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -351068,6 +351079,6 @@
     "total_categories": 78,
     "total_architectures": 161,
     "with_github_metadata": 10419,
-    "total_dependencies": 5879
+    "total_dependencies": 5881
   }
 }

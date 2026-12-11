@@ -1,6 +1,134 @@
 {
-  "since": "2026-12-11T01:07:21.984Z",
+  "since": "2026-12-11T02:03:16.787Z",
   "new_libraries": [],
-  "updated_libraries": [],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "sanastasiou/ConsoleCore",
+        "repository_url": "https://github.com/sanastasiou/ConsoleCore",
+        "name": "ConsoleCore",
+        "version": "2.0.1",
+        "version_history": [
+          {
+            "version": "2.0.0",
+            "seen_at": "2026-12-11T00:04:44.838Z"
+          },
+          {
+            "version": "2.0.1",
+            "seen_at": "2026-12-11T02:03:16.787Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-12-11T00:04:44.838Z",
+        "last_seen_sha": "af09b17bf162",
+        "author": "Stefanos Anastasiou <stef.anastasiou@protonmail.ch>",
+        "maintainer": "Stefanos Anastasiou <stef.anastasiou@protonmail.ch>",
+        "sentence": "Zero-heap C++20 command console core for ESP32 and other 32-bit microcontrollers.",
+        "paragraph": "Strict overflow-checked parsers (int, float, bool, IPv4, MAC, hex bytes), a reentrant quoted tokenizer, zero-heap callbacks, printf-free output formatting and compile-time validated configuration. No dynamic allocation, no exceptions, no RTTI. Requires a C++20 toolchain (ESP32 Arduino Core 3.x).",
+        "category": "Communication",
+        "architectures": [
+          "esp32"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/sanastasiou/ConsoleCore-2.0.1.zip",
+        "size": 847458,
+        "previous_version": "2.0.0",
+        "github_stars": 2,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-12-10T23:15:26Z"
+      },
+      "old_version": "2.0.0",
+      "new_version": "2.0.1"
+    },
+    {
+      "library": {
+        "repository_name": "dashio-connect/arduin-dashio-utils",
+        "repository_url": "https://github.com/dashio-connect/arduin-dashio-utils",
+        "name": "Dashio",
+        "version": "1.2.6",
+        "version_history": [
+          {
+            "version": "1.2.4",
+            "seen_at": "2025-07-21T16:04:04Z"
+          },
+          {
+            "version": "1.2.5",
+            "seen_at": "2026-10-30T10:01:47.321Z"
+          },
+          {
+            "version": "1.2.6",
+            "seen_at": "2026-12-11T02:03:16.787Z"
+          }
+        ],
+        "release_count": 3,
+        "first_seen_at": "2025-07-21T16:04:04Z",
+        "last_seen_sha": "412ab4b5af85",
+        "author": "DashIO Connect <info@dashio.io>",
+        "maintainer": "DashIO Connect <info@dashio.io>",
+        "sentence": "Utility Classes to support libraries for the free Dash IoT app.",
+        "paragraph": "Enables messaging for BLE, TCP and MQTT communications between IoT devices and the Dash IoT app. Called from dev board specific libraries.",
+        "category": "Communication",
+        "architectures": [
+          "*"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/dashio-connect/Dashio-1.2.6.zip",
+        "size": 38501,
+        "previous_version": "1.2.5",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2025-07-08T22:07:56Z"
+      },
+      "old_version": "1.2.5",
+      "new_version": "1.2.6"
+    },
+    {
+      "library": {
+        "repository_name": "GPStarTechnologies/GPStar-Audio-Serial",
+        "repository_url": "https://github.com/GPStarTechnologies/GPStar-Audio-Serial",
+        "name": "GPStar Audio Serial",
+        "version": "1.0.6",
+        "version_history": [
+          {
+            "version": "1.0.4",
+            "seen_at": "2026-05-06T07:48:04Z"
+          },
+          {
+            "version": "1.0.4",
+            "seen_at": "2026-06-30T22:37:15.403Z"
+          },
+          {
+            "version": "1.0.5",
+            "seen_at": "2026-08-10T00:08:48.919Z"
+          },
+          {
+            "version": "1.0.6",
+            "seen_at": "2026-12-11T02:03:16.787Z"
+          }
+        ],
+        "release_count": 4,
+        "first_seen_at": "2026-05-06T07:48:04Z",
+        "last_seen_sha": "fa1a029e862b",
+        "author": "GPStar Technologies",
+        "maintainer": "GPStar Technologies <contact@gpstartechnologies.com>",
+        "sentence": "Control your GPStar Audio boards with serial communication commands.",
+        "paragraph": "A serial communication control library for the GPStar Audio and GPStar Audio XL series of audio boards from GPStar Technologies.",
+        "category": "Device Control",
+        "architectures": [
+          "*"
+        ],
+        "license": "GPL-3.0-or-later",
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/GPStarTechnologies/GPStar_Audio_Serial-1.0.6.zip",
+        "size": 7267163,
+        "previous_version": "1.0.5",
+        "github_stars": 3,
+        "github_forks": 1,
+        "github_language": "C++",
+        "github_updated_at": "2026-05-06T00:06:41Z"
+      },
+      "old_version": "1.0.5",
+      "new_version": "1.0.6"
+    }
+  ],
   "removed_libraries": []
 }

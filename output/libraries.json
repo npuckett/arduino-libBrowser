@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-11T21:01:31.750Z",
-  "total_libraries": 10625,
-  "index_etag": "W/\"136ac312b977c1a7558b9dc67c9a3acf\"",
-  "index_last_modified": "Fri, 11 Dec 2026 21:00:19 GMT",
+  "enhanced_at": "2026-12-11T22:01:37.187Z",
+  "total_libraries": 10626,
+  "index_etag": "W/\"cd74ccc09dd9019acced6785e8e700bf\"",
+  "index_last_modified": "Fri, 11 Dec 2026 22:00:18 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -13288,7 +13288,7 @@
       "repository_name": "adafruit/Adafruit_Monster_Eyes",
       "repository_url": "https://github.com/adafruit/Adafruit_Monster_Eyes",
       "name": "Adafruit Monster Eyes",
-      "version": "2.3.0",
+      "version": "2.3.1",
       "version_history": [
         {
           "version": "2.0.0",
@@ -13305,11 +13305,15 @@
         {
           "version": "2.3.0",
           "seen_at": "2026-10-08T00:07:06.973Z"
+        },
+        {
+          "version": "2.3.1",
+          "seen_at": "2026-12-11T22:01:35.648Z"
         }
       ],
-      "release_count": 4,
+      "release_count": 5,
       "first_seen_at": "2026-09-23T02:03:40.536Z",
-      "last_seen_sha": "4f5ddacf1fb9",
+      "last_seen_sha": "078240c95501",
       "author": "Adafruit Industries",
       "maintainer": "Adafruit Industries",
       "sentence": "Animated monster eyes for RP2040/RP2350 and ESP32, on SPI TFT, PicoDVI or parallel RGB666 displays.",
@@ -13333,9 +13337,9 @@
         "ArduinoJson",
         "Adafruit TSL2585"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/adafruit/Adafruit_Monster_Eyes-2.3.0.zip",
-      "size": 85112,
-      "previous_version": "2.2.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/adafruit/Adafruit_Monster_Eyes-2.3.1.zip",
+      "size": 85373,
+      "previous_version": "2.3.0",
       "github_stars": 1,
       "github_forks": 0,
       "github_language": "C++",
@@ -48596,7 +48600,7 @@
       "repository_name": "virgilvox/bellows-embedded",
       "repository_url": "https://github.com/virgilvox/bellows-embedded",
       "name": "Bellows",
-      "version": "0.1.2",
+      "version": "0.2.1",
       "version_history": [
         {
           "version": "0.1.1",
@@ -48605,22 +48609,26 @@
         {
           "version": "0.1.2",
           "seen_at": "2026-08-21T06:07:04.252Z"
+        },
+        {
+          "version": "0.2.1",
+          "seen_at": "2026-12-11T22:01:35.648Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-08-17T08:11:15.003Z",
-      "last_seen_sha": "3466e22198c0",
+      "last_seen_sha": "47fdc81ae34d",
       "author": "Moheeb Zara",
       "maintainer": "Moheeb Zara",
       "sentence": "Header-only audio synthesis, music theory, and sequencing for 32-bit microcontrollers.",
-      "paragraph": "The DSP core of bellowsjs as a header-only C++17 library. Oscillators, filters, envelopes, drum and physical-modelling voices, effects, plus scales, chords, tunings, euclidean rhythms and a tempo map. Nothing allocates, nothing self-registers: include one header and you link one engine. Targets Cortex-M7, M4 and M33 class parts (Teensy 4.x, Daisy Seed, RP2350, ESP32-S3).",
+      "paragraph": "The DSP core of bellowsjs as a header-only C++17 library. Oscillators, filters, envelopes, drum, physical-modelling and sample voices, effects, audio analysis, WAV, MIDI file, SF2 and SFZ readers, plus scales, chords, tunings, progressions, Scala files, euclidean rhythms, patterns and a tempo map. Nothing allocates, nothing self-registers: include one header and you link one engine. Targets Cortex-M7, M4 and M33 class parts (Teensy 4.x, Daisy Seed, RP2350) and the ESP32-S3.",
       "category": "Signal Input/Output",
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/virgilvox/Bellows-0.1.2.zip",
-      "size": 422537,
-      "previous_version": "0.1.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/virgilvox/Bellows-0.2.1.zip",
+      "size": 627746,
+      "previous_version": "0.1.2",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -150065,26 +150073,31 @@
       "repository_name": "syntax1269/I2C-microSD-Expansion_Arduino",
       "repository_url": "https://github.com/syntax1269/I2C-microSD-Expansion_Arduino",
       "name": "I2C_microSD_Expansion",
-      "version": "0.1.56",
+      "version": "0.1.58",
       "version_history": [
         {
           "version": "0.1.56",
           "seen_at": "2026-12-11T20:01:42.846Z"
+        },
+        {
+          "version": "0.1.58",
+          "seen_at": "2026-12-11T22:01:35.648Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-12-11T20:01:42.846Z",
-      "last_seen_sha": "b1bd1ec07ff7",
-      "author": "I2C microSD Expansion contributors",
-      "maintainer": "I2C microSD Expansion contributors",
+      "last_seen_sha": "7721fe4229b2",
+      "author": "syntax1269",
+      "maintainer": "syntax1269",
       "sentence": "Arduino host library for the I²C microSD Expansion — SD-card storage over just 2 wires (I2C).",
       "paragraph": "Host-side file API over the I²C microSD Expansion module. Zero heap, fixed buffers, no String. Open files, write/read, list directories and query card info — the module handles the FAT filesystem; your sketch does not.",
       "category": "Data Storage",
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/syntax1269/I2C_microSD_Expansion-0.1.56.zip",
-      "size": 214696,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/syntax1269/I2C_microSD_Expansion-0.1.58.zip",
+      "size": 236818,
+      "previous_version": "0.1.56",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -313280,7 +313293,7 @@
       "repository_name": "Hyperion-Robotics/TCAN4x5x",
       "repository_url": "https://github.com/Hyperion-Robotics/TCAN4x5x",
       "name": "TCAN4x5x",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "version_history": [
         {
           "version": "1.0.0",
@@ -313289,11 +313302,15 @@
         {
           "version": "1.2.0",
           "seen_at": "2026-12-11T20:01:42.846Z"
+        },
+        {
+          "version": "1.2.1",
+          "seen_at": "2026-12-11T22:01:35.648Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-11-09T16:01:42.830Z",
-      "last_seen_sha": "c2ced78d2d60",
+      "last_seen_sha": "25da4479960e",
       "author": "George Papamichail",
       "maintainer": "George Papamichail <georgepapamichail11@gmail.com>",
       "sentence": "A universal SPI and HardwareCAN library for the TCAN4550/TCAN4551 CAN-FD controllers.",
@@ -313302,9 +313319,9 @@
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/Hyperion-Robotics/TCAN4x5x-1.2.0.zip",
-      "size": 401667,
-      "previous_version": "1.0.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Hyperion-Robotics/TCAN4x5x-1.2.1.zip",
+      "size": 401744,
+      "previous_version": "1.2.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -318544,6 +318561,37 @@
       "github_language": "C++",
       "github_updated_at": "2024-05-01T13:10:50Z",
       "download_url": "https://github.com/SiddheshNan/Things-IoT-Arduino-Library"
+    },
+    {
+      "repository_name": "chenbaiju/thingslink-esp-sdk",
+      "repository_url": "https://github.com/chenbaiju/thingslink-esp-sdk",
+      "name": "ThingsLink_ESP_SDK",
+      "version": "0.1.0",
+      "version_history": [
+        {
+          "version": "0.1.0",
+          "seen_at": "2026-12-11T22:01:35.648Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-11T22:01:35.648Z",
+      "last_seen_sha": "de6c5ca9cb42",
+      "author": "ThingsLink",
+      "maintainer": "ThingsLink",
+      "sentence": "Zero-dependency ThingsLink IoT device SDK for ESP32 and ESP8266.",
+      "paragraph": "Pure C++17 (no exceptions, no RTTI) protocol kernel with fail-closed TLS verification, authenticated monotonic UTC sync, dynamic project certificate provisioning, product-secret registration, SoftAP captive portal, and ESP32 BLE Security 1 provisioning. Zero mandatory third-party dependencies (optional ArduinoJson integration when installed).",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266"
+      ],
+      "license": "Apache-2.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/chenbaiju/ThingsLink_ESP_SDK-0.1.0.zip",
+      "size": 275463,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-11T18:14:47Z"
     },
     {
       "repository_name": "Thingsly/Thingsly_IoT_Platform",
@@ -351085,7 +351133,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10420,
+    "with_github_metadata": 10421,
     "total_dependencies": 5883
   }
 }

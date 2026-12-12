@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-12T07:01:42.046Z",
-  "total_libraries": 10627,
-  "index_etag": "W/\"481c3f93c6b58af58d4f0f2c67598855\"",
-  "index_last_modified": "Sat, 12 Dec 2026 07:00:18 GMT",
+  "enhanced_at": "2026-12-12T08:02:22.139Z",
+  "total_libraries": 10628,
+  "index_etag": "W/\"65e5923fa0de2db5af8ca6c9f4cb23ed\"",
+  "index_last_modified": "Sat, 12 Dec 2026 08:00:18 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -77767,7 +77767,7 @@
       "repository_name": "Unical-A/DashlyClient",
       "repository_url": "https://github.com/Unical-A/DashlyClient",
       "name": "DashlyClient",
-      "version": "2.5.3",
+      "version": "2.5.4",
       "version_history": [
         {
           "version": "2.1.0",
@@ -77812,11 +77812,15 @@
         {
           "version": "2.5.3",
           "seen_at": "2026-12-12T06:03:23.072Z"
+        },
+        {
+          "version": "2.5.4",
+          "seen_at": "2026-12-12T08:02:20.690Z"
         }
       ],
-      "release_count": 11,
+      "release_count": 12,
       "first_seen_at": "2026-06-30T22:37:15.403Z",
-      "last_seen_sha": "ea186c5ed859",
+      "last_seen_sha": "d0c0a3f460af",
       "author": "Arsen Vardanyan (DashlyIoT)",
       "maintainer": "DashlyIoT <info@dashlyiot.com>",
       "sentence": "Connect ESP32/ESP8266 devices to the DashlyIoT dashboard.",
@@ -77831,9 +77835,9 @@
         "ArduinoJson",
         "WebSockets"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/Unical-A/DashlyClient-2.5.3.zip",
-      "size": 41589,
-      "previous_version": "2.5.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Unical-A/DashlyClient-2.5.4.zip",
+      "size": 43141,
+      "previous_version": "2.5.3",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -117632,7 +117636,7 @@
       "repository_name": "hpwit/new-parser",
       "repository_url": "https://github.com/hpwit/new-parser",
       "name": "ESPLiveScript2",
-      "version": "2.4.0",
+      "version": "2.5.0",
       "version_history": [
         {
           "version": "2.0.0",
@@ -117661,11 +117665,15 @@
         {
           "version": "2.4.0",
           "seen_at": "2026-12-10T06:03:46.862Z"
+        },
+        {
+          "version": "2.5.0",
+          "seen_at": "2026-12-12T08:02:20.690Z"
         }
       ],
-      "release_count": 7,
+      "release_count": 8,
       "first_seen_at": "2026-11-07T10:01:31.353Z",
-      "last_seen_sha": "c1715cef695b",
+      "last_seen_sha": "aa85f3f652e1",
       "author": "Yves BAZIN",
       "maintainer": "Yves BAZIN",
       "sentence": "Compile C-like scripts to Xtensa machine code on the ESP32 itself, and run them.",
@@ -117674,9 +117682,9 @@
       "architectures": [
         "esp32"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/hpwit/ESPLiveScript2-2.4.0.zip",
-      "size": 33284817,
-      "previous_version": "2.3.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/hpwit/ESPLiveScript2-2.5.0.zip",
+      "size": 35523642,
+      "previous_version": "2.4.0",
       "github_stars": 1,
       "github_forks": 0,
       "github_language": "C++",
@@ -261596,6 +261604,35 @@
       "download_url": "https://github.com/khoih-prog/RPI_PICO_TimerInterrupt"
     },
     {
+      "repository_name": "chrmlinux/RPINOW",
+      "repository_url": "https://github.com/chrmlinux/RPINOW",
+      "name": "RPINOW",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-12T08:02:20.690Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-12T08:02:20.690Z",
+      "last_seen_sha": "cd29645c90b5",
+      "author": "chrmlinux",
+      "maintainer": "chrmlinux",
+      "sentence": "ESP-NOW node library for RPINOW (Raspberry Pi onboard chip ESP-NOW).",
+      "paragraph": "Broadcast hello plus unicast to the Pi, whose MAC is learned from the frame header.",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/chrmlinux/RPINOW-1.0.0.zip",
+      "size": 30611,
+      "github_stars": 1,
+      "github_forks": 0,
+      "github_language": "Python",
+      "github_updated_at": "2026-12-12T03:46:55Z"
+    },
+    {
       "repository_name": "RoboMaster-DLMU-CONE/rpl-arduino",
       "repository_url": "https://github.com/RoboMaster-DLMU-CONE/rpl-arduino",
       "name": "RPL",
@@ -351212,7 +351249,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10422,
+    "with_github_metadata": 10423,
     "total_dependencies": 5883
   }
 }

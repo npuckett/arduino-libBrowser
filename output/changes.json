@@ -1,6 +1,593 @@
 {
-  "since": "2026-12-13T19:01:31.370Z",
-  "new_libraries": [],
-  "updated_libraries": [],
+  "since": "2026-12-13T20:01:23.521Z",
+  "new_libraries": [
+    {
+      "repository_name": "syraio/Arduino_AiConnectHttp",
+      "repository_url": "https://github.com/syraio/Arduino_AiConnectHttp",
+      "name": "AiConnectHTTP",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-13T20:01:23.521Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-13T20:01:23.521Z",
+      "last_seen_sha": "fd319d0729da",
+      "author": "Syra Technology",
+      "maintainer": "Syra Technology <dev.nww@gmail.com>",
+      "sentence": "Serve Arduino tools over MCP Streamable HTTP on ESP32.",
+      "paragraph": "Adds an authenticated HTTP transport to the shared AI Connect tool handler.",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "depends": [
+        "AiConnectSerial"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/syraio/AiConnectHTTP-1.0.0.zip",
+      "size": 7704,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-13T11:19:20Z"
+    },
+    {
+      "repository_name": "syraio/Arduino_AiConnectSerial",
+      "repository_url": "https://github.com/syraio/Arduino_AiConnectSerial",
+      "name": "AiConnectSerial",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-13T20:01:23.521Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-13T20:01:23.521Z",
+      "last_seen_sha": "db7377052157",
+      "author": "Syra Technology",
+      "maintainer": "Syra Technology <dev.nww@gmail.com>",
+      "sentence": "Register device tools and exchange MCP-style JSON-RPC messages over a Stream.",
+      "paragraph": "Arduino-side tool registry for AI Connect devices. Requires a host bridge to connect serial devices to standard MCP clients.",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "depends": [
+        "ArduinoJson"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/syraio/AiConnectSerial-1.0.0.zip",
+      "size": 7436,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-13T09:51:59Z"
+    },
+    {
+      "repository_name": "syraio/Arduino_SyraUOS",
+      "repository_url": "https://github.com/syraio/Arduino_SyraUOS",
+      "name": "SyraUOS",
+      "version": "1.1.0",
+      "version_history": [
+        {
+          "version": "1.1.0",
+          "seen_at": "2026-12-13T20:01:23.521Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-13T20:01:23.521Z",
+      "last_seen_sha": "32067f54bd98",
+      "author": "Dev Nww <arasyra.com>",
+      "maintainer": "Dev Nww <arasyra.com>",
+      "sentence": "A simple and efficient tasks managemet library for embedded C++.",
+      "paragraph": "an asynchronous event-driven framework library, work as a tiny operating system for microcontrollers.",
+      "category": "Timing",
+      "architectures": [
+        "*"
+      ],
+      "license": "MIT",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/syraio/SyraUOS-1.1.0.zip",
+      "size": 5504,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2023-01-16T17:12:36Z"
+    }
+  ],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "dunknowcoding/DiFinders",
+        "repository_url": "https://github.com/dunknowcoding/DiFinders",
+        "name": "DiFinders",
+        "version": "0.1.3",
+        "version_history": [
+          {
+            "version": "0.1.1",
+            "seen_at": "2026-06-23T08:52:20Z"
+          },
+          {
+            "version": "0.1.2",
+            "seen_at": "2026-08-02T04:16:50.797Z"
+          },
+          {
+            "version": "0.1.3",
+            "seen_at": "2026-12-13T20:01:23.521Z"
+          }
+        ],
+        "release_count": 3,
+        "first_seen_at": "2026-06-23T08:52:20Z",
+        "last_seen_sha": "8acad620c99d",
+        "author": "dunknowcoding",
+        "maintainer": "dunknowcoding <NiusRobotLab>",
+        "sentence": "Distance, proximity, motion, and ToF sensors for Arduino-compatible boards.",
+        "paragraph": "DiFinders is a lightweight, modular sensor library for Arduino-compatible MCUs: AVR, Renesas UNO R4, ESP32, SAMD, STM32, RP2040/RP2350, ArduinoNRF (nRF52), Adafruit/Mbed Nordic nRF52/nRF53, and more. Drivers cover HC-SR04-style ultrasonics, UART modules (US-100, A02YYUW, TFMini, HLK-LD24xx), Sharp IR, PIR, ST VL53/VL6180 ToF (I2C and SPI), Modbus RS485, and common reseller aliases (TOF050C/200C/400C). Maintained by dunknowcoding for NiusRobotLab.",
+        "category": "Sensors",
+        "architectures": [
+          "*"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/dunknowcoding/DiFinders-0.1.3.zip",
+        "size": 259829,
+        "previous_version": "0.1.2",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-06-22T15:34:36Z"
+      },
+      "old_version": "0.1.2",
+      "new_version": "0.1.3"
+    },
+    {
+      "library": {
+        "repository_name": "flova-platform/flova-sdk",
+        "repository_url": "https://github.com/flova-platform/flova-sdk",
+        "name": "FlovaSDK",
+        "version": "0.7.0",
+        "version_history": [
+          {
+            "version": "0.6.3",
+            "seen_at": "2026-12-11T20:01:42.846Z"
+          },
+          {
+            "version": "0.7.0",
+            "seen_at": "2026-12-13T20:01:23.521Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-12-11T20:01:42.846Z",
+        "last_seen_sha": "9143eb9e2634",
+        "author": "Flova",
+        "maintainer": "Flova",
+        "sentence": "Connect ESP32 and ESP8266 Arduino devices to Flova with bounded local-first datastreams.",
+        "paragraph": "Provides provisioning, secure Device Link transport, persistence, scheduling, and OTA services for ESP32 and ESP8266.",
+        "category": "Communication",
+        "architectures": [
+          "esp32",
+          "esp8266"
+        ],
+        "depends": [
+          "ArduinoJson"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/flova-platform/FlovaSDK-0.7.0.zip",
+        "size": 377227,
+        "previous_version": "0.6.3",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-11-12T11:42:31Z"
+      },
+      "old_version": "0.6.3",
+      "new_version": "0.7.0"
+    },
+    {
+      "library": {
+        "repository_name": "dunknowcoding/INA_series_sensor",
+        "repository_url": "https://github.com/dunknowcoding/INA_series_sensor",
+        "name": "INA Series Sensor",
+        "version": "0.6.0",
+        "version_history": [
+          {
+            "version": "0.5.3",
+            "seen_at": "2026-05-12T08:45:45Z"
+          },
+          {
+            "version": "0.5.4",
+            "seen_at": "2026-06-30T22:37:15.403Z"
+          },
+          {
+            "version": "0.6.0",
+            "seen_at": "2026-12-13T20:01:23.521Z"
+          }
+        ],
+        "release_count": 3,
+        "first_seen_at": "2026-05-12T08:45:45Z",
+        "last_seen_sha": "b4ecf0ac31ac",
+        "author": "dunknowcoding",
+        "maintainer": "dunknowcoding",
+        "sentence": "All-in-one INA-series current/voltage/power monitor library with standalone API and NiusRobotLab_INA_monitor JSONL streaming support.",
+        "paragraph": "Supports INA219/220/226/228/229(SPI)/230-239/740X/3221/2227/4230/4235 including Q1 automotive variants. Two modes: JSONL streaming for the INA_monitor desktop tool, or direct readBusVoltage()/readCurrent()/readPower() API. Multi-platform: AVR, ESP32, ESP8266, RP2040, SAMD, STM32, megaAVR, Renesas, ArduinoNRF (nRF52), Adafruit/Mbed Nordic nRF52/nRF53. 69 ready-to-flash examples.",
+        "category": "Sensors",
+        "architectures": [
+          "*"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/dunknowcoding/INA_Series_Sensor-0.6.0.zip",
+        "size": 210450,
+        "previous_version": "0.5.4",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-06-22T15:33:27Z"
+      },
+      "old_version": "0.5.4",
+      "new_version": "0.6.0"
+    },
+    {
+      "library": {
+        "repository_name": "dunknowcoding/NiusAudio",
+        "repository_url": "https://github.com/dunknowcoding/NiusAudio",
+        "name": "NiusAudio",
+        "version": "0.3.5",
+        "version_history": [
+          {
+            "version": "0.3.1",
+            "seen_at": "2026-07-19T04:14:05.638Z"
+          },
+          {
+            "version": "0.3.2",
+            "seen_at": "2026-07-28T18:26:10.063Z"
+          },
+          {
+            "version": "0.3.3",
+            "seen_at": "2026-07-30T18:27:03.252Z"
+          },
+          {
+            "version": "0.3.5",
+            "seen_at": "2026-12-13T20:01:23.521Z"
+          }
+        ],
+        "release_count": 4,
+        "first_seen_at": "2026-07-19T04:14:05.638Z",
+        "last_seen_sha": "7b235c838ef4",
+        "author": "NiusRobotLab",
+        "maintainer": "NiusRobotLab",
+        "sentence": "Arduino audio library for common codec, ADC, DAC, amplifier, microphone, and wireless audio modules.",
+        "paragraph": "Provides a clean Arduino style API and modular board drivers for common audio modules across ESP32 plus compile-safe RP2040, RP2350, nRF52, STM32, SAMD, Renesas, and AVR families.",
+        "category": "Signal Input/Output",
+        "architectures": [
+          "*"
+        ],
+        "license": "Apache-2.0",
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/dunknowcoding/NiusAudio-0.3.5.zip",
+        "size": 160083,
+        "previous_version": "0.3.3",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-07-19T01:35:29Z"
+      },
+      "old_version": "0.3.3",
+      "new_version": "0.3.5"
+    },
+    {
+      "library": {
+        "repository_name": "dunknowcoding/NiusBus",
+        "repository_url": "https://github.com/dunknowcoding/NiusBus",
+        "name": "NiusBus",
+        "version": "0.2.1",
+        "version_history": [
+          {
+            "version": "0.1.0",
+            "seen_at": "2026-08-23T00:04:13.646Z"
+          },
+          {
+            "version": "0.2.0",
+            "seen_at": "2026-08-26T14:13:38.984Z"
+          },
+          {
+            "version": "0.2.1",
+            "seen_at": "2026-12-13T20:01:23.521Z"
+          }
+        ],
+        "release_count": 3,
+        "first_seen_at": "2026-08-23T00:04:13.646Z",
+        "last_seen_sha": "992410394e2f",
+        "author": "dunknowcoding <NiusRobotLab>",
+        "maintainer": "dunknowcoding <NiusRobotLab>",
+        "sentence": "Drivers for CAN, CAN FD, RS-485 and Ethernet controllers and modules.",
+        "paragraph": "MCP2515, MCP2518FD and ESP32 TWAI CAN, MAX485-family RS-485 with Modbus RTU, W5500 Ethernet with sockets and DHCP, ENC28J60 raw frames, and WIZnet/USR serial bridges. One API per module category, per-bus error codes and lost-packet statistics, no library-owned dynamic allocation, and a 48-board catalog keyed by the silkscreen. Runs on AVR, megaAVR, SAMD, ESP32 and Renesas RA4.",
+        "category": "Communication",
+        "architectures": [
+          "*"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/dunknowcoding/NiusBus-0.2.1.zip",
+        "size": 265775,
+        "previous_version": "0.2.0",
+        "github_stars": 1,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-08-22T21:09:29Z"
+      },
+      "old_version": "0.2.0",
+      "new_version": "0.2.1"
+    },
+    {
+      "library": {
+        "repository_name": "dunknowcoding/NiusCam",
+        "repository_url": "https://github.com/dunknowcoding/NiusCam",
+        "name": "NiusCam",
+        "version": "0.3.0",
+        "version_history": [
+          {
+            "version": "0.1.0",
+            "seen_at": "2026-07-01T20:32:34.966Z"
+          },
+          {
+            "version": "0.2.0",
+            "seen_at": "2026-07-03T00:24:18.708Z"
+          },
+          {
+            "version": "0.3.0",
+            "seen_at": "2026-12-13T20:01:23.521Z"
+          }
+        ],
+        "release_count": 3,
+        "first_seen_at": "2026-07-01T20:32:34.966Z",
+        "last_seen_sha": "a1168f38d166",
+        "author": "dunknowcoding",
+        "maintainer": "dunknowcoding",
+        "sentence": "Typed camera capture, control, storage, and streaming for ESP32 camera modules as AI Thinker, XIAO S3 Sense, ESP32-S3-Cam.",
+        "paragraph": "Provides verified board and optical-module profiles, optional OV5640 direct-PSRAM DMA and autofocus, OV2640 low-light timing, safe frame ownership, capability-aware controls, microSD storage, HTTP/MJPEG and CRC-protected UDP streaming, diagnostics, recovery, and configurable performance profiles on top of Espressif's bundled camera driver.",
+        "category": "Device Control",
+        "architectures": [
+          "esp32"
+        ],
+        "license": "Apache-2.0",
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/dunknowcoding/NiusCam-0.3.0.zip",
+        "size": 99542,
+        "previous_version": "0.2.0",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-07-01T17:50:06Z"
+      },
+      "old_version": "0.2.0",
+      "new_version": "0.3.0"
+    },
+    {
+      "library": {
+        "repository_name": "dunknowcoding/ArduinoNRF-IMU",
+        "repository_url": "https://github.com/dunknowcoding/ArduinoNRF-IMU",
+        "name": "NiusIMU",
+        "version": "0.4.2",
+        "version_history": [
+          {
+            "version": "0.3.0",
+            "seen_at": "2026-06-30T08:57:49Z"
+          },
+          {
+            "version": "0.4.0",
+            "seen_at": "2026-07-25T02:59:15.449Z"
+          },
+          {
+            "version": "0.4.1",
+            "seen_at": "2026-08-26T14:13:38.984Z"
+          },
+          {
+            "version": "0.4.2",
+            "seen_at": "2026-12-13T20:01:23.521Z"
+          }
+        ],
+        "release_count": 4,
+        "first_seen_at": "2026-06-30T08:57:49Z",
+        "last_seen_sha": "cf08958371e3",
+        "author": "NiusRobotLab",
+        "maintainer": "NiusRobotLab",
+        "sentence": "Unified, friendly IMU library with pluggable sensor drivers; runs on AVR, ESP32, ESP8266, RP2040, SAMD, Renesas, and nRF52.",
+        "paragraph": "One common API across every IMU (accel/gyro/mag, units, calibration), plus chip-specific extras. Drivers include MPU, ICM, BMI/BMX055, LSM including LSM6DSV320X high-g, SFLP and AI cores, QMI8658, BNO fusion sensors, pressure sensors, magnetometers, MUMO, and common ecommerce modules.",
+        "category": "Sensors",
+        "architectures": [
+          "*"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/dunknowcoding/NiusIMU-0.4.2.zip",
+        "size": 3285284,
+        "previous_version": "0.4.1",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C",
+        "github_updated_at": "2026-06-30T01:22:59Z"
+      },
+      "old_version": "0.4.1",
+      "new_version": "0.4.2"
+    },
+    {
+      "library": {
+        "repository_name": "dunknowcoding/ArduinoNRF-Thread",
+        "repository_url": "https://github.com/dunknowcoding/ArduinoNRF-Thread",
+        "name": "NiusThread",
+        "version": "0.1.3",
+        "version_history": [
+          {
+            "version": "0.1.2",
+            "seen_at": "2026-06-25T08:48:12Z"
+          },
+          {
+            "version": "0.1.3",
+            "seen_at": "2026-12-13T20:01:23.521Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-06-25T08:48:12Z",
+        "last_seen_sha": "538ca5931949",
+        "author": "dunknowcoding (NiusRobotLab)",
+        "maintainer": "dunknowcoding",
+        "sentence": "Thread (OpenThread) IPv6 mesh networking on the ArduinoNRF nRF52840's native 2.4 GHz radio.",
+        "paragraph": "A full OpenThread FTD stack (vendored, with mbedtls) running on a bare-metal IEEE 802.15.4 driver for the nRF52840's own RADIO peripheral - no SoftDevice, no external module, no nrfx. Form or join a Thread mesh with four calls (begin / setNetwork / start / process), then talk IPv6/UDP across it - or use the built-in CoAP layer (onCoapGet/onCoapPost/coapPost/coapGet) for resource-style control. The dataset and frame counters persist in flash, so nodes re-attach by themselves after a reboot. The complete official OpenThread C API stays available through Thread.instance(). Hardware-verified: two-node mesh (Leader + Child to Router), UDP multicast and CoAP LED control confirmed over the air, settings persistence across reset. Requires the ArduinoNRF board package.",
+        "category": "Communication",
+        "architectures": [
+          "nrf52"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/dunknowcoding/NiusThread-0.1.3.zip",
+        "size": 4337897,
+        "previous_version": "0.1.2",
+        "github_stars": 1,
+        "github_forks": 0,
+        "github_language": "C",
+        "github_updated_at": "2026-06-25T05:29:43Z"
+      },
+      "old_version": "0.1.2",
+      "new_version": "0.1.3"
+    },
+    {
+      "library": {
+        "repository_name": "dunknowcoding/NiusWireless",
+        "repository_url": "https://github.com/dunknowcoding/NiusWireless",
+        "name": "NiusWireless",
+        "version": "0.5.0",
+        "version_history": [
+          {
+            "version": "0.1.0",
+            "seen_at": "2026-07-10T05:16:48.419Z"
+          },
+          {
+            "version": "0.2.2",
+            "seen_at": "2026-07-29T18:18:15.998Z"
+          },
+          {
+            "version": "0.3.0",
+            "seen_at": "2026-07-30T12:30:20.119Z"
+          },
+          {
+            "version": "0.4.0",
+            "seen_at": "2026-08-02T10:30:21.201Z"
+          },
+          {
+            "version": "0.5.0",
+            "seen_at": "2026-12-13T20:01:23.521Z"
+          }
+        ],
+        "release_count": 5,
+        "first_seen_at": "2026-07-10T05:16:48.419Z",
+        "last_seen_sha": "58bc26576fb6",
+        "author": "dunknowcoding",
+        "maintainer": "NiusRobotLab",
+        "sentence": "Unified Arduino driver for RFID-RC522, LoRa, NRF24L01, HC-12, HC-05/06 and PN532.",
+        "paragraph": "Cross-platform Arduino library for wireless and RF modules. Drivers include MFRC522 (RFID/NFC over SPI and I2C, with CUID / UFUID / FUID magic-tag support), RFM9x / RA-01 / RA-02 (LoRa 433 / 470 / 868 / 915 MHz), SX1261 / SX1262 / SX1268, NRF24L01 (+), HC-12 long-range serial, HC-05 / HC-06 Bluetooth SPP, and PN532 NFC. Compatible with AVR, SAMD, ESP32, ESP8266, nRF52, STM32, RP2040 / RP2350, Renesas RA (UNO R4) and more.",
+        "category": "Communication",
+        "architectures": [
+          "*"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/dunknowcoding/NiusWireless-0.5.0.zip",
+        "size": 141766,
+        "previous_version": "0.4.0",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-07-10T00:23:58Z"
+      },
+      "old_version": "0.4.0",
+      "new_version": "0.5.0"
+    },
+    {
+      "library": {
+        "repository_name": "dunknowcoding/ArduinoNRF-Zigbee",
+        "repository_url": "https://github.com/dunknowcoding/ArduinoNRF-Zigbee",
+        "name": "NiusZigbee",
+        "version": "1.0.2",
+        "version_history": [
+          {
+            "version": "1.0.0",
+            "seen_at": "2026-06-30T08:57:51Z"
+          },
+          {
+            "version": "1.0.1",
+            "seen_at": "2026-07-28T18:26:10.063Z"
+          },
+          {
+            "version": "1.0.2",
+            "seen_at": "2026-12-13T20:01:23.521Z"
+          }
+        ],
+        "release_count": 3,
+        "first_seen_at": "2026-06-30T08:57:51Z",
+        "last_seen_sha": "42219c6d344a",
+        "author": "dunknowcoding (NiusRobotLab)",
+        "maintainer": "dunknowcoding",
+        "sentence": "Drive external Zigbee / IEEE 802.15.4 radio modules (CC2530, ...) from an ArduinoNRF nRF52840 board.",
+        "paragraph": "Host-side Zigbee / IEEE 802.15.4 stack for external 2.4 GHz modules over a hardware UART. Ships an SDCC CC2530 MAC/PHY helper firmware (raw 802.15.4 send/receive, hardware PAN/address filtering, Auto ACK, CCA transmit, retries, promiscuous sniffing) and a growing native Zigbee PRO stack on the nRF52840: short-address MAC + association join, active scan + parent selection, AODV route discovery and multi-hop forwarding, AES-CCM* NWK and APS security, end-to-end acked delivery, APS fragmentation, ZDO discovery and network management (Mgmt_Lqi/Rtg), source binding, network-state persistence, Trust-Center key-transport tooling (AES-MMO/HMAC specialized keys) with per-joiner install-code link keys and key rotation, broadcast transaction table, sleepy-end-device queue + keep-alive with the CC2530 v0.5 auto-ACK frame-pending bit, PAN-ID conflict + channel-change network manager, Touchlink + Green Power proxy/sink commissioning over real inter-PAN MAC frames, plus reusable ZCL device clusters and reporting helpers. Flash the module firmware with the ArduinoNRF board package's built-in CC-Debugger - no external TI programmer required. Extensible to more modules and a future Z-Stack backend.",
+        "category": "Communication",
+        "architectures": [
+          "nrf52"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/dunknowcoding/NiusZigbee-1.0.2.zip",
+        "size": 370016,
+        "previous_version": "1.0.1",
+        "github_stars": 3,
+        "github_forks": 1,
+        "github_language": "C++",
+        "github_updated_at": "2026-06-30T02:40:43Z"
+      },
+      "old_version": "1.0.1",
+      "new_version": "1.0.2"
+    },
+    {
+      "library": {
+        "repository_name": "dunknowcoding/RoboServo",
+        "repository_url": "https://github.com/dunknowcoding/RoboServo",
+        "name": "RoboServo",
+        "version": "1.3.0",
+        "version_history": [
+          {
+            "version": "1.1.2",
+            "seen_at": "2026-06-30T22:37:15.403Z"
+          },
+          {
+            "version": "1.2.0",
+            "seen_at": "2026-08-09T04:25:53.076Z"
+          },
+          {
+            "version": "1.3.0",
+            "seen_at": "2026-12-13T20:01:23.521Z"
+          }
+        ],
+        "release_count": 3,
+        "first_seen_at": "2026-06-30T22:37:15.403Z",
+        "last_seen_sha": "839d899b4278",
+        "author": "dunknowcoding",
+        "maintainer": "dunknowcoding",
+        "sentence": "A high-performance servo control library for ESP32, ESP8266, nRF52/nRF53, RP2040, STM32, AVR, UNO R4, UNO Q, and Mbed boards.",
+        "paragraph": "RoboServo provides easy-to-use functions for controlling multiple servos on ESP32 variants, ESP8266, ArduinoNRF nRF52/nRF53 boards, Adafruit/Nordic DK cores, RP2040/RP2350, STM32, AVR (UNO/Nano/Mega), Arduino UNO R4, Arduino UNO Q, and Mbed boards such as Nano 33 BLE. Features include support for 180/270/360 degree servos, grouped servo control, configurable rotation ranges and frequencies (40-400Hz), automatic GPIO validation per variant, and optimized PWM generation with intelligent channel management.",
+        "category": "Device Control",
+        "architectures": [
+          "esp32",
+          "esp8266",
+          "nrf52",
+          "rp2040",
+          "stm32",
+          "avr",
+          "renesas_uno",
+          "mbed_nano",
+          "mbed_portenta",
+          "mbed_rp2040",
+          "mbed_giga",
+          "mbed_nicla",
+          "mbed_opta",
+          "mbed_edge",
+          "mbed_stella",
+          "zephyr"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/dunknowcoding/RoboServo-1.3.0.zip",
+        "size": 61584,
+        "previous_version": "1.2.0",
+        "github_stars": 3,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-06-22T16:14:15Z"
+      },
+      "old_version": "1.2.0",
+      "new_version": "1.3.0"
+    }
+  ],
   "removed_libraries": []
 }

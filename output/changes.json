@@ -1,6 +1,41 @@
 {
-  "since": "2026-12-13T21:01:54.623Z",
-  "new_libraries": [],
+  "since": "2026-12-13T22:01:36.411Z",
+  "new_libraries": [
+    {
+      "repository_name": "njh/ModbusRTUSlaveWithDevId",
+      "repository_url": "https://github.com/njh/ModbusRTUSlaveWithDevId",
+      "name": "ModbusRTUSlaveWithDevId",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-13T22:01:36.411Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-13T22:01:36.411Z",
+      "last_seen_sha": "50ed92904ff9",
+      "author": "Nicholas Humfrey",
+      "maintainer": "Nicholas Humfrey",
+      "sentence": "Modbus RTU slave (server) with support for Read Device Identification.",
+      "paragraph": "A fork of ModbusRTUSlave by CMB27 that adds function code 43 / MEI type 14.",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "depends": [
+        "ModbusADU",
+        "ModbusRTUComm",
+        "ModbusSlaveLogic"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/njh/ModbusRTUSlaveWithDevId-1.0.0.zip",
+      "size": 16494,
+      "github_stars": 1,
+      "github_forks": 0,
+      "github_language": "Python",
+      "github_updated_at": "2026-12-13T21:13:54Z"
+    }
+  ],
   "updated_libraries": [],
   "removed_libraries": []
 }

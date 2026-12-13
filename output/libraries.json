@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-13T21:01:54.732Z",
-  "total_libraries": 10639,
-  "index_etag": "W/\"8be0ebf3303c2ad99d1f7fb8494f291c\"",
-  "index_last_modified": "Sun, 13 Dec 2026 21:00:18 GMT",
+  "enhanced_at": "2026-12-13T22:01:37.953Z",
+  "total_libraries": 10640,
+  "index_etag": "W/\"21bffd8808952591a00ff307388d774a\"",
+  "index_last_modified": "Sun, 13 Dec 2026 22:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -203152,6 +203152,40 @@
       "download_url": "https://github.com/CMB27/ModbusRTUSlave"
     },
     {
+      "repository_name": "njh/ModbusRTUSlaveWithDevId",
+      "repository_url": "https://github.com/njh/ModbusRTUSlaveWithDevId",
+      "name": "ModbusRTUSlaveWithDevId",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-13T22:01:36.411Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-13T22:01:36.411Z",
+      "last_seen_sha": "50ed92904ff9",
+      "author": "Nicholas Humfrey",
+      "maintainer": "Nicholas Humfrey",
+      "sentence": "Modbus RTU slave (server) with support for Read Device Identification.",
+      "paragraph": "A fork of ModbusRTUSlave by CMB27 that adds function code 43 / MEI type 14.",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "depends": [
+        "ModbusADU",
+        "ModbusRTUComm",
+        "ModbusSlaveLogic"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/njh/ModbusRTUSlaveWithDevId-1.0.0.zip",
+      "size": 16494,
+      "github_stars": 1,
+      "github_forks": 0,
+      "github_language": "Python",
+      "github_updated_at": "2026-12-13T21:13:54Z"
+    },
+    {
       "repository_name": "centaq/arduino-modbus-slave-rtu-over-rs485",
       "repository_url": "https://github.com/centaq/arduino-modbus-slave-rtu-over-rs485",
       "name": "ModBusSlave",
@@ -351776,7 +351810,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10434,
-    "total_dependencies": 5888
+    "with_github_metadata": 10435,
+    "total_dependencies": 5891
   }
 }

@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-14T15:01:35.574Z",
+  "enhanced_at": "2026-12-14T16:02:02.002Z",
   "total_libraries": 10642,
-  "index_etag": "W/\"5ab86a778f63540d28cd30474c01806e\"",
-  "index_last_modified": "Mon, 14 Dec 2026 15:00:18 GMT",
+  "index_etag": "W/\"8a56e28cd6c8ec15021413c24462c1fd\"",
+  "index_last_modified": "Mon, 14 Dec 2026 16:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -21380,7 +21380,7 @@
       "repository_name": "agentruntime-io/edge-arduino",
       "repository_url": "https://github.com/agentruntime-io/edge-arduino",
       "name": "AgentRuntimeEdge",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "version_history": [
         {
           "version": "0.1.1",
@@ -21389,27 +21389,32 @@
         {
           "version": "0.2.0",
           "seen_at": "2026-12-12T04:01:56.431Z"
+        },
+        {
+          "version": "0.3.0",
+          "seen_at": "2026-12-14T16:02:01.897Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-12-11T14:02:07.232Z",
-      "last_seen_sha": "69c7ea1247ab",
+      "last_seen_sha": "0056d74e7f0f",
       "author": "AgentRuntime Labs",
       "maintainer": "AgentRuntime Labs",
       "sentence": "Connect a board to AgentRuntime: workflows and agents send it commands, and its events start workflows.",
-      "paragraph": "One outbound TLS WebSocket per device, no tunnel or broker. Declare commands, events and state; the library sends the capability document, answers commands with deduplication and expiry, rate-limits events and reconnects with backoff. Protocol core is board-independent; adapters for ESP32 and Raspberry Pi Pico W / Pico 2 W (Arduino-Pico core) included.",
+      "paragraph": "One outbound TLS WebSocket per device, no tunnel or broker. Declare commands, events and state; the library sends the capability document, answers commands with deduplication and expiry, rate-limits events and reconnects with backoff. Protocol core is board-independent; adapters for ESP32, Raspberry Pi Pico W / Pico 2 W (Arduino-Pico core) and ESP8266 (NodeMCU, Wemos D1 mini) included.",
       "category": "Communication",
       "architectures": [
         "esp32",
-        "rp2040"
+        "rp2040",
+        "esp8266"
       ],
       "depends": [
         "ArduinoJson",
         "WebSockets"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/agentruntime-io/AgentRuntimeEdge-0.2.0.zip",
-      "size": 255653,
-      "previous_version": "0.1.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/agentruntime-io/AgentRuntimeEdge-0.3.0.zip",
+      "size": 271554,
+      "previous_version": "0.2.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -39011,7 +39016,7 @@
       "repository_name": "soosp/AsyncConfigPortal",
       "repository_url": "https://github.com/soosp/AsyncConfigPortal",
       "name": "AsyncConfigPortal",
-      "version": "0.20.0",
+      "version": "0.21.0",
       "version_history": [
         {
           "version": "0.1.0",
@@ -39140,11 +39145,15 @@
         {
           "version": "0.20.0",
           "seen_at": "2026-12-06T22:01:24.376Z"
+        },
+        {
+          "version": "0.21.0",
+          "seen_at": "2026-12-14T16:02:01.897Z"
         }
       ],
-      "release_count": 32,
+      "release_count": 33,
       "first_seen_at": "2026-08-27T00:13:10.829Z",
-      "last_seen_sha": "6f372a9e80e3",
+      "last_seen_sha": "aada22d462a9",
       "author": "Peter Soos",
       "maintainer": "Peter Soos",
       "sentence": "Reusable modular web configuration portal for ESP32 and ESP8266.",
@@ -39161,9 +39170,9 @@
         "ESP Async TCP",
         "HttpDigestAuth"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/soosp/AsyncConfigPortal-0.20.0.zip",
-      "size": 235437,
-      "previous_version": "0.19.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/soosp/AsyncConfigPortal-0.21.0.zip",
+      "size": 236803,
+      "previous_version": "0.20.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -41863,7 +41872,7 @@
       "repository_name": "soosp/AsyncWiFiPortal",
       "repository_url": "https://github.com/soosp/AsyncWiFiPortal",
       "name": "AsyncWiFiPortal",
-      "version": "0.2.2",
+      "version": "0.3.0",
       "version_history": [
         {
           "version": "0.1.0",
@@ -41880,11 +41889,15 @@
         {
           "version": "0.2.2",
           "seen_at": "2026-10-28T20:02:08.360Z"
+        },
+        {
+          "version": "0.3.0",
+          "seen_at": "2026-12-14T16:02:01.897Z"
         }
       ],
-      "release_count": 4,
+      "release_count": 5,
       "first_seen_at": "2026-08-27T00:13:10.829Z",
-      "last_seen_sha": "7df30c556e9b",
+      "last_seen_sha": "502c9e59554b",
       "author": "soosp",
       "maintainer": "soosp",
       "sentence": "Reboot-into-portal Wi-Fi recovery captive portal for ESP32 and ESP8266.",
@@ -41901,9 +41914,9 @@
         "NetworkProfile",
         "Preferences"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/soosp/AsyncWiFiPortal-0.2.2.zip",
-      "size": 40782,
-      "previous_version": "0.2.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/soosp/AsyncWiFiPortal-0.3.0.zip",
+      "size": 42113,
+      "previous_version": "0.2.2",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -285542,7 +285555,7 @@
       "repository_name": "cjproc/SMRT_Acceleration_Expt",
       "repository_url": "https://github.com/cjproc/SMRT_Acceleration_Expt",
       "name": "SMRT_Acceleration_Expt",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "version_history": [
         {
           "version": "0.1.0",
@@ -285551,11 +285564,15 @@
         {
           "version": "0.2.0",
           "seen_at": "2026-12-12T16:01:45.153Z"
+        },
+        {
+          "version": "0.3.0",
+          "seen_at": "2026-12-14T16:02:01.897Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-12-04T06:02:59.264Z",
-      "last_seen_sha": "fde42c128d43",
+      "last_seen_sha": "faa30f189a7d",
       "author": "Connor P <25779697+cjproc@users.noreply.github.com>",
       "maintainer": "Connor P <25779697+cjproc@users.noreply.github.com>>",
       "sentence": "Acceleration experiment controller.",
@@ -285568,9 +285585,9 @@
         "IRremote",
         "U8g2"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/cjproc/SMRT_Acceleration_Expt-0.2.0.zip",
-      "size": 60903,
-      "previous_version": "0.1.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/cjproc/SMRT_Acceleration_Expt-0.3.0.zip",
+      "size": 67208,
+      "previous_version": "0.2.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -340843,7 +340860,7 @@
       "repository_name": "microbotsio/Wavelit",
       "repository_url": "https://github.com/microbotsio/Wavelit",
       "name": "Wavelit",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "version_history": [
         {
           "version": "1.0.0",
@@ -340860,11 +340877,15 @@
         {
           "version": "1.0.3",
           "seen_at": "2026-12-08T20:01:40.552Z"
+        },
+        {
+          "version": "1.0.4",
+          "seen_at": "2026-12-14T16:02:01.897Z"
         }
       ],
-      "release_count": 4,
+      "release_count": 5,
       "first_seen_at": "2026-11-21T12:01:55.526Z",
-      "last_seen_sha": "632e3d665b5b",
+      "last_seen_sha": "1d8014e1e8ae",
       "author": "Microbots <info@microbots.io>",
       "maintainer": "Microbots <info@microbots.io>",
       "sentence": "Wavelit Arduino Library",
@@ -340877,9 +340898,9 @@
         "BLEOTA",
         "Adafruit NeoPixel"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/microbotsio/Wavelit-1.0.3.zip",
-      "size": 466746,
-      "previous_version": "1.0.2",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/microbotsio/Wavelit-1.0.4.zip",
+      "size": 467171,
+      "previous_version": "1.0.3",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C",

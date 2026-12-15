@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-15T15:01:40.580Z",
-  "total_libraries": 10647,
-  "index_etag": "W/\"a07c5b00eadbb6d0702f067bd92aaaf3\"",
-  "index_last_modified": "Tue, 15 Dec 2026 15:00:18 GMT",
+  "enhanced_at": "2026-12-15T16:01:50.067Z",
+  "total_libraries": 10649,
+  "index_etag": "W/\"b82812d57bd9c6c4d1b53a3f3517671f\"",
+  "index_last_modified": "Tue, 15 Dec 2026 16:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -22164,6 +22164,68 @@
         "ArduinoJson"
       ],
       "download_url": "https://github.com/AirNgin/Airngin-stm32-mqtt-client"
+    },
+    {
+      "repository_name": "DevNgin-org/AirNgin-CoAP",
+      "repository_url": "https://github.com/DevNgin-org/AirNgin-CoAP",
+      "name": "AirNgin-CoAP",
+      "version": "0.2.1",
+      "version_history": [
+        {
+          "version": "0.2.1",
+          "seen_at": "2026-12-15T16:01:47.025Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-15T16:01:47.025Z",
+      "last_seen_sha": "807419e1120c",
+      "author": "AirNgin",
+      "maintainer": "AirNgin",
+      "sentence": "AirNgin CoAP client for ESP32 over DTLS-PSK.",
+      "paragraph": "Typed commands, telemetry, clock, device events and optional AES-GCM over DTLS.",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/DevNgin-org/AirNgin_CoAP-0.2.1.zip",
+      "size": 22156,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C",
+      "github_updated_at": "2026-12-15T13:11:45Z"
+    },
+    {
+      "repository_name": "DevNgin-org/AirNgin-CoAP-STM32-LAN",
+      "repository_url": "https://github.com/DevNgin-org/AirNgin-CoAP-STM32-LAN",
+      "name": "AirNgin-CoAP-STM32-LAN",
+      "version": "0.1.0",
+      "version_history": [
+        {
+          "version": "0.1.0",
+          "seen_at": "2026-12-15T16:01:47.025Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-15T16:01:47.025Z",
+      "last_seen_sha": "1f0f108ff4c4",
+      "author": "AirNgin",
+      "maintainer": "AirNgin",
+      "sentence": "Direct AirNgin CoAP client for STM32 over W5100 and W5500 Ethernet.",
+      "paragraph": "DTLS-PSK command polling and feedback with hardware RNG on STM32F429.",
+      "category": "Communication",
+      "architectures": [
+        "stm32"
+      ],
+      "depends": [
+        "Ethernet",
+        "ArduinoJson"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/DevNgin-org/AirNgin_CoAP_STM32_LAN-0.1.0.zip",
+      "size": 869770,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C",
+      "github_updated_at": "2026-12-15T12:14:31Z"
     },
     {
       "repository_name": "DevNgin-org/AirNgin-Arduino",
@@ -76722,7 +76784,7 @@
       "repository_name": "dabshield/DABShield",
       "repository_url": "https://github.com/dabshield/DABShield",
       "name": "DABShield",
-      "version": "2.1.6",
+      "version": "2.2.1",
       "version_history": [
         {
           "version": "2.1.3",
@@ -76739,11 +76801,15 @@
         {
           "version": "2.1.6",
           "seen_at": "2026-12-11T20:01:42.846Z"
+        },
+        {
+          "version": "2.2.1",
+          "seen_at": "2026-12-15T16:01:47.025Z"
         }
       ],
-      "release_count": 4,
+      "release_count": 5,
       "first_seen_at": "2026-06-26T08:24:23Z",
-      "last_seen_sha": "6b9338aff588",
+      "last_seen_sha": "c62bfdb3c1af",
       "author": "Adrian Verity <adrian@dabshield.com>",
       "maintainer": "Adrian Verity <adrian@dabshield.com>",
       "sentence": "Library for controlling DABShield DAB/DAB+/FM digital radio shield",
@@ -76752,9 +76818,9 @@
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/dabshield/DABShield-2.1.6.zip",
-      "size": 198841,
-      "previous_version": "2.1.5",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/dabshield/DABShield-2.2.1.zip",
+      "size": 246227,
+      "previous_version": "2.1.6",
       "github_stars": 21,
       "github_forks": 6,
       "github_language": "C++",
@@ -351675,7 +351741,7 @@
       "repository_name": "dac1e/ZModemNonBlocking",
       "repository_url": "https://github.com/dac1e/ZModemNonBlocking",
       "name": "ZModemNonBlocking",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "version_history": [
         {
           "version": "1.0.0",
@@ -351692,11 +351758,15 @@
         {
           "version": "2.0.0",
           "seen_at": "2026-12-09T20:01:45.060Z"
+        },
+        {
+          "version": "2.1.0",
+          "seen_at": "2026-12-15T16:01:47.025Z"
         }
       ],
-      "release_count": 4,
+      "release_count": 5,
       "first_seen_at": "2026-12-03T02:05:31.245Z",
-      "last_seen_sha": "99c5598a4623",
+      "last_seen_sha": "a98d3a7d3f93",
       "author": "dac1e",
       "maintainer": "dac1e <1692-586@onlinehome.de>",
       "sentence": "ZModem protocol sender and receiver implementation as a non blocking state machine.",
@@ -351705,9 +351775,9 @@
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/dac1e/ZModemNonBlocking-2.0.0.zip",
-      "size": 252212,
-      "previous_version": "1.0.2",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/dac1e/ZModemNonBlocking-2.1.0.zip",
+      "size": 256004,
+      "previous_version": "2.0.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -352243,7 +352313,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10442,
-    "total_dependencies": 5897
+    "with_github_metadata": 10444,
+    "total_dependencies": 5899
   }
 }

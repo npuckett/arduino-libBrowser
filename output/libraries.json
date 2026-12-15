@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-15T17:01:34.071Z",
-  "total_libraries": 10649,
-  "index_etag": "W/\"b82812d57bd9c6c4d1b53a3f3517671f\"",
-  "index_last_modified": "Tue, 15 Dec 2026 17:00:18 GMT",
+  "enhanced_at": "2026-12-15T18:02:15.682Z",
+  "total_libraries": 10650,
+  "index_etag": "W/\"4eb55d5f08f8c19c5cf068d2dc1a583d\"",
+  "index_last_modified": "Tue, 15 Dec 2026 18:00:18 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -21227,7 +21227,7 @@
       "repository_name": "uutzinger/Arduino_AFE44XX",
       "repository_url": "https://github.com/uutzinger/Arduino_AFE44XX",
       "name": "AFE44XX library",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "version_history": [
         {
           "version": "1.0.0",
@@ -21236,11 +21236,15 @@
         {
           "version": "1.0.0",
           "seen_at": "2026-06-30T22:37:15.403Z"
+        },
+        {
+          "version": "1.1.0",
+          "seen_at": "2026-12-15T18:02:14.110Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-03-28T07:55:34Z",
-      "last_seen_sha": "8e9c7bf8b89e",
+      "last_seen_sha": "3ab141255f2e",
       "author": "Urs Utzinger <uutzinger@gmail.com>",
       "maintainer": "Urs Utzinger <uutzinger@gmail.com>",
       "sentence": "Library for the AFE44XX based pulse oximeter",
@@ -21249,8 +21253,11 @@
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/uutzinger/AFE44XX_library-1.0.0.zip",
-      "size": 508259,
+      "depends": [
+        "UUtzinger_logger"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/uutzinger/AFE44XX_library-1.1.0.zip",
+      "size": 507267,
       "previous_version": "1.0.0",
       "github_stars": 2,
       "github_forks": 2,
@@ -50627,7 +50634,7 @@
       "repository_name": "uutzinger/Arduino_BLESerial",
       "repository_url": "https://github.com/uutzinger/Arduino_BLESerial",
       "name": "BLE Serial - NUS",
-      "version": "2.0.1",
+      "version": "2.1.0",
       "version_history": [
         {
           "version": "1.2.0",
@@ -50664,11 +50671,15 @@
         {
           "version": "2.0.1",
           "seen_at": "2026-12-06T22:01:24.376Z"
+        },
+        {
+          "version": "2.1.0",
+          "seen_at": "2026-12-15T18:02:14.110Z"
         }
       ],
-      "release_count": 9,
+      "release_count": 10,
       "first_seen_at": "2026-04-08T08:14:23Z",
-      "last_seen_sha": "5a8277942df6",
+      "last_seen_sha": "2f20fe83935d",
       "author": "Urs Utzinger",
       "maintainer": "Urs Utzinger",
       "sentence": "Library creating a Nordic UART Service on a BLE device. Server mode.",
@@ -50680,9 +50691,9 @@
         "UUtzinger_RingBuffer",
         "UUtzinger_logger"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/uutzinger/BLE_Serial___NUS-2.0.1.zip",
-      "size": 84159,
-      "previous_version": "2.0.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/uutzinger/BLE_Serial___NUS-2.1.0.zip",
+      "size": 86126,
+      "previous_version": "2.0.1",
       "github_stars": 3,
       "github_forks": 2,
       "github_language": "C++",
@@ -105617,7 +105628,7 @@
       "repository_name": "robocre8/EPMC_I2C_Client",
       "repository_url": "https://github.com/robocre8/EPMC_I2C_Client",
       "name": "EPMC_I2C_Client",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "version_history": [
         {
           "version": "1.0.0",
@@ -105626,11 +105637,15 @@
         {
           "version": "1.1.0",
           "seen_at": "2026-06-30T22:37:15.403Z"
+        },
+        {
+          "version": "1.2.0",
+          "seen_at": "2026-12-15T18:02:14.110Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-02-02T08:01:44Z",
-      "last_seen_sha": "57e1896b1fff",
+      "last_seen_sha": "b7077127cb6c",
       "author": "Samuel Obiagba <samuel.c.agba@gmail.com>",
       "maintainer": "Samuel Obiagba <samuel.c.agba@gmail.com>",
       "sentence": "Arduino I2C client library for the Easy PID Motor Controller (EPMC).",
@@ -105641,9 +105656,9 @@
         "esp32",
         "avr"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/robocre8/EPMC_I2C_Client-1.1.0.zip",
-      "size": 11766,
-      "previous_version": "1.0.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/robocre8/EPMC_I2C_Client-1.2.0.zip",
+      "size": 8304,
+      "previous_version": "1.1.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -186016,6 +186031,35 @@
       "download_url": "https://github.com/makerlabvn/Makerlabvn_SimpleMotor.git"
     },
     {
+      "repository_name": "licheez/makers-lln-picosound",
+      "repository_url": "https://github.com/licheez/makers-lln-picosound",
+      "name": "MakersLLN PicoSound",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-15T18:02:14.110Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-15T18:02:14.110Z",
+      "last_seen_sha": "c9c62b7acfff",
+      "author": "MakersLLN",
+      "maintainer": "MakersLLN <contact@makerslln.be>",
+      "sentence": "Lightweight digital sound processing for Arduino.",
+      "paragraph": "PicoSound is designed for educational projects that explore the frequency content of sound.",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "avr"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/licheez/MakersLLN_PicoSound-1.0.0.zip",
+      "size": 45329,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-12T16:04:34Z"
+    },
+    {
       "repository_name": "licheez/makers-lln-mrw",
       "repository_url": "https://github.com/licheez/makers-lln-mrw",
       "name": "MakersLlnMrw",
@@ -232393,7 +232437,7 @@
       "repository_name": "tuhde/Periph-Arduino",
       "repository_url": "https://github.com/tuhde/Periph-Arduino",
       "name": "Periph",
-      "version": "1.7.0",
+      "version": "1.8.0",
       "version_history": [
         {
           "version": "1.2.1",
@@ -232446,11 +232490,15 @@
         {
           "version": "1.7.0",
           "seen_at": "2026-12-12T12:02:19.972Z"
+        },
+        {
+          "version": "1.8.0",
+          "seen_at": "2026-12-15T18:02:14.110Z"
         }
       ],
-      "release_count": 13,
+      "release_count": 14,
       "first_seen_at": "2026-09-25T00:07:26.392Z",
-      "last_seen_sha": "accbfc44f5db",
+      "last_seen_sha": "de5197643aa8",
       "author": "Till Uhde",
       "maintainer": "Till Uhde <till@uhde.com>",
       "sentence": "Peripheral chip drivers for Arduino (I2C/SPI).",
@@ -232459,9 +232507,9 @@
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/tuhde/Periph-1.7.0.zip",
-      "size": 2482949,
-      "previous_version": "1.6.2",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/tuhde/Periph-1.8.0.zip",
+      "size": 2649911,
+      "previous_version": "1.7.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -336402,7 +336450,7 @@
       "repository_name": "uutzinger/logger",
       "repository_url": "https://github.com/uutzinger/logger",
       "name": "UUtzinger_logger",
-      "version": "2.2.1",
+      "version": "3.0.0",
       "version_history": [
         {
           "version": "2.0.0",
@@ -336419,22 +336467,26 @@
         {
           "version": "2.2.1",
           "seen_at": "2026-08-02T00:21:18.637Z"
+        },
+        {
+          "version": "3.0.0",
+          "seen_at": "2026-12-15T18:02:14.110Z"
         }
       ],
-      "release_count": 4,
+      "release_count": 5,
       "first_seen_at": "2026-03-14T07:52:00Z",
-      "last_seen_sha": "8c260d096d1f",
+      "last_seen_sha": "686c59827fd8",
       "author": "Urs Utzinger",
       "maintainer": "Urs Utzinger",
       "sentence": "Library for Arduino logging over Print outputs",
-      "paragraph": "Provides printf-style logging over Serial or another Print output with configurable log levels, LOG, LOGln, LOGI, LOGW, LOGE, LOGD, custom %b binary formatting, optional simple vsnprintf formatting, and optional USE_AUDIO_LOGGING macro conflict avoidance.",
+      "paragraph": "Provides printf-style logging over Serial or another Print output with configurable log levels, LOG, LOGln, LOGI, LOGW, LOGE, LOGD, flash-string support for AVR/ESP8266, optional %b binary formatting, and optional USE_AUDIO_LOGGING macro conflict avoidance.",
       "category": "Other",
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/uutzinger/UUtzinger_logger-2.2.1.zip",
-      "size": 9006,
-      "previous_version": "2.2.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/uutzinger/UUtzinger_logger-3.0.0.zip",
+      "size": 22355,
+      "previous_version": "2.2.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -352313,7 +352365,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10444,
-    "total_dependencies": 5899
+    "with_github_metadata": 10445,
+    "total_dependencies": 5900
   }
 }

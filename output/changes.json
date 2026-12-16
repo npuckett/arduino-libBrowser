@@ -1,6 +1,75 @@
 {
-  "since": "2026-12-16T01:01:27.165Z",
-  "new_libraries": [],
-  "updated_libraries": [],
+  "since": "2026-12-16T02:02:20.535Z",
+  "new_libraries": [
+    {
+      "repository_name": "yvescordier/FastInOut",
+      "repository_url": "https://github.com/yvescordier/FastInOut",
+      "name": "FastInOut",
+      "version": "2.1.0",
+      "version_history": [
+        {
+          "version": "2.1.0",
+          "seen_at": "2026-12-16T02:02:20.535Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-16T02:02:20.535Z",
+      "last_seen_sha": "ef72f00ba238",
+      "author": "Cordier Yves",
+      "maintainer": "Cordier Yves",
+      "sentence": "Accès rapide et portable aux entrées/sorties numériques par manipulation directe des registres matériels.",
+      "paragraph": "Encapsule les broches numériques dans un objet FastInOut pour accélérer la lecture (read), l'écriture (set, reset, write) et le changement de mode (changeMode) sur AVR, SAMD, SAM (Due), NRF5, ESP32, ESP8266, STM32, RP2040 et Renesas RA4M1 (Arduino UNO R4), avec repli automatique sur l'API Arduino standard.",
+      "category": "Device Control",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/yvescordier/FastInOut-2.1.0.zip",
+      "size": 13948,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-15T22:07:47Z"
+    }
+  ],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "ozhantr/DigitLedDisplay",
+        "repository_url": "https://github.com/ozhantr/DigitLedDisplay",
+        "name": "DigitLedDisplay",
+        "version": "1.2.0",
+        "version_history": [
+          {
+            "version": "1.1.0",
+            "seen_at": "2025-07-21T16:23:58Z"
+          },
+          {
+            "version": "1.2.0",
+            "seen_at": "2026-12-16T02:02:20.535Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2025-07-21T16:23:58Z",
+        "last_seen_sha": "bc4d2321a2a5",
+        "author": "Ozhan Duran <ozhantr@hotmail.com>",
+        "maintainer": "Ozhan Duran <ozhantr@hotmail.com>",
+        "sentence": "MAX7219/MAX7221 Digital Tube 7-Segment LED Display Library",
+        "paragraph": "Easy-to-use library for 8 bit 7-segment digital LED display module.",
+        "category": "Display",
+        "architectures": [
+          "*"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/ozhantr/DigitLedDisplay-1.2.0.zip",
+        "size": 14557,
+        "previous_version": "1.1.0",
+        "github_stars": 34,
+        "github_forks": 21,
+        "github_language": "C++",
+        "github_updated_at": "2025-09-14T02:39:19Z"
+      },
+      "old_version": "1.1.0",
+      "new_version": "1.2.0"
+    }
+  ],
   "removed_libraries": []
 }

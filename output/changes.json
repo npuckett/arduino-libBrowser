@@ -1,6 +1,78 @@
 {
-  "since": "2026-12-16T11:01:51.901Z",
-  "new_libraries": [],
-  "updated_libraries": [],
+  "since": "2026-12-16T12:02:42.182Z",
+  "new_libraries": [
+    {
+      "repository_name": "biomixa/powder-scale-kit",
+      "repository_url": "https://github.com/biomixa/powder-scale-kit",
+      "name": "PowderScaleKit",
+      "version": "1.0.1",
+      "version_history": [
+        {
+          "version": "1.0.1",
+          "seen_at": "2026-12-16T12:02:42.182Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-16T12:02:42.182Z",
+      "last_seen_sha": "fa33a9fcbe66",
+      "author": "BIOMIXA <biomixastore@gmail.com>",
+      "maintainer": "BIOMIXA <biomixastore@gmail.com>",
+      "sentence": "Weigh powder by difference with a load cell and count the servings left in the jar.",
+      "paragraph": "Settled-reading detection, scoop and refill events, servings left, and two-point calibration. Works with raw counts from any load cell amplifier such as HX711, NAU7802 or ADS1232. Header only, no heap, no dependencies.",
+      "category": "Sensors",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/biomixa/PowderScaleKit-1.0.1.zip",
+      "size": 8644,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-16T00:48:05Z"
+    }
+  ],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "podaen/open-meteoapi",
+        "repository_url": "https://github.com/podaen/open-meteoapi",
+        "name": "Open-Meteo API",
+        "version": "1.0.2",
+        "version_history": [
+          {
+            "version": "1.0.1",
+            "seen_at": "2026-12-15T14:01:33.546Z"
+          },
+          {
+            "version": "1.0.2",
+            "seen_at": "2026-12-16T12:02:42.182Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-12-15T14:01:33.546Z",
+        "last_seen_sha": "40da1d38d5ec",
+        "author": "Davy P.",
+        "maintainer": "Davy P.",
+        "sentence": "ESP32 library for retrieving current, hourly, and daily weather data from the Open-Meteo API and sync time scheduled.",
+        "paragraph": "Supports current, hourly, and daily weather data, scheduled and configurable through open_meteoapi_config.h. HTTPS certificate verification is supported through a user-provided root CA certificate.",
+        "category": "Communication",
+        "architectures": [
+          "esp32"
+        ],
+        "depends": [
+          "JsonStreamingParser"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/podaen/Open_Meteo_API-1.0.2.zip",
+        "size": 31791,
+        "previous_version": "1.0.1",
+        "github_stars": 1,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-12-13T21:43:26Z"
+      },
+      "old_version": "1.0.1",
+      "new_version": "1.0.2"
+    }
+  ],
   "removed_libraries": []
 }

@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-16T13:01:37.341Z",
-  "total_libraries": 10658,
-  "index_etag": "W/\"1b6b3fb1f6200b203dd5033750c2b194\"",
-  "index_last_modified": "Wed, 16 Dec 2026 13:00:18 GMT",
+  "enhanced_at": "2026-12-16T14:01:48.676Z",
+  "total_libraries": 10660,
+  "index_etag": "W/\"b00ae092a21a50e97bf8d8c77944fb8d\"",
+  "index_last_modified": "Wed, 16 Dec 2026 14:00:18 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -21815,6 +21815,35 @@
       "github_updated_at": "2026-06-04T05:06:20Z"
     },
     {
+      "repository_name": "Gjorgjevikj/Ai-Thinker-RD-03",
+      "repository_url": "https://github.com/Gjorgjevikj/Ai-Thinker-RD-03",
+      "name": "Ai-Thinker-RD-03",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-16T14:01:42.968Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-16T14:01:42.968Z",
+      "last_seen_sha": "45925fbd2d18",
+      "author": "Dejan Gjorgjevikj <dejan.gjorgjevikj@gmail.com>",
+      "maintainer": "Dejan Gjorgjevikj <dejan.gjorgjevikj@gmail.com>",
+      "sentence": "Arduino library for the Ai-Thinker Rd-03 24 GHz FMCW radar sensor (presence, distance, gate energies, RDMap).",
+      "paragraph": "Reads the Normal, Report and Debug (RDMap) output of the Rd-03 through a validating frame parser and configures the module: detection range, disappear delay, trigger and hold threshold per gate, automatic threshold generation, system mode, saving the parameters. Examples for the ESP32-S3, including a serial menu and a web interface. Not for the Rd-03D, Rd-03E or Rd-03 V2, which use other protocols.",
+      "category": "Sensors",
+      "architectures": [
+        "esp32"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Gjorgjevikj/Ai_Thinker_RD_03-1.0.0.zip",
+      "size": 1630094,
+      "github_stars": 12,
+      "github_forks": 4,
+      "github_language": "C++",
+      "github_updated_at": "2026-01-08T21:02:45Z"
+    },
+    {
       "repository_name": "bayeggex/Arduino-AI-Chat-Library",
       "repository_url": "https://github.com/bayeggex/Arduino-AI-Chat-Library",
       "name": "AIChatBot",
@@ -26684,7 +26713,7 @@
       "repository_name": "shorepine/amy",
       "repository_url": "https://github.com/shorepine/amy",
       "name": "AMY Synthesizer",
-      "version": "1.2.225",
+      "version": "1.2.226",
       "version_history": [
         {
           "version": "1.2.18",
@@ -27249,11 +27278,15 @@
         {
           "version": "1.2.225",
           "seen_at": "2026-12-13T18:01:50.083Z"
+        },
+        {
+          "version": "1.2.226",
+          "seen_at": "2026-12-16T14:01:42.968Z"
         }
       ],
-      "release_count": 141,
+      "release_count": 142,
       "first_seen_at": "2026-06-30T08:15:25Z",
-      "last_seen_sha": "480ba16a0815",
+      "last_seen_sha": "be2f66c54bb2",
       "author": "Brian Whitman <brian@variogram.com>, DAn Ellis <dan.ellis@gmail.com>",
       "maintainer": "Brian Whitman <brian@variogram.com>",
       "sentence": "AMY, the Music Synthesizer Library",
@@ -27274,9 +27307,9 @@
         "samd",
         "avr"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/shorepine/AMY_Synthesizer-1.2.225.zip",
-      "size": 44320521,
-      "previous_version": "1.2.224",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/shorepine/AMY_Synthesizer-1.2.226.zip",
+      "size": 44323940,
+      "previous_version": "1.2.225",
       "github_stars": 652,
       "github_forks": 49,
       "github_language": "C",
@@ -60206,6 +60239,38 @@
       "github_forks": 0,
       "github_language": "C++",
       "github_updated_at": "2026-11-18T23:36:39Z"
+    },
+    {
+      "repository_name": "kekyo/boxrig-artifacts",
+      "repository_url": "https://github.com/kekyo/boxrig-artifacts",
+      "name": "boxrig",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-16T14:01:42.968Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-16T14:01:42.968Z",
+      "last_seen_sha": "30e55c65577b",
+      "author": "Kouji Matsui",
+      "maintainer": "Kouji Matsui <k@kekyo.net>",
+      "sentence": "Compact serial log or Unicode VT terminal with optional Kitty graphics for LovyanGFX displays.",
+      "paragraph": "Use ASCII logs by default or enable UTF-8, terminal replies, local scrollback, selection and image rendering when building your sketch.",
+      "category": "Display",
+      "architectures": [
+        "*"
+      ],
+      "depends": [
+        "LovyanGFX"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/kekyo/boxrig-1.0.0.zip",
+      "size": 1132474,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C",
+      "github_updated_at": "2026-12-16T09:41:11Z"
     },
     {
       "repository_name": "bozont/bozontlabsMAX7219",
@@ -111650,7 +111715,7 @@
       "repository_name": "lemmingDev/ESP32-BLE-Gamepad",
       "repository_url": "https://github.com/lemmingDev/ESP32-BLE-Gamepad",
       "name": "ESP32-BLE-Gamepad",
-      "version": "0.8.0",
+      "version": "0.9.1",
       "version_history": [
         {
           "version": "0.7.4",
@@ -111667,11 +111732,15 @@
         {
           "version": "0.8.0",
           "seen_at": "2026-09-17T22:02:27.060Z"
+        },
+        {
+          "version": "0.9.1",
+          "seen_at": "2026-12-16T14:01:42.968Z"
         }
       ],
-      "release_count": 4,
+      "release_count": 5,
       "first_seen_at": "2026-06-29T08:58:14Z",
-      "last_seen_sha": "625cfae5bb24",
+      "last_seen_sha": "5db160e1c9e8",
       "author": "lemmingDev",
       "maintainer": "lemmingDev",
       "sentence": "Bluetooth LE Gamepad library for the ESP32.",
@@ -111683,9 +111752,9 @@
       "depends": [
         "NimBLE-Arduino"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/lemmingDev/ESP32_BLE_Gamepad-0.8.0.zip",
-      "size": 276676,
-      "previous_version": "0.7.5-rc0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/lemmingDev/ESP32_BLE_Gamepad-0.9.1.zip",
+      "size": 276297,
+      "previous_version": "0.8.0",
       "github_stars": 1543,
       "github_forks": 250,
       "github_language": "C++",
@@ -170980,7 +171049,7 @@
       "repository_name": "tgtakaoka/libasm",
       "repository_url": "https://github.com/tgtakaoka/libasm",
       "name": "libasm",
-      "version": "1.6.78",
+      "version": "1.6.79",
       "version_history": [
         {
           "version": "1.6.63",
@@ -171045,11 +171114,15 @@
         {
           "version": "1.6.78",
           "seen_at": "2026-12-15T04:01:45.857Z"
+        },
+        {
+          "version": "1.6.79",
+          "seen_at": "2026-12-16T14:01:42.968Z"
         }
       ],
-      "release_count": 16,
+      "release_count": 17,
       "first_seen_at": "2026-06-30T08:50:14Z",
-      "last_seen_sha": "5df0be3f583a",
+      "last_seen_sha": "d78e22931041",
       "author": "Tadashi G. Takaoka",
       "maintainer": "Tadashi G. Takaoka <tadashi.g.takaoka@gmail.com>",
       "sentence": "Cross assembler and disassembler for retro CPUs",
@@ -171059,9 +171132,9 @@
         "*"
       ],
       "license": "Apache-2.0",
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/tgtakaoka/libasm-1.6.78.zip",
-      "size": 14301676,
-      "previous_version": "1.6.77",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/tgtakaoka/libasm-1.6.79.zip",
+      "size": 14298208,
+      "previous_version": "1.6.78",
       "github_stars": 44,
       "github_forks": 3,
       "github_language": "Assembly",
@@ -178347,7 +178420,7 @@
       "repository_name": "lvgl/lvgl",
       "repository_url": "https://github.com/lvgl/lvgl",
       "name": "lvgl",
-      "version": "9.6.0",
+      "version": "9.6.1",
       "version_history": [
         {
           "version": "9.5.0",
@@ -178356,11 +178429,15 @@
         {
           "version": "9.6.0",
           "seen_at": "2026-09-16T18:03:10.585Z"
+        },
+        {
+          "version": "9.6.1",
+          "seen_at": "2026-12-16T14:01:42.968Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-06-30T08:35:50Z",
-      "last_seen_sha": "9c210d0ec75c",
+      "last_seen_sha": "bd18a7b2f320",
       "author": "kisvegabor",
       "maintainer": "kisvegabor,embeddedt,pete-pjb",
       "sentence": "Full-featured Graphics Library for Embedded Systems",
@@ -178369,9 +178446,9 @@
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/lvgl/lvgl-9.6.0.zip",
-      "size": 115723067,
-      "previous_version": "9.5.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/lvgl/lvgl-9.6.1.zip",
+      "size": 116017161,
+      "previous_version": "9.6.0",
       "github_stars": 23973,
       "github_forks": 4235,
       "github_language": "C",
@@ -224666,16 +224743,20 @@
       "repository_name": "phaseshifted-iot/open-mioty-arduino",
       "repository_url": "https://github.com/phaseshifted-iot/open-mioty-arduino",
       "name": "OpenMioty",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "version_history": [
         {
           "version": "0.1.2",
           "seen_at": "2026-04-16T08:07:59Z"
+        },
+        {
+          "version": "0.1.3",
+          "seen_at": "2026-12-16T14:01:42.968Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-04-16T08:07:59Z",
-      "last_seen_sha": "248890da367b",
+      "last_seen_sha": "5b6e874f41f2",
       "author": "Phaseshifted",
       "maintainer": "OpenMioty Contributors <report issues on GitHub>",
       "sentence": "Open-source mioty® (TS-UNB) protocol library for Arduino platforms",
@@ -224685,15 +224766,17 @@
         "esp32",
         "rp2040"
       ],
-      "github_stars": 4,
-      "github_forks": 2,
-      "github_language": "C++",
-      "github_updated_at": "2026-04-15T10:33:46Z",
       "license": "See LICENSE.md",
       "depends": [
         "RadioLib"
       ],
-      "download_url": "https://github.com/phaseshifted-iot/open-mioty-arduino"
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/phaseshifted-iot/OpenMioty-0.1.3.zip",
+      "size": 95291,
+      "previous_version": "0.1.2",
+      "github_stars": 4,
+      "github_forks": 2,
+      "github_language": "C++",
+      "github_updated_at": "2026-04-15T10:33:46Z"
     },
     {
       "repository_name": "openmrn/OpenMRNLite",
@@ -352674,7 +352757,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10453,
-    "total_dependencies": 5900
+    "with_github_metadata": 10455,
+    "total_dependencies": 5901
   }
 }

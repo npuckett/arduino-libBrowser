@@ -1,6 +1,219 @@
 {
-  "since": "2026-12-16T17:01:07.274Z",
-  "new_libraries": [],
-  "updated_libraries": [],
+  "since": "2026-12-16T18:01:36.512Z",
+  "new_libraries": [
+    {
+      "repository_name": "2ruslan/DeltaMotion",
+      "repository_url": "https://github.com/2ruslan/DeltaMotion",
+      "name": "DeltaMotion",
+      "version": "0.1.0",
+      "version_history": [
+        {
+          "version": "0.1.0",
+          "seen_at": "2026-12-16T18:01:36.512Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-16T18:01:36.512Z",
+      "last_seen_sha": "7f9795bcbbe2",
+      "author": "DeltaMotion contributors",
+      "maintainer": "DeltaMotion contributors",
+      "sentence": "Detect motion from an 8-bit grayscale or luma buffer.",
+      "paragraph": "AB1 Slow. Adaptive background model with a 28x28 grid and optional change mask. PolyForm Noncommercial 1.0.0.",
+      "category": "Data Processing",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/2ruslan/DeltaMotion-0.1.0.zip",
+      "size": 24924,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "Java",
+      "github_updated_at": "2026-12-16T16:26:09Z"
+    }
+  ],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "9456078-source/Danich_SSD130x_Fast",
+        "repository_url": "https://github.com/9456078-source/Danich_SSD130x_Fast",
+        "name": "Danich_SSD130x_Fast",
+        "version": "2.1.0",
+        "version_history": [
+          {
+            "version": "2.0.0",
+            "seen_at": "2026-11-23T18:01:49.221Z"
+          },
+          {
+            "version": "2.1.0",
+            "seen_at": "2026-12-16T18:01:36.512Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-11-23T18:01:49.221Z",
+        "last_seen_sha": "079a950ac001",
+        "author": "Danich (D@nik)",
+        "maintainer": "Danich (D@nik)",
+        "sentence": "Ultra-fast 2-in-1 OLED library (zero-buffer or 1KB smart-dirty buffer) for SSD1306/SSD1309.",
+        "paragraph": "Lightweight and ultra-fast OLED display library built on microWire (AVR) and Wire (ESP32/ESP8266). Supports both zero-buffer streaming mode (0 bytes RAM) and 1KB frame-buffer mode with smart dirty-rectangle update(), pixel-accurate fonts/bitmaps, fixed-point integer formatting without float overhead, Bresenham lines, filled/stroked circles and rectangles, font scaling (1x/2x/4x), and non-blocking pixel-smooth ticker with UTF-8/CP866 auto-detection.",
+        "category": "Display",
+        "architectures": [
+          "*"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/9456078-source/Danich_SSD130x_Fast-2.1.0.zip",
+        "size": 38411,
+        "previous_version": "2.0.0",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C",
+        "github_updated_at": "2026-11-23T15:01:15Z"
+      },
+      "old_version": "2.0.0",
+      "new_version": "2.1.0"
+    },
+    {
+      "library": {
+        "repository_name": "stm32duino/STM32Ethernet",
+        "repository_url": "https://github.com/stm32duino/STM32Ethernet",
+        "name": "STM32duino STM32Ethernet",
+        "version": "1.6.1",
+        "version_history": [
+          {
+            "version": "1.5.0",
+            "seen_at": "2026-05-28T08:56:34Z"
+          },
+          {
+            "version": "1.5.0",
+            "seen_at": "2026-06-30T22:37:15.403Z"
+          },
+          {
+            "version": "1.6.0",
+            "seen_at": "2026-10-22T12:03:51.327Z"
+          },
+          {
+            "version": "1.6.1",
+            "seen_at": "2026-12-16T18:01:36.512Z"
+          }
+        ],
+        "release_count": 4,
+        "first_seen_at": "2026-05-28T08:56:34Z",
+        "last_seen_sha": "9cc360dacb9e",
+        "author": "Various",
+        "maintainer": "STMicroelectronics",
+        "sentence": "Enables network connection (local and Internet) using the STM32 Board.",
+        "paragraph": "With this library you can use the STM32 board to connect to Internet. The library provides both Client and server functionalities. The library permits you to connect to a local network also with DHCP and to resolve DNS. This library depends on the LwIP library.",
+        "category": "Communication",
+        "architectures": [
+          "stm32"
+        ],
+        "depends": [
+          "STM32duino LwIP"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/stm32duino/STM32duino_STM32Ethernet-1.6.1.zip",
+        "size": 77389,
+        "previous_version": "1.6.0",
+        "github_stars": 202,
+        "github_forks": 54,
+        "github_language": "C++",
+        "github_updated_at": "2026-05-27T17:50:15Z"
+      },
+      "old_version": "1.6.0",
+      "new_version": "1.6.1"
+    },
+    {
+      "library": {
+        "repository_name": "stm32duino/STM32SD",
+        "repository_url": "https://github.com/stm32duino/STM32SD",
+        "name": "STM32duino STM32SD",
+        "version": "1.5.1",
+        "version_history": [
+          {
+            "version": "1.4.0",
+            "seen_at": "2026-06-18T09:08:00Z"
+          },
+          {
+            "version": "1.4.0",
+            "seen_at": "2026-06-30T22:37:15.403Z"
+          },
+          {
+            "version": "1.5.0",
+            "seen_at": "2026-07-24T10:38:25.286Z"
+          },
+          {
+            "version": "1.5.1",
+            "seen_at": "2026-12-16T18:01:36.512Z"
+          }
+        ],
+        "release_count": 4,
+        "first_seen_at": "2026-06-18T09:08:00Z",
+        "last_seen_sha": "ca14cf1d697d",
+        "author": "Several",
+        "maintainer": "stm32duino",
+        "sentence": "Enables reading and writing on SD card using SD card slot connected to the SDIO/SDMMC-hardware of the STM32 MCU. For slots connected to SPI-hardware use the standard Arduino SD library.",
+        "paragraph": "Once an SD memory card is connected to SD card slot you are able to create files and read/write on them. You can also move through directories on the SD card.",
+        "category": "Data Storage",
+        "architectures": [
+          "stm32"
+        ],
+        "depends": [
+          "FatFs"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/stm32duino/STM32duino_STM32SD-1.5.1.zip",
+        "size": 49352,
+        "previous_version": "1.5.0",
+        "github_stars": 178,
+        "github_forks": 31,
+        "github_language": "C",
+        "github_updated_at": "2026-06-17T17:52:34Z"
+      },
+      "old_version": "1.5.0",
+      "new_version": "1.5.1"
+    },
+    {
+      "library": {
+        "repository_name": "stm32duino/STM32duinoBLE",
+        "repository_url": "https://github.com/stm32duino/STM32duinoBLE",
+        "name": "STM32duinoBLE",
+        "version": "1.5.1",
+        "version_history": [
+          {
+            "version": "1.4.1",
+            "seen_at": "2025-12-03T07:35:00Z"
+          },
+          {
+            "version": "1.4.2",
+            "seen_at": "2026-07-24T16:30:04.549Z"
+          },
+          {
+            "version": "1.5.0",
+            "seen_at": "2026-08-12T12:13:45.510Z"
+          },
+          {
+            "version": "1.5.1",
+            "seen_at": "2026-12-16T18:01:36.512Z"
+          }
+        ],
+        "release_count": 4,
+        "first_seen_at": "2025-12-03T07:35:00Z",
+        "last_seen_sha": "dbfa2b73fd20",
+        "author": "Arduino, SRA",
+        "maintainer": "stm32duino",
+        "sentence": "Fork of ArduinoBLE library to add the support of STM32WB, SPBTLE-RF, SPBTLE-1S, BLUENRG-M2SP, BLUENRG-LP and BLUENRG-M0 BLE modules.",
+        "paragraph": "This library supports creating a Bluetooth® Low Energy peripheral & central mode.",
+        "category": "Communication",
+        "architectures": [
+          "stm32"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/stm32duino/STM32duinoBLE-1.5.1.zip",
+        "size": 217725,
+        "previous_version": "1.5.0",
+        "github_stars": 21,
+        "github_forks": 22,
+        "github_language": "C++",
+        "github_updated_at": "2026-01-23T01:28:16Z"
+      },
+      "old_version": "1.5.0",
+      "new_version": "1.5.1"
+    }
+  ],
   "removed_libraries": []
 }

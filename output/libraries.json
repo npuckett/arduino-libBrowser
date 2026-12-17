@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-17T07:01:21.967Z",
+  "enhanced_at": "2026-12-17T08:02:31.066Z",
   "total_libraries": 10664,
-  "index_etag": "W/\"0a71d4d42bcdaf0692a473573c1d3d0a\"",
-  "index_last_modified": "Thu, 17 Dec 2026 07:00:19 GMT",
+  "index_etag": "W/\"41127734488e34103b375ba74a5ef19d\"",
+  "index_last_modified": "Thu, 17 Dec 2026 08:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -119833,7 +119833,7 @@
       "repository_name": "tanakamasayuki/EspUsbDevice",
       "repository_url": "https://github.com/tanakamasayuki/EspUsbDevice",
       "name": "EspUsbDevice",
-      "version": "3.4.0",
+      "version": "3.4.1",
       "version_history": [
         {
           "version": "1.0.0",
@@ -119934,11 +119934,15 @@
         {
           "version": "3.4.0",
           "seen_at": "2026-11-25T06:03:15.085Z"
+        },
+        {
+          "version": "3.4.1",
+          "seen_at": "2026-12-17T08:02:30.970Z"
         }
       ],
-      "release_count": 25,
+      "release_count": 26,
       "first_seen_at": "2026-07-01T11:48:44.907Z",
-      "last_seen_sha": "f8d167cccf4c",
+      "last_seen_sha": "9502390795d4",
       "author": "TANAKA Masayuki",
       "maintainer": "TANAKA Masayuki",
       "sentence": "Simple explicit USB Device library for ESP32 Arduino.",
@@ -119947,9 +119951,9 @@
       "architectures": [
         "esp32"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/tanakamasayuki/EspUsbDevice-3.4.0.zip",
-      "size": 1148935,
-      "previous_version": "3.3.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/tanakamasayuki/EspUsbDevice-3.4.1.zip",
+      "size": 1186442,
+      "previous_version": "3.4.0",
       "github_stars": 5,
       "github_forks": 0,
       "github_language": "C++",
@@ -150996,7 +151000,7 @@
       "repository_name": "syntax1269/I2C-microSD-Expansion_Arduino",
       "repository_url": "https://github.com/syntax1269/I2C-microSD-Expansion_Arduino",
       "name": "I2C_microSD_Expansion",
-      "version": "0.1.62",
+      "version": "0.1.64",
       "version_history": [
         {
           "version": "0.1.56",
@@ -151017,22 +151021,26 @@
         {
           "version": "0.1.62",
           "seen_at": "2026-12-13T10:01:20.209Z"
+        },
+        {
+          "version": "0.1.64",
+          "seen_at": "2026-12-17T08:02:30.970Z"
         }
       ],
-      "release_count": 5,
+      "release_count": 6,
       "first_seen_at": "2026-12-11T20:01:42.846Z",
-      "last_seen_sha": "6b766a36c8b4",
+      "last_seen_sha": "2e4aa47e56e5",
       "author": "syntax1269",
       "maintainer": "syntax1269",
       "sentence": "Arduino host library for the I²C microSD Expansion — SD-card storage over just 2 wires (I2C).",
-      "paragraph": "Host-side file API over the I²C microSD Expansion module. Zero heap, fixed buffers, no String. Open files, write/read, list directories and query card info — the module handles the FAT filesystem; your sketch does not.",
+      "paragraph": "Host-side file API over the I²C microSD Expansion module. Zero heap, fixed buffers, no String. Open files, write/read, list directories and query card info — the module handles the FAT16/FAT32/exFAT filesystem; your sketch does not.",
       "category": "Data Storage",
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/syntax1269/I2C_microSD_Expansion-0.1.62.zip",
-      "size": 244742,
-      "previous_version": "0.1.60",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/syntax1269/I2C_microSD_Expansion-0.1.64.zip",
+      "size": 254832,
+      "previous_version": "0.1.62",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -224530,7 +224538,7 @@
       "repository_name": "Open-Embedded-Probe/oep-probe-arduino",
       "repository_url": "https://github.com/Open-Embedded-Probe/oep-probe-arduino",
       "name": "OpenEmbeddedProbe",
-      "version": "0.0.69",
+      "version": "0.0.70",
       "version_history": [
         {
           "version": "0.0.2",
@@ -224751,11 +224759,15 @@
         {
           "version": "0.0.69",
           "seen_at": "2026-12-08T10:01:48.081Z"
+        },
+        {
+          "version": "0.0.70",
+          "seen_at": "2026-12-17T08:02:30.970Z"
         }
       ],
-      "release_count": 55,
+      "release_count": 56,
       "first_seen_at": "2026-09-29T14:02:33.451Z",
-      "last_seen_sha": "5086530b3843",
+      "last_seen_sha": "35cd44235cde",
       "author": "Open Embedded Probe contributors",
       "maintainer": "Open Embedded Probe contributors",
       "sentence": "Open Embedded Probe (OEP): turn an ESP32 / RP2040 / RP2350 board into a debug probe, target console and test fixture that hosts drive through one open protocol.",
@@ -224764,9 +224776,9 @@
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/Open-Embedded-Probe/OpenEmbeddedProbe-0.0.69.zip",
-      "size": 1229952,
-      "previous_version": "0.0.68",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Open-Embedded-Probe/OpenEmbeddedProbe-0.0.70.zip",
+      "size": 1232020,
+      "previous_version": "0.0.69",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",

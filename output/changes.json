@@ -1,6 +1,49 @@
 {
-  "since": "2026-12-17T21:01:26.615Z",
+  "since": "2026-12-17T22:01:25.384Z",
   "new_libraries": [],
-  "updated_libraries": [],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "goBILDA-Official/goBILDA-Pinpoint-Arduino-Library",
+        "repository_url": "https://github.com/goBILDA-Official/goBILDA-Pinpoint-Arduino-Library",
+        "name": "goBILDA Pinpoint",
+        "version": "2.0.0",
+        "version_history": [
+          {
+            "version": "1.0.0",
+            "seen_at": "2026-03-05T07:59:59Z"
+          },
+          {
+            "version": "1.0.0",
+            "seen_at": "2026-06-30T22:37:15.403Z"
+          },
+          {
+            "version": "2.0.0",
+            "seen_at": "2026-12-17T22:01:25.384Z"
+          }
+        ],
+        "release_count": 3,
+        "first_seen_at": "2026-03-05T07:59:59Z",
+        "last_seen_sha": "1d24536b00a3",
+        "author": "goBILDA <tech@gobilda.com>",
+        "maintainer": "goBILDA <tech@gobilda.com>",
+        "sentence": "Arduino library for the goBILDA Pinpoint Odometry Computer with IMU sensor fusion.",
+        "paragraph": "This library provides an easy-to-use interface for communicating with the goBILDA Pinpoint Odometry Computer. It allows you to read encoder and IMU-based position data, retrieve device information, and configure parameters through I2C. Designed for robotics applications, it fuses odometry and inertial data to deliver accurate X/Y position and heading estimates in real time.",
+        "category": "Sensors",
+        "architectures": [
+          "*"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/goBILDA-Official/goBILDA_Pinpoint-2.0.0.zip",
+        "size": 28577,
+        "previous_version": "1.0.0",
+        "github_stars": 3,
+        "github_forks": 1,
+        "github_language": "C++",
+        "github_updated_at": "2026-03-04T22:30:14Z"
+      },
+      "old_version": "1.0.0",
+      "new_version": "2.0.0"
+    }
+  ],
   "removed_libraries": []
 }

@@ -1,6 +1,81 @@
 {
-  "since": "2026-12-17T13:01:14.497Z",
-  "new_libraries": [],
-  "updated_libraries": [],
+  "since": "2026-12-17T14:01:18.748Z",
+  "new_libraries": [
+    {
+      "repository_name": "yvescordier/DataFile",
+      "repository_url": "https://github.com/yvescordier/DataFile",
+      "name": "DataFile",
+      "version": "2.2.0",
+      "version_history": [
+        {
+          "version": "2.2.0",
+          "seen_at": "2026-12-17T14:01:18.748Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-17T14:01:18.748Z",
+      "last_seen_sha": "38021d818580",
+      "author": "Cordier Yves",
+      "maintainer": "Cordier Yves",
+      "sentence": "Lecture de valeurs numériques (entiers et flottants) depuis des fichiers texte sur carte SD avec commentaires et séparateurs.",
+      "paragraph": "Encapsule un objet File (bibliothèque SD) par composition pour extraire entiers positifs, entiers signés et flottants (point, virgule et notation scientifique), ignorer les commentaires de ligne, naviguer avec délimiteurs et repositionner le flux.",
+      "category": "Data Storage",
+      "architectures": [
+        "*"
+      ],
+      "depends": [
+        "SD"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/yvescordier/DataFile-2.2.0.zip",
+      "size": 16082,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-17T09:53:49Z"
+    }
+  ],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "ngandimoun/chrysty-arduino",
+        "repository_url": "https://github.com/ngandimoun/chrysty-arduino",
+        "name": "Chrysty",
+        "version": "0.1.1",
+        "version_history": [
+          {
+            "version": "0.1.0",
+            "seen_at": "2026-12-16T23:01:24.525Z"
+          },
+          {
+            "version": "0.1.1",
+            "seen_at": "2026-12-17T14:01:18.748Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-12-16T23:01:24.525Z",
+        "last_seen_sha": "d4fb1b8a5fe9",
+        "author": "chrysty",
+        "maintainer": "chrysty <support@chrysty.dev>",
+        "sentence": "Make your board a device you talk to in chrysty: commands, readings, events, photos and a 2-second stop.",
+        "paragraph": "Its agent in chrysty runs its commands, reads its readings and tells people when something happens. Over Wi-Fi, Ethernet, a modem of your own, or USB through a computer.",
+        "category": "Communication",
+        "architectures": [
+          "esp32"
+        ],
+        "depends": [
+          "ArduinoJson"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/ngandimoun/Chrysty-0.1.1.zip",
+        "size": 58893,
+        "previous_version": "0.1.0",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-12-16T19:10:11Z"
+      },
+      "old_version": "0.1.0",
+      "new_version": "0.1.1"
+    }
+  ],
   "removed_libraries": []
 }

@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-17T11:01:10.890Z",
-  "total_libraries": 10664,
-  "index_etag": "W/\"f03dca901ee316ecac157ce62602fefe\"",
-  "index_last_modified": "Thu, 17 Dec 2026 11:00:18 GMT",
+  "enhanced_at": "2026-12-17T12:02:03.190Z",
+  "total_libraries": 10665,
+  "index_etag": "W/\"9cedd5d651fd3f1c381e6bc812117f34\"",
+  "index_last_modified": "Thu, 17 Dec 2026 12:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -76225,7 +76225,7 @@
       "repository_name": "cyfney/cyfney-cpp-arduino",
       "repository_url": "https://github.com/cyfney/cyfney-cpp-arduino",
       "name": "cyfney-cpp",
-      "version": "5.3.6",
+      "version": "5.4.1",
       "version_history": [
         {
           "version": "1.0.0",
@@ -76306,11 +76306,15 @@
         {
           "version": "5.3.6",
           "seen_at": "2026-12-07T04:01:57.823Z"
+        },
+        {
+          "version": "5.4.1",
+          "seen_at": "2026-12-17T12:02:01.750Z"
         }
       ],
-      "release_count": 20,
+      "release_count": 21,
       "first_seen_at": "2026-08-26T12:06:00.595Z",
-      "last_seen_sha": "e65542756118",
+      "last_seen_sha": "40c3d330f4a5",
       "author": "anka",
       "maintainer": "anka",
       "sentence": "Reusable C++ utilities and base classes.",
@@ -76320,9 +76324,9 @@
         "*"
       ],
       "license": "MIT",
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/cyfney/cyfney_cpp-5.3.6.zip",
-      "size": 59320,
-      "previous_version": "5.3.5",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/cyfney/cyfney_cpp-5.4.1.zip",
+      "size": 76448,
+      "previous_version": "5.3.6",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -155453,6 +155457,38 @@
         "SD"
       ],
       "download_url": "https://github.com/stevemarple/IniFile"
+    },
+    {
+      "repository_name": "yvescordier/IniFileSD",
+      "repository_url": "https://github.com/yvescordier/IniFileSD",
+      "name": "IniFileSD",
+      "version": "2.3.1",
+      "version_history": [
+        {
+          "version": "2.3.1",
+          "seen_at": "2026-12-17T12:02:01.750Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-17T12:02:01.750Z",
+      "last_seen_sha": "5b724b177940",
+      "author": "Yves Cordier <altituduino@gmail.com>",
+      "maintainer": "Yves Cordier <altituduino@gmail.com>",
+      "sentence": "Lightweight .ini configuration file parser and SD card reader for Arduino.",
+      "paragraph": "Reads and parses key=value configuration files from an SD card into a lightweight linked-list table without heavy dynamic buffers. Includes C-string manipulation utilities (trim, upper, split_in_place) and IPv4 address parsing.",
+      "category": "Data Storage",
+      "architectures": [
+        "*"
+      ],
+      "depends": [
+        "SD"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/yvescordier/IniFileSD-2.3.1.zip",
+      "size": 19409,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-16T21:40:30Z"
     },
     {
       "repository_name": "milad-nikpendar/initAuthorization",
@@ -263066,7 +263102,7 @@
       "repository_name": "chrmlinux/RPINOW",
       "repository_url": "https://github.com/chrmlinux/RPINOW",
       "name": "RPINOW",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "version_history": [
         {
           "version": "1.0.0",
@@ -263075,11 +263111,15 @@
         {
           "version": "1.1.0",
           "seen_at": "2026-12-17T06:02:38.386Z"
+        },
+        {
+          "version": "1.1.1",
+          "seen_at": "2026-12-17T12:02:01.750Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-12-12T08:02:20.690Z",
-      "last_seen_sha": "2bf4d9dd3254",
+      "last_seen_sha": "2d852c7384cf",
       "author": "chrmlinux",
       "maintainer": "chrmlinux",
       "sentence": "ESP-NOW node library for RPINOW / UNQNOW (onboard chip ESP-NOW).",
@@ -263088,9 +263128,9 @@
       "architectures": [
         "esp32"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/chrmlinux/RPINOW-1.1.0.zip",
-      "size": 39735,
-      "previous_version": "1.0.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/chrmlinux/RPINOW-1.1.1.zip",
+      "size": 41004,
+      "previous_version": "1.1.0",
       "github_stars": 1,
       "github_forks": 0,
       "github_language": "Python",
@@ -310592,16 +310632,20 @@
       "repository_name": "sunfounder/arduino-nano-esp32-extension",
       "repository_url": "https://github.com/sunfounder/arduino-nano-esp32-extension",
       "name": "SunFounder Nano ESP32 Extension",
-      "version": "1.0.2",
+      "version": "1.1.0",
       "version_history": [
         {
           "version": "1.0.2",
           "seen_at": "2026-11-30T06:03:52.378Z"
+        },
+        {
+          "version": "1.1.0",
+          "seen_at": "2026-12-17T12:02:01.750Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-11-30T06:03:52.378Z",
-      "last_seen_sha": "815add85676f",
+      "last_seen_sha": "6bc3ae4bff85",
       "author": "SunFounder",
       "maintainer": "SunFounder",
       "sentence": "All-in-one support for the SunFounder Nano ESP32 kit: TFT, camera and SD card.",
@@ -310616,8 +310660,9 @@
         "Adafruit GFX Library",
         "Adafruit ST7735 and ST7789 Library"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/sunfounder/SunFounder_Nano_ESP32_Extension-1.0.2.zip",
-      "size": 23782,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/sunfounder/SunFounder_Nano_ESP32_Extension-1.1.0.zip",
+      "size": 39639,
+      "previous_version": "1.0.2",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -353053,7 +353098,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10459,
-    "total_dependencies": 5905
+    "with_github_metadata": 10460,
+    "total_dependencies": 5906
   }
 }

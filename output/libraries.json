@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-17T17:01:29.164Z",
+  "enhanced_at": "2026-12-17T18:01:16.323Z",
   "total_libraries": 10666,
-  "index_etag": "W/\"13dceaf68b1957088086aa487f200279\"",
-  "index_last_modified": "Thu, 17 Dec 2026 17:00:19 GMT",
+  "index_etag": "W/\"260c8ee48dc9ed1feb1b0f61fa75bee1\"",
+  "index_last_modified": "Thu, 17 Dec 2026 18:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -9263,7 +9263,7 @@
       "repository_name": "adafruit/Adafruit_DAP",
       "repository_url": "https://github.com/adafruit/Adafruit_DAP",
       "name": "Adafruit DAP library",
-      "version": "1.10.0",
+      "version": "1.11.0",
       "version_history": [
         {
           "version": "1.8.3",
@@ -9288,11 +9288,15 @@
         {
           "version": "1.10.0",
           "seen_at": "2026-12-12T06:03:23.072Z"
+        },
+        {
+          "version": "1.11.0",
+          "seen_at": "2026-12-17T18:01:16.222Z"
         }
       ],
-      "release_count": 6,
+      "release_count": 7,
       "first_seen_at": "2025-07-21T16:05:26Z",
-      "last_seen_sha": "a4e3bd12d5f7",
+      "last_seen_sha": "2a14d58e3346",
       "author": "Adafruit",
       "maintainer": "Adafruit <info@adafruit.com>",
       "sentence": "Arduino library for programming ARM Cortex and WCH CH32 microcontrollers",
@@ -9307,9 +9311,9 @@
         "Adafruit TinyUSB Library",
         "SD"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/adafruit/Adafruit_DAP_library-1.10.0.zip",
-      "size": 1609162,
-      "previous_version": "1.9.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/adafruit/Adafruit_DAP_library-1.11.0.zip",
+      "size": 1612017,
+      "previous_version": "1.10.0",
       "github_stars": 80,
       "github_forks": 28,
       "github_language": "C++",
@@ -129707,7 +129711,7 @@
       "repository_name": "flova-platform/flova-sdk",
       "repository_url": "https://github.com/flova-platform/flova-sdk",
       "name": "FlovaSDK",
-      "version": "0.8.0",
+      "version": "1.0.0",
       "version_history": [
         {
           "version": "0.6.3",
@@ -129724,11 +129728,15 @@
         {
           "version": "0.8.0",
           "seen_at": "2026-12-14T12:03:32.438Z"
+        },
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-17T18:01:16.222Z"
         }
       ],
-      "release_count": 4,
+      "release_count": 5,
       "first_seen_at": "2026-12-11T20:01:42.846Z",
-      "last_seen_sha": "e387bca0b6f9",
+      "last_seen_sha": "f452396c50b9",
       "author": "Flova",
       "maintainer": "Flova",
       "sentence": "Connect ESP32 and ESP8266 Arduino devices to Flova with bounded local-first datastreams.",
@@ -129741,9 +129749,9 @@
       "depends": [
         "ArduinoJson"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/flova-platform/FlovaSDK-0.8.0.zip",
-      "size": 379024,
-      "previous_version": "0.7.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/flova-platform/FlovaSDK-1.0.0.zip",
+      "size": 136131,
+      "previous_version": "0.8.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -196478,29 +196486,31 @@
       "repository_name": "code-hoysala/MeshLink",
       "repository_url": "https://github.com/code-hoysala/MeshLink",
       "name": "MeshLink",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "version_history": [
         {
           "version": "1.0.1",
           "seen_at": "2026-10-22T20:02:59.374Z"
+        },
+        {
+          "version": "1.1.0",
+          "seen_at": "2026-12-17T18:01:16.222Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-10-22T20:02:59.374Z",
-      "last_seen_sha": "c8466aa7f2b1",
-      "author": "Code-hoysala",
-      "maintainer": "Code-hoysala",
-      "sentence": "Zero-configuration peer-to-peer communication for Arduino UNO using NRF24L01+.",
-      "paragraph": "Allows AVR-based Arduino boards to exchange short packets using the RF24 library.",
+      "last_seen_sha": "be8f2a0bcccf",
+      "author": "code-hoysala",
+      "maintainer": "code-hoysala <shashankhoysala04@outlook.com>",
+      "sentence": "Peer-to-peer and pathway-configured messaging library with MAC and optional IP/port gateway endpoint support.",
+      "paragraph": "Provides zero-allocation fixed-buffer structures for local and target MAC addresses, optional gateway IP/port metadata, message callbacks, and serial pathway commands.",
       "category": "Communication",
       "architectures": [
-        "avr"
+        "*"
       ],
-      "depends": [
-        "RF24"
-      ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/code-hoysala/MeshLink-1.0.1.zip",
-      "size": 3439,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/code-hoysala/MeshLink-1.1.0.zip",
+      "size": 5105,
+      "previous_version": "1.0.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -353140,6 +353150,6 @@
     "total_categories": 78,
     "total_architectures": 161,
     "with_github_metadata": 10461,
-    "total_dependencies": 5907
+    "total_dependencies": 5906
   }
 }

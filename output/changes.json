@@ -1,6 +1,171 @@
 {
-  "since": "2026-12-17T23:01:20.788Z",
+  "since": "2026-12-18T00:04:12.087Z",
   "new_libraries": [],
-  "updated_libraries": [],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "adafruit/Adafruit_Monster_Eyes",
+        "repository_url": "https://github.com/adafruit/Adafruit_Monster_Eyes",
+        "name": "Adafruit Monster Eyes",
+        "version": "2.4.0",
+        "version_history": [
+          {
+            "version": "2.0.0",
+            "seen_at": "2026-09-23T02:03:40.536Z"
+          },
+          {
+            "version": "2.1.0",
+            "seen_at": "2026-09-24T22:02:26.877Z"
+          },
+          {
+            "version": "2.2.0",
+            "seen_at": "2026-09-25T22:02:39.011Z"
+          },
+          {
+            "version": "2.3.0",
+            "seen_at": "2026-10-08T00:07:06.973Z"
+          },
+          {
+            "version": "2.3.1",
+            "seen_at": "2026-12-11T22:01:35.648Z"
+          },
+          {
+            "version": "2.4.0",
+            "seen_at": "2026-12-18T00:04:12.087Z"
+          }
+        ],
+        "release_count": 6,
+        "first_seen_at": "2026-09-23T02:03:40.536Z",
+        "last_seen_sha": "0aacda7eb69c",
+        "author": "Adafruit Industries",
+        "maintainer": "Adafruit Industries",
+        "sentence": "Animated monster eyes for RP2040/RP2350 and ESP32, on SPI TFT, PicoDVI or parallel RGB666 displays.",
+        "paragraph": "A port of Adafruit M4_Eyes project to an Arduino library with support for more chipsets and display types. Eye appearance is read from config.eye and BMP files on the CIRCUITPY drive, and every attribute can be driven from sketch code.",
+        "category": "Display",
+        "architectures": [
+          "rp2040",
+          "esp32"
+        ],
+        "depends": [
+          "Adafruit GFX Library",
+          "Adafruit BusIO",
+          "Adafruit ST7735 and ST7789 Library",
+          "Adafruit ILI9341",
+          "Adafruit GC9A01A",
+          "PicoDVI - Adafruit Fork",
+          "GFX Library for Arduino",
+          "Adafruit SPIFlash",
+          "SdFat - Adafruit Fork",
+          "Adafruit TinyUSB Library",
+          "ArduinoJson",
+          "Adafruit TSL2585"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/adafruit/Adafruit_Monster_Eyes-2.4.0.zip",
+        "size": 94378,
+        "previous_version": "2.3.1",
+        "github_stars": 1,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-09-22T21:33:33Z"
+      },
+      "old_version": "2.3.1",
+      "new_version": "2.4.0"
+    },
+    {
+      "library": {
+        "repository_name": "podaen/open-meteoapi",
+        "repository_url": "https://github.com/podaen/open-meteoapi",
+        "name": "Open-Meteo API",
+        "version": "1.1.4",
+        "version_history": [
+          {
+            "version": "1.0.1",
+            "seen_at": "2026-12-15T14:01:33.546Z"
+          },
+          {
+            "version": "1.0.2",
+            "seen_at": "2026-12-16T12:02:42.182Z"
+          },
+          {
+            "version": "1.1.0",
+            "seen_at": "2026-12-17T20:01:20.152Z"
+          },
+          {
+            "version": "1.1.4",
+            "seen_at": "2026-12-18T00:04:12.087Z"
+          }
+        ],
+        "release_count": 4,
+        "first_seen_at": "2026-12-15T14:01:33.546Z",
+        "last_seen_sha": "52d44dc27020",
+        "author": "Davy P.",
+        "maintainer": "Davy P.",
+        "sentence": "ESP32 library for retrieving current, hourly, and daily weather data from the Open-Meteo API and sync time scheduled.",
+        "paragraph": "Supports current, hourly, and daily weather data, scheduled and configurable through open_meteoapi_config.h. HTTPS certificate verification is supported through a user-provided root CA certificate.",
+        "category": "Communication",
+        "architectures": [
+          "esp32"
+        ],
+        "depends": [
+          "JsonStreamingParser"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/podaen/Open_Meteo_API-1.1.4.zip",
+        "size": 31297,
+        "previous_version": "1.1.0",
+        "github_stars": 1,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-12-13T21:43:26Z"
+      },
+      "old_version": "1.1.0",
+      "new_version": "1.1.4"
+    },
+    {
+      "library": {
+        "repository_name": "chrmlinux/RPINOW",
+        "repository_url": "https://github.com/chrmlinux/RPINOW",
+        "name": "RPINOW",
+        "version": "1.1.2",
+        "version_history": [
+          {
+            "version": "1.0.0",
+            "seen_at": "2026-12-12T08:02:20.690Z"
+          },
+          {
+            "version": "1.1.0",
+            "seen_at": "2026-12-17T06:02:38.386Z"
+          },
+          {
+            "version": "1.1.1",
+            "seen_at": "2026-12-17T12:02:01.750Z"
+          },
+          {
+            "version": "1.1.2",
+            "seen_at": "2026-12-18T00:04:12.087Z"
+          }
+        ],
+        "release_count": 4,
+        "first_seen_at": "2026-12-12T08:02:20.690Z",
+        "last_seen_sha": "35513d692f9f",
+        "author": "chrmlinux",
+        "maintainer": "chrmlinux",
+        "sentence": "ESP-NOW node library for RPINOW / UNQNOW (onboard chip ESP-NOW).",
+        "paragraph": "Broadcast hello plus unicast to the Pi / UNO Q, whose MAC is learned from the frame header.",
+        "category": "Communication",
+        "architectures": [
+          "esp32"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/chrmlinux/RPINOW-1.1.2.zip",
+        "size": 50552,
+        "previous_version": "1.1.1",
+        "github_stars": 1,
+        "github_forks": 0,
+        "github_language": "Python",
+        "github_updated_at": "2026-12-12T03:46:55Z"
+      },
+      "old_version": "1.1.1",
+      "new_version": "1.1.2"
+    }
+  ],
   "removed_libraries": []
 }

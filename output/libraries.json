@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-18T11:01:19.670Z",
-  "total_libraries": 10670,
-  "index_etag": "W/\"00a6b3658cd7413a5229986d16d78c87\"",
-  "index_last_modified": "Fri, 18 Dec 2026 11:00:19 GMT",
+  "enhanced_at": "2026-12-18T12:02:38.556Z",
+  "total_libraries": 10671,
+  "index_etag": "W/\"367c2029911ed7b9d9d10a7cb2431ee6\"",
+  "index_last_modified": "Fri, 18 Dec 2026 12:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -44232,7 +44232,7 @@
       "repository_name": "autoconnecto/autoconnecto-sdk",
       "repository_url": "https://github.com/autoconnecto/autoconnecto-sdk",
       "name": "AutoconnectoSDK",
-      "version": "1.8.9",
+      "version": "1.8.11",
       "version_history": [
         {
           "version": "1.3.5",
@@ -44381,11 +44381,15 @@
         {
           "version": "1.8.9",
           "seen_at": "2026-11-12T04:01:53.532Z"
+        },
+        {
+          "version": "1.8.11",
+          "seen_at": "2026-12-18T12:02:37.111Z"
         }
       ],
-      "release_count": 37,
+      "release_count": 38,
       "first_seen_at": "2026-06-01T08:49:25Z",
-      "last_seen_sha": "fb52b3978391",
+      "last_seen_sha": "9e8c6708d67c",
       "author": "Autoconnecto",
       "maintainer": "Autoconnecto <https://github.com/autoconnecto/autoconnecto-sdk/issues>",
       "sentence": "ESP32 MQTT and HTTPS IoT client for Autoconnecto - telemetry, attributes, RPC, OTA.",
@@ -44398,9 +44402,9 @@
       "depends": [
         "ArduinoJson"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/autoconnecto/AutoconnectoSDK-1.8.9.zip",
-      "size": 257444,
-      "previous_version": "1.7.101",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/autoconnecto/AutoconnectoSDK-1.8.11.zip",
+      "size": 272775,
+      "previous_version": "1.8.9",
       "github_stars": 1,
       "github_forks": 0,
       "github_language": "C++",
@@ -95647,6 +95651,39 @@
       "github_forks": 0,
       "github_language": "C++",
       "github_updated_at": "2026-10-12T04:42:28Z"
+    },
+    {
+      "repository_name": "dkworks108/DU_UI",
+      "repository_url": "https://github.com/dkworks108/DU_UI",
+      "name": "DU_UI",
+      "version": "1.1.0",
+      "version_history": [
+        {
+          "version": "1.1.0",
+          "seen_at": "2026-12-18T12:02:37.111Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-18T12:02:37.111Z",
+      "last_seen_sha": "0276e15b8eef",
+      "author": "dkworks108 <dkworks108@gmail.com>",
+      "maintainer": "dkworks108 <dkworks108@gmail.com>",
+      "sentence": "Zero-config, safety-first Wi-Fi WebSocket & mDNS UI controller for ESP32 robots (Non-Commercial Use Only).",
+      "paragraph": "Decouples UI rendering from ESP32 firmware. Advertises via mDNS (_duui._tcp.local.), serves a versioned JSON manifest, enforces HMAC-SHA256 challenge-response auth with global exponential lockout, FreeRTOS deadman failsafe, and streams rate-limited telemetry to the dubant CLI. Licensed under PolyForm Noncommercial License 1.0.0.",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "depends": [
+        "WebSockets",
+        "ArduinoJson"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/dkworks108/DU_UI-1.1.0.zip",
+      "size": 21225,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-18T08:21:06Z"
     },
     {
       "repository_name": "logickworkshop/du-ino",
@@ -303704,7 +303741,7 @@
       "repository_name": "steamicc/arduino-steami",
       "repository_url": "https://github.com/steamicc/arduino-steami",
       "name": "STeaMi",
-      "version": "0.78.0",
+      "version": "0.79.0",
       "version_history": [
         {
           "version": "0.26.0",
@@ -303909,11 +303946,15 @@
         {
           "version": "0.78.0",
           "seen_at": "2026-12-17T20:01:20.152Z"
+        },
+        {
+          "version": "0.79.0",
+          "seen_at": "2026-12-18T12:02:37.111Z"
         }
       ],
-      "release_count": 51,
+      "release_count": 52,
       "first_seen_at": "2026-11-24T16:01:44.587Z",
-      "last_seen_sha": "332553978f2a",
+      "last_seen_sha": "ad389b6c89ac",
       "author": "STeaMi contributors",
       "maintainer": "STeaMi contributors",
       "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
@@ -303925,9 +303966,9 @@
       "depends": [
         "STM32duinoBLE"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.78.0.zip",
-      "size": 473947,
-      "previous_version": "0.77.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.79.0.zip",
+      "size": 512071,
+      "previous_version": "0.78.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -353346,7 +353387,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10465,
-    "total_dependencies": 5906
+    "with_github_metadata": 10466,
+    "total_dependencies": 5908
   }
 }

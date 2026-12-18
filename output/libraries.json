@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-18T15:01:14.273Z",
+  "enhanced_at": "2026-12-18T16:01:26.261Z",
   "total_libraries": 10671,
-  "index_etag": "W/\"7997f8e0b710192a82745ee15d8d8d28\"",
-  "index_last_modified": "Fri, 18 Dec 2026 15:00:19 GMT",
+  "index_etag": "W/\"02340b70933ffab6cfff72b24089857c\"",
+  "index_last_modified": "Fri, 18 Dec 2026 16:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -127948,7 +127948,7 @@
       "repository_name": "mobizt/FirebaseClient",
       "repository_url": "https://github.com/mobizt/FirebaseClient",
       "name": "FirebaseClient",
-      "version": "2.2.14",
+      "version": "2.2.15",
       "version_history": [
         {
           "version": "2.2.10",
@@ -127969,11 +127969,15 @@
         {
           "version": "2.2.14",
           "seen_at": "2026-12-18T08:02:34.780Z"
+        },
+        {
+          "version": "2.2.15",
+          "seen_at": "2026-12-18T16:01:26.168Z"
         }
       ],
-      "release_count": 5,
+      "release_count": 6,
       "first_seen_at": "2026-06-30T08:53:26Z",
-      "last_seen_sha": "489ed80d3d6c",
+      "last_seen_sha": "8b343f9152a5",
       "author": "Mobizt",
       "maintainer": "Mobizt <k_suwatchai@hotmail.com>",
       "sentence": "Async Firebase Client library for Arduino",
@@ -127999,9 +128003,9 @@
       "depends": [
         "ESP_SSLClient"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/mobizt/FirebaseClient-2.2.14.zip",
-      "size": 4952162,
-      "previous_version": "2.2.13",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/mobizt/FirebaseClient-2.2.15.zip",
+      "size": 4952160,
+      "previous_version": "2.2.14",
       "github_stars": 273,
       "github_forks": 28,
       "github_language": "C++",
@@ -155581,20 +155585,24 @@
       "repository_name": "yvescordier/IniFileSD",
       "repository_url": "https://github.com/yvescordier/IniFileSD",
       "name": "IniFileSD",
-      "version": "2.3.1",
+      "version": "2.3.2",
       "version_history": [
         {
           "version": "2.3.1",
           "seen_at": "2026-12-17T12:02:01.750Z"
+        },
+        {
+          "version": "2.3.2",
+          "seen_at": "2026-12-18T16:01:26.168Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-12-17T12:02:01.750Z",
-      "last_seen_sha": "5b724b177940",
+      "last_seen_sha": "bb062ca4b9db",
       "author": "Yves Cordier <altituduino@gmail.com>",
       "maintainer": "Yves Cordier <altituduino@gmail.com>",
       "sentence": "Lightweight .ini configuration file parser and SD card reader for Arduino.",
-      "paragraph": "Reads and parses key=value configuration files from an SD card into a lightweight linked-list table without heavy dynamic buffers. Includes C-string manipulation utilities (trim, upper, split_in_place) and IPv4 address parsing.",
+      "paragraph": "Reads and parses key=value configuration files from an SD card into a lightweight linked-list table without heavy dynamic buffers. Includes C-string manipulation utilities (trim, upper, split_in_place) and IPv4/MAC address parsing.",
       "category": "Data Storage",
       "architectures": [
         "*"
@@ -155602,8 +155610,9 @@
       "depends": [
         "SD"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/yvescordier/IniFileSD-2.3.1.zip",
-      "size": 19409,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/yvescordier/IniFileSD-2.3.2.zip",
+      "size": 20955,
+      "previous_version": "2.3.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",

@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-18T05:01:12.909Z",
+  "enhanced_at": "2026-12-18T06:02:45.533Z",
   "total_libraries": 10667,
-  "index_etag": "W/\"2fb452f63f804480b94e988b72ba58f6\"",
-  "index_last_modified": "Fri, 18 Dec 2026 05:00:20 GMT",
+  "index_etag": "W/\"13a836e2fcfd2f77fea888ff859f805c\"",
+  "index_last_modified": "Fri, 18 Dec 2026 06:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -346217,26 +346217,31 @@
       "repository_name": "Wireless-TAG-Maker/WirelessTagTiny",
       "repository_url": "https://github.com/Wireless-TAG-Maker/WirelessTagTiny",
       "name": "WirelessTagTiny",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "version_history": [
         {
           "version": "0.1.0",
           "seen_at": "2026-10-28T08:03:06.438Z"
+        },
+        {
+          "version": "0.2.0",
+          "seen_at": "2026-12-18T06:02:45.433Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-10-28T08:03:06.438Z",
-      "last_seen_sha": "6ab20e0ed289",
+      "last_seen_sha": "2389363e5fc3",
       "author": "Wireless-Tag",
       "maintainer": "Wireless-Tag",
       "sentence": "Board helpers for Wireless-Tag TINY Arduino variants.",
-      "paragraph": "Provides the onboard RGB LED, active-low button, board identity, and SD setup on supported boards. Requires a Wireless-Tag TINY board variant; ESP32-S31 SD is not supported.",
+      "paragraph": "Provides RGB LED control, raw and debounced button input, click and long-press events, board identity, and SD setup on supported boards. Requires a Wireless-Tag TINY variant. ESP32-S31 SD remains unsupported.",
       "category": "Device Control",
       "architectures": [
         "esp32"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/Wireless-TAG-Maker/WirelessTagTiny-0.1.0.zip",
-      "size": 21447,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Wireless-TAG-Maker/WirelessTagTiny-0.2.0.zip",
+      "size": 33792,
+      "previous_version": "0.1.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",

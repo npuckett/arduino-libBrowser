@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-18T09:01:21.918Z",
-  "total_libraries": 10667,
-  "index_etag": "W/\"fdeda105142b40a54a823bc6627b677f\"",
-  "index_last_modified": "Fri, 18 Dec 2026 09:00:19 GMT",
+  "enhanced_at": "2026-12-18T10:01:27.578Z",
+  "total_libraries": 10670,
+  "index_etag": "W/\"00a6b3658cd7413a5229986d16d78c87\"",
+  "index_last_modified": "Fri, 18 Dec 2026 10:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -113331,7 +113331,7 @@
       "repository_name": "tobozo/ESP32-USB-Soft-Host",
       "repository_url": "https://github.com/tobozo/ESP32-USB-Soft-Host",
       "name": "ESP32-USB-Soft-Host",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "version_history": [
         {
           "version": "0.1.5",
@@ -113352,11 +113352,15 @@
         {
           "version": "1.0.0",
           "seen_at": "2026-12-11T20:01:42.846Z"
+        },
+        {
+          "version": "1.1.0",
+          "seen_at": "2026-12-18T10:01:23.327Z"
         }
       ],
-      "release_count": 5,
+      "release_count": 6,
       "first_seen_at": "2026-06-23T08:46:10Z",
-      "last_seen_sha": "c2b62d5f49e4",
+      "last_seen_sha": "0adb34bfcb8a",
       "author": "tobozo <tobozo@noreply.github.com>",
       "maintainer": "tobozo <tobozo@noreply.github.com>",
       "sentence": "\"An Arduino wrapper to @sdima1357's usb_soft_host esp-idf example\"",
@@ -113365,9 +113369,9 @@
       "architectures": [
         "esp32"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/tobozo/ESP32_USB_Soft_Host-1.0.0.zip",
-      "size": 724579,
-      "previous_version": "0.2.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/tobozo/ESP32_USB_Soft_Host-1.1.0.zip",
+      "size": 1256590,
+      "previous_version": "1.0.0",
       "github_stars": 375,
       "github_forks": 54,
       "github_language": "C",
@@ -237114,6 +237118,37 @@
       "download_url": "https://github.com/Init-io/PinScribe"
     },
     {
+      "repository_name": "kururin-ittyan/Pinstream",
+      "repository_url": "https://github.com/kururin-ittyan/Pinstream",
+      "name": "Pinstream",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-18T10:01:23.327Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-18T10:01:23.327Z",
+      "last_seen_sha": "62c7cad55d87",
+      "author": "kururin-ittyan",
+      "maintainer": "kururin-ittyan",
+      "sentence": "C++11 header-only iostream-style pin I/O, servo, and logging library for Arduino.",
+      "paragraph": "Provides stream-like operators (<< / >>) for digital/analog pins, PWM, standard Servo, Kondo Kagaku ICS serial servos, transform pipes, toggle/pulse_in/tie helpers, multilingual compile-time diagnostics (EN/JA/FR/TL/DE), and zero-overhead optional logging across ATmega328P, ATmega32U4, ATmega2560, ESP32, and RP2040.",
+      "category": "Device Control",
+      "architectures": [
+        "avr",
+        "esp32",
+        "rp2040"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/Pinstream-1.0.0.zip",
+      "size": 69145,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-16T01:24:57Z"
+    },
+    {
       "repository_name": "gramedek/pio8255",
       "repository_url": "https://github.com/gramedek/pio8255",
       "name": "PIO8255",
@@ -270710,6 +270745,35 @@
       "github_forks": 0,
       "github_language": "C++",
       "github_updated_at": "2024-11-28T13:14:06Z"
+    },
+    {
+      "repository_name": "Circuit-Digest/SemLabVoice",
+      "repository_url": "https://github.com/Circuit-Digest/SemLabVoice",
+      "name": "SemLabVoice",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-18T10:01:23.327Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-18T10:01:23.327Z",
+      "last_seen_sha": "edffaf723e9f",
+      "author": "SemLab",
+      "maintainer": "Dharageswaran S <dharageswaran@semiconmedia.com>",
+      "sentence": "Use a SemLab AI Voice Module from your own board.",
+      "paragraph": "The module listens, understands and speaks; your board adds its own hardware and tools. Name your relays and sensors as devices of the module, give its AI assistant tools that your sketch answers, and make it speak or listen. Uses no heap and fits 8-bit boards.",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Circuit-Digest/SemLabVoice-1.0.0.zip",
+      "size": 80008,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-18T06:08:00Z"
     },
     {
       "repository_name": "bkwoka/SemVerChecker",
@@ -351250,6 +351314,35 @@
       "github_updated_at": "2025-03-19T05:14:46Z"
     },
     {
+      "repository_name": "YFROBOT-TM/Yfrobot-SPA06-Library",
+      "repository_url": "https://github.com/YFROBOT-TM/Yfrobot-SPA06-Library",
+      "name": "Yfrobot-SPA06-Library",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-18T10:01:23.327Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-18T10:01:23.327Z",
+      "last_seen_sha": "336af04cf3a4",
+      "author": "YFROBOT",
+      "maintainer": "YFROBOT-ZL,<yfrobot@qq.com>",
+      "sentence": "Arduino library for the SPA06-003 barometric pressure and temperature sensor.",
+      "paragraph": "Supports I2C communication with the Goertek SPA06-003 digital pressure sensor. Provides compensated pressure (Pa and hPa), temperature, relative altitude calculation, calibration coefficient reading and register status diagnostics. Works with Arduino UNO and other boards when the sensor module provides 3.3V regulation and I2C level shifting.",
+      "category": "Sensors",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/YFROBOT-TM/Yfrobot_SPA06_Library-1.0.0.zip",
+      "size": 19947,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-17T09:26:51Z"
+    },
+    {
       "repository_name": "YuriiSalimov/YK04_Module",
       "repository_url": "https://github.com/suoapvs/YK04_Module",
       "name": "YK04_Module",
@@ -353253,7 +353346,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10462,
+    "with_github_metadata": 10465,
     "total_dependencies": 5906
   }
 }

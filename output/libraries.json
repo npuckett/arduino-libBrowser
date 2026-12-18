@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-18T19:01:20.554Z",
-  "total_libraries": 10673,
-  "index_etag": "W/\"7b688de0c542f1eec1e389b61801252b\"",
-  "index_last_modified": "Fri, 18 Dec 2026 19:00:20 GMT",
+  "enhanced_at": "2026-12-18T20:01:41.023Z",
+  "total_libraries": 10674,
+  "index_etag": "W/\"a187992aaef6eddb7923cfad35c8ac7a\"",
+  "index_last_modified": "Fri, 18 Dec 2026 20:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -106638,7 +106638,7 @@
       "repository_name": "placidanomaly/ES3C28P",
       "repository_url": "https://github.com/placidanomaly/ES3C28P",
       "name": "ES3C28P",
-      "version": "2.2.0",
+      "version": "2.2.2",
       "version_history": [
         {
           "version": "1.1.0",
@@ -106655,11 +106655,15 @@
         {
           "version": "2.2.0",
           "seen_at": "2026-12-17T04:01:38.728Z"
+        },
+        {
+          "version": "2.2.2",
+          "seen_at": "2026-12-18T20:01:39.506Z"
         }
       ],
-      "release_count": 4,
+      "release_count": 5,
       "first_seen_at": "2026-11-22T20:01:45.388Z",
-      "last_seen_sha": "2d1fb9808a28",
+      "last_seen_sha": "d56dd89fba18",
       "author": "Charles Vaillancourt",
       "maintainer": "Charles Vaillancourt",
       "sentence": "Helper functions to use LVGL with an ES3C28P module",
@@ -106672,9 +106676,9 @@
         "lvgl",
         "TFT_eSPI"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/placidanomaly/ES3C28P-2.2.0.zip",
-      "size": 1798634,
-      "previous_version": "2.1.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/placidanomaly/ES3C28P-2.2.2.zip",
+      "size": 1799397,
+      "previous_version": "2.2.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -173537,6 +173541,35 @@
       "github_forks": 1,
       "github_language": "C++",
       "github_updated_at": "2023-07-03T22:05:29Z"
+    },
+    {
+      "repository_name": "mireabdirashidmire-cloud/LinkBridge",
+      "repository_url": "https://github.com/mireabdirashidmire-cloud/LinkBridge",
+      "name": "LinkBridge",
+      "version": "0.1.0",
+      "version_history": [
+        {
+          "version": "0.1.0",
+          "seen_at": "2026-12-18T20:01:39.506Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-18T20:01:39.506Z",
+      "last_seen_sha": "81474ecd5cab",
+      "author": "Electrominds Engineering",
+      "maintainer": "Electrominds Engineering",
+      "sentence": "Connect ESP32 sketches to the EM-LINK local test page.",
+      "paragraph": "Experimental signed commands and a single digital output helper for trusted local networks.",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/mireabdirashidmire-cloud/LinkBridge-0.1.0.zip",
+      "size": 39383,
+      "github_stars": 1,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-18T18:14:57Z"
     },
     {
       "repository_name": "ivanseidel/LinkedList",
@@ -275498,16 +275531,20 @@
       "repository_name": "ArminJo/ServoEasing",
       "repository_url": "https://github.com/ArminJo/ServoEasing",
       "name": "ServoEasing",
-      "version": "3.6.0",
+      "version": "4.0.0",
       "version_history": [
         {
           "version": "3.6.0",
           "seen_at": "2026-06-11T08:40:25Z"
+        },
+        {
+          "version": "4.0.0",
+          "seen_at": "2026-12-18T20:01:39.506Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-06-11T08:40:25Z",
-      "last_seen_sha": "d7945a932aaa",
+      "last_seen_sha": "3c3ce534875d",
       "author": "Armin Joachimsmeyer",
       "maintainer": "Armin Joachimsmeyer <armin.arduino@gmail.com>",
       "sentence": "Enables smooth servo movement. Linear as well as other (Cubic, Circular, Bounce, Sine, Back, Precision, etc.) ease movements for servos are provided. The Arduino Servo library or PCA9685 servo expanders are supported.",
@@ -275527,11 +275564,13 @@
         "mbed_nano",
         "rp2040"
       ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/ArminJo/ServoEasing-4.0.0.zip",
+      "size": 9836005,
+      "previous_version": "3.6.0",
       "github_stars": 379,
       "github_forks": 49,
       "github_language": "C++",
-      "github_updated_at": "2026-06-10T21:28:09Z",
-      "download_url": "https://github.com/ArminJo/ServoEasing"
+      "github_updated_at": "2026-06-10T21:28:09Z"
     },
     {
       "repository_name": "RoboticsBrno/ServoESP32",
@@ -336889,7 +336928,7 @@
       "repository_name": "uStepper/uStepperS32",
       "repository_url": "https://github.com/uStepper/uStepperS32",
       "name": "uStepperS32",
-      "version": "1.3.1",
+      "version": "1.4.1",
       "version_history": [
         {
           "version": "1.1.0",
@@ -336902,11 +336941,15 @@
         {
           "version": "1.3.1",
           "seen_at": "2026-12-17T10:01:18.807Z"
+        },
+        {
+          "version": "1.4.1",
+          "seen_at": "2026-12-18T20:01:39.506Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2025-07-21T16:33:50Z",
-      "last_seen_sha": "4d6dc04d7c6f",
+      "last_seen_sha": "3784722513e3",
       "author": "uStepper ApS",
       "maintainer": "Thomas Olsen (thomas@ustepper.com)",
       "sentence": "Library offering support for uStepper S32",
@@ -336915,9 +336958,9 @@
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/uStepper/uStepperS32-1.3.1.zip",
-      "size": 6895944,
-      "previous_version": "1.2.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/uStepper/uStepperS32-1.4.1.zip",
+      "size": 6801407,
+      "previous_version": "1.3.1",
       "github_stars": 10,
       "github_forks": 6,
       "github_language": "C++",
@@ -353487,7 +353530,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10468,
+    "with_github_metadata": 10469,
     "total_dependencies": 5908
   }
 }

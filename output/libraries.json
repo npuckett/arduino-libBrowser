@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-19T19:01:03.597Z",
-  "total_libraries": 10684,
-  "index_etag": "W/\"a6204f4f23d130a016a9d3716daad963\"",
-  "index_last_modified": "Sat, 19 Dec 2026 19:00:19 GMT",
+  "enhanced_at": "2026-12-19T20:01:26.287Z",
+  "total_libraries": 10686,
+  "index_etag": "W/\"d050fb475e593f5a71e5d6b89f81b49f\"",
+  "index_last_modified": "Sat, 19 Dec 2026 20:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -143881,16 +143881,20 @@
       "repository_name": "paveldn/HaierProtocol",
       "repository_url": "https://github.com/paveldn/HaierProtocol",
       "name": "HaierProtocol",
-      "version": "0.9.32",
+      "version": "0.9.33",
       "version_history": [
         {
           "version": "0.9.32",
           "seen_at": "2026-05-14T08:41:40Z"
+        },
+        {
+          "version": "0.9.33",
+          "seen_at": "2026-12-19T20:01:23.356Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-05-14T08:41:40Z",
-      "last_seen_sha": "a0064877544c",
+      "last_seen_sha": "5b122de5f87a",
       "author": "Pavlo Dudnytskyi <paveldudn@gmail.com>",
       "maintainer": "Pavlo Dudnytskyi <paveldudn@gmail.com>",
       "sentence": "A library to control Haier smart appliances using serial protocol.",
@@ -143899,12 +143903,14 @@
       "architectures": [
         "*"
       ],
+      "license": "MIT",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/paveldn/HaierProtocol-0.9.33.zip",
+      "size": 74069,
+      "previous_version": "0.9.32",
       "github_stars": 26,
       "github_forks": 3,
       "github_language": "C++",
-      "github_updated_at": "2026-05-14T04:50:14Z",
-      "license": "MIT",
-      "download_url": "https://github.com/paveldn/HaierProtocol"
+      "github_updated_at": "2026-05-14T04:50:14Z"
     },
     {
       "repository_name": "nyampass/HaLake-M5Stack-Library",
@@ -186904,6 +186910,35 @@
       "download_url": "https://github.com/makerlabvn/Makerlabvn_SimpleMotor.git"
     },
     {
+      "repository_name": "licheez/makers-lln-picopulse",
+      "repository_url": "https://github.com/licheez/makers-lln-picopulse",
+      "name": "MakersLLN PicoPulse",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-19T20:01:23.356Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-19T20:01:23.356Z",
+      "last_seen_sha": "20eafc3a987b",
+      "author": "MakersLLN",
+      "maintainer": "MakersLLN <contact@makerslln.be>",
+      "sentence": "Lightweight, non-blocking pulse envelope generator for Arduino.",
+      "paragraph": "Instant attack, gentle decay. PicoPulse converts 8-bit input variations into independent pulse envelopes with Fibonacci-timed decay, using integer arithmetic only.",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "avr"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/licheez/MakersLLN_PicoPulse-1.0.0.zip",
+      "size": 43684,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-19T13:42:02Z"
+    },
+    {
       "repository_name": "licheez/makers-lln-picosonic",
       "repository_url": "https://github.com/licheez/makers-lln-picosonic",
       "name": "MakersLLN PicoSonic",
@@ -224740,7 +224775,7 @@
       "repository_name": "podaen/open-meteoapi",
       "repository_url": "https://github.com/podaen/open-meteoapi",
       "name": "Open-Meteo API",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "version_history": [
         {
           "version": "1.0.1",
@@ -224757,11 +224792,15 @@
         {
           "version": "1.1.4",
           "seen_at": "2026-12-18T00:04:12.087Z"
+        },
+        {
+          "version": "1.1.5",
+          "seen_at": "2026-12-19T20:01:23.356Z"
         }
       ],
-      "release_count": 4,
+      "release_count": 5,
       "first_seen_at": "2026-12-15T14:01:33.546Z",
-      "last_seen_sha": "52d44dc27020",
+      "last_seen_sha": "77efe64ac9c0",
       "author": "Davy P.",
       "maintainer": "Davy P.",
       "sentence": "ESP32 library for retrieving current, hourly, and daily weather data from the Open-Meteo API and sync time scheduled.",
@@ -224773,9 +224812,9 @@
       "depends": [
         "JsonStreamingParser"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/podaen/Open_Meteo_API-1.1.4.zip",
-      "size": 31297,
-      "previous_version": "1.1.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/podaen/Open_Meteo_API-1.1.5.zip",
+      "size": 31891,
+      "previous_version": "1.1.4",
       "github_stars": 1,
       "github_forks": 0,
       "github_language": "C++",
@@ -321839,6 +321878,35 @@
       "download_url": "https://github.com/taraszhylenko/TickerTape7SegmentDisplay"
     },
     {
+      "repository_name": "ENIAC-Tech/tickey-sdk",
+      "repository_url": "https://github.com/ENIAC-Tech/tickey-sdk",
+      "name": "TICKEY",
+      "version": "0.1.0",
+      "version_history": [
+        {
+          "version": "0.1.0",
+          "seen_at": "2026-12-19T20:01:23.356Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-19T20:01:23.356Z",
+      "last_seen_sha": "ef4e64d4c5d8",
+      "author": "ENIAC TECHNOLOGY LIMITED",
+      "maintainer": "ENIAC TECHNOLOGY LIMITED",
+      "sentence": "SDK for genuine TICKEY hardware only.",
+      "paragraph": "Buttons, display, graphics, fonts, NFC, power and external NAND. See LICENSE, LICENSE-PANEL.txt and THIRD_PARTY_NOTICES.txt.",
+      "category": "Device Control",
+      "architectures": [
+        "esp32"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/ENIAC-Tech/TICKEY-0.1.0.zip",
+      "size": 49183748,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-19T16:15:44Z"
+    },
+    {
       "repository_name": "sstaub/TickTwo",
       "repository_url": "https://github.com/sstaub/TickTwo",
       "name": "TickTwo",
@@ -353928,7 +353996,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10479,
+    "with_github_metadata": 10481,
     "total_dependencies": 5917
   }
 }

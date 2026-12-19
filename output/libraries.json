@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-19T11:01:35.189Z",
-  "total_libraries": 10680,
-  "index_etag": "W/\"2865c25839b609de9afcbfd97f2cf106\"",
-  "index_last_modified": "Sat, 19 Dec 2026 11:00:19 GMT",
+  "enhanced_at": "2026-12-19T12:01:46.767Z",
+  "total_libraries": 10681,
+  "index_etag": "W/\"4d788cde61e77e082ca87bb8dc6afc02\"",
+  "index_last_modified": "Sat, 19 Dec 2026 12:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -117945,7 +117945,7 @@
       "repository_name": "francescopace/espectre-arduino",
       "repository_url": "https://github.com/francescopace/espectre-arduino",
       "name": "ESPectre",
-      "version": "3.2.2",
+      "version": "3.2.3",
       "version_history": [
         {
           "version": "3.2.0",
@@ -117958,11 +117958,15 @@
         {
           "version": "3.2.2",
           "seen_at": "2026-11-25T20:01:49.955Z"
+        },
+        {
+          "version": "3.2.3",
+          "seen_at": "2026-12-19T12:01:45.261Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-11-12T02:02:04.366Z",
-      "last_seen_sha": "61eb84189663",
+      "last_seen_sha": "7098cd899f68",
       "author": "Francesco Pace <francesco.pace@espectre.dev>",
       "maintainer": "Francesco Pace <francesco.pace@espectre.dev>",
       "sentence": "Wi-Fi motion detection for ESP32 from channel state information.",
@@ -117971,9 +117975,9 @@
       "architectures": [
         "esp32"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/francescopace/ESPectre-3.2.2.zip",
-      "size": 380568,
-      "previous_version": "3.2.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/francescopace/ESPectre-3.2.3.zip",
+      "size": 403864,
+      "previous_version": "3.2.2",
       "github_stars": 2,
       "github_forks": 0,
       "github_language": "C++",
@@ -120608,7 +120612,7 @@
       "repository_name": "naruttre-hub/ESS_Motion2350Pro",
       "repository_url": "https://github.com/naruttre-hub/ESS_Motion2350Pro",
       "name": "ESS_Motion2350Pro",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "version_history": [
         {
           "version": "0.1.0",
@@ -120617,15 +120621,19 @@
         {
           "version": "0.1.1",
           "seen_at": "2026-12-18T02:02:35.296Z"
+        },
+        {
+          "version": "0.1.2",
+          "seen_at": "2026-12-19T12:01:45.261Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-12-02T10:01:50.909Z",
-      "last_seen_sha": "145e536ba2fd",
+      "last_seen_sha": "82ab8f9e3afd",
       "author": "ESS_Motion2350Pro contributors",
       "maintainer": "naruttre-hub",
       "sentence": "Classroom robot controls for the Cytron MOTION 2350 Pro.",
-      "paragraph": "Drive two or four motors, wait for onboard buttons, read line sensors, and control positional servos with one header.",
+      "paragraph": "Drive two or four motors, wait for onboard buttons, read line sensors, control positional servos, and play buzzer sounds with one header.",
       "category": "Device Control",
       "architectures": [
         "rp2040"
@@ -120633,9 +120641,9 @@
       "depends": [
         "Cytron Motor Drivers Library"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/naruttre-hub/ESS_Motion2350Pro-0.1.1.zip",
-      "size": 59062,
-      "previous_version": "0.1.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/naruttre-hub/ESS_Motion2350Pro-0.1.2.zip",
+      "size": 74222,
+      "previous_version": "0.1.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -166121,6 +166129,35 @@
       "github_forks": 7,
       "github_language": "C++",
       "github_updated_at": "2026-02-28T02:50:00Z"
+    },
+    {
+      "repository_name": "Mahir29Flame/KY040RotaryEncoder",
+      "repository_url": "https://github.com/Mahir29Flame/KY040RotaryEncoder",
+      "name": "KY040RotaryEncoder",
+      "version": "0.1.0",
+      "version_history": [
+        {
+          "version": "0.1.0",
+          "seen_at": "2026-12-19T12:01:45.261Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-19T12:01:45.261Z",
+      "last_seen_sha": "87fa298b7bdc",
+      "author": "Mahir29Flame",
+      "maintainer": "NJ. Mahir (nj29programs29@gmail.com)",
+      "sentence": "A simple KY-040 rotary encoder library.",
+      "paragraph": "Detect clockwise and anticlockwise rotation using configurable GPIO pins.",
+      "category": "Device Control",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Mahir29Flame/KY040RotaryEncoder-0.1.0.zip",
+      "size": 6906,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-18T15:12:12Z"
     },
     {
       "repository_name": "KymoTrace/kymocore",
@@ -237475,28 +237512,34 @@
       "repository_name": "kururin-ittyan/Pinstream",
       "repository_url": "https://github.com/kururin-ittyan/Pinstream",
       "name": "Pinstream",
-      "version": "1.0.0",
+      "version": "1.0.500",
       "version_history": [
         {
           "version": "1.0.0",
           "seen_at": "2026-12-18T10:01:23.327Z"
+        },
+        {
+          "version": "1.0.500",
+          "seen_at": "2026-12-19T12:01:45.261Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-12-18T10:01:23.327Z",
-      "last_seen_sha": "62c7cad55d87",
+      "last_seen_sha": "bfc7ebf73454",
       "author": "kururin-ittyan",
       "maintainer": "kururin-ittyan",
       "sentence": "C++11 header-only iostream-style pin I/O, servo, and logging library for Arduino.",
-      "paragraph": "Provides stream-like operators (<< / >>) for digital/analog pins, PWM, standard Servo, Kondo Kagaku ICS serial servos, transform pipes, toggle/pulse_in/tie helpers, multilingual compile-time diagnostics (EN/JA/FR/TL/DE), and zero-overhead optional logging across ATmega328P, ATmega32U4, ATmega2560, ESP32, and RP2040.",
+      "paragraph": "Provides stream-like operators (<< / >>) for digital/analog pins, PWM, standard Servo, Kondo Kagaku ICS serial servos, transform pipes, toggle/pulse_in/tie helpers, multilingual compile-time diagnostics (EN/JA/FR/TL/DE), and zero-overhead optional logging across ATmega328P, ATmega32U4, ATmega2560, ESP32, RP2040, and Arduino Nano R4.",
       "category": "Device Control",
       "architectures": [
         "avr",
         "esp32",
-        "rp2040"
+        "rp2040",
+        "renesas_uno"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/Pinstream-1.0.0.zip",
-      "size": 69145,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/Pinstream-1.0.500.zip",
+      "size": 70740,
+      "previous_version": "1.0.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -353778,7 +353821,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10475,
+    "with_github_metadata": 10476,
     "total_dependencies": 5916
   }
 }

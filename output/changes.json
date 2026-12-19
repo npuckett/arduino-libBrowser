@@ -1,6 +1,87 @@
 {
-  "since": "2026-12-19T07:01:34.099Z",
+  "since": "2026-12-19T08:01:37.849Z",
   "new_libraries": [],
-  "updated_libraries": [],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "dkworks108/DU_UI",
+        "repository_url": "https://github.com/dkworks108/DU_UI",
+        "name": "DU_UI",
+        "version": "1.2.0",
+        "version_history": [
+          {
+            "version": "1.1.0",
+            "seen_at": "2026-12-18T12:02:37.111Z"
+          },
+          {
+            "version": "1.2.0",
+            "seen_at": "2026-12-19T08:01:37.849Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-12-18T12:02:37.111Z",
+        "last_seen_sha": "6820a25fdcfa",
+        "author": "dkworks108 <dkworks108@gmail.com>",
+        "maintainer": "dkworks108 <dkworks108@gmail.com>",
+        "sentence": "Zero-config, safety-first Wi-Fi WebSocket & mDNS UI controller for ESP32 robots (Non-Commercial Use Only).",
+        "paragraph": "Decouples UI rendering from ESP32 firmware. Advertises via mDNS (_duui._tcp.local.), serves a versioned JSON manifest, enforces HMAC-SHA256 challenge-response auth with global exponential lockout, FreeRTOS deadman failsafe, and streams rate-limited telemetry to the dubant CLI. Licensed under PolyForm Noncommercial License 1.0.0.",
+        "category": "Communication",
+        "architectures": [
+          "esp32"
+        ],
+        "depends": [
+          "WebSockets",
+          "ArduinoJson"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/dkworks108/DU_UI-1.2.0.zip",
+        "size": 31650,
+        "previous_version": "1.1.0",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-12-18T08:21:06Z"
+      },
+      "old_version": "1.1.0",
+      "new_version": "1.2.0"
+    },
+    {
+      "library": {
+        "repository_name": "styropyr0/SensorHub",
+        "repository_url": "https://github.com/styropyr0/SensorHub",
+        "name": "SensorHub",
+        "version": "1.2.0",
+        "version_history": [
+          {
+            "version": "1.0.2",
+            "seen_at": "2025-07-21T16:37:59Z"
+          },
+          {
+            "version": "1.2.0",
+            "seen_at": "2026-12-19T08:01:37.849Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2025-07-21T16:37:59Z",
+        "last_seen_sha": "087f43945889",
+        "author": "Saurav Sajeev",
+        "maintainer": "Saurav Sajeev",
+        "sentence": "Communication and data processing hub for I2C, SPI, 1-Wire, UART, analog, pulse, PWM, DHT and I2S sensors.",
+        "paragraph": "One register interface for I2C and SPI with bit-field access, error codes, retries and debug logging. Also 1-Wire with DS18B20, framed UART sensors, analog oversampling, pulse counting, frequency and PWM capture, PWM output, DHT11/DHT22 and I2S microphones on ESP32. Includes filters, calibration, thresholds, statistics and unit conversion. No heap allocation, integer paths for small boards.",
+        "category": "Sensors",
+        "architectures": [
+          "*"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/styropyr0/SensorHub-1.2.0.zip",
+        "size": 60898,
+        "previous_version": "1.0.2",
+        "github_stars": 8,
+        "github_forks": 1,
+        "github_language": "C++",
+        "github_updated_at": "2026-05-20T11:35:39Z"
+      },
+      "old_version": "1.0.2",
+      "new_version": "1.2.0"
+    }
+  ],
   "removed_libraries": []
 }

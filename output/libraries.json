@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-19T17:01:16.594Z",
-  "total_libraries": 10681,
-  "index_etag": "W/\"c0c00b924d92a78ea29c39a8ba01b816\"",
-  "index_last_modified": "Sat, 19 Dec 2026 17:00:19 GMT",
+  "enhanced_at": "2026-12-19T18:01:35.392Z",
+  "total_libraries": 10684,
+  "index_etag": "W/\"a6204f4f23d130a016a9d3716daad963\"",
+  "index_last_modified": "Sat, 19 Dec 2026 18:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -50707,7 +50707,7 @@
       "repository_name": "uutzinger/Arduino_BLESerial",
       "repository_url": "https://github.com/uutzinger/Arduino_BLESerial",
       "name": "BLE Serial - NUS",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "version_history": [
         {
           "version": "1.2.0",
@@ -50748,11 +50748,15 @@
         {
           "version": "2.1.0",
           "seen_at": "2026-12-15T18:02:14.110Z"
+        },
+        {
+          "version": "2.2.0",
+          "seen_at": "2026-12-19T18:01:31.173Z"
         }
       ],
-      "release_count": 10,
+      "release_count": 11,
       "first_seen_at": "2026-04-08T08:14:23Z",
-      "last_seen_sha": "2f20fe83935d",
+      "last_seen_sha": "3c28efb638be",
       "author": "Urs Utzinger",
       "maintainer": "Urs Utzinger",
       "sentence": "Library creating a Nordic UART Service on a BLE device. Server mode.",
@@ -50764,9 +50768,9 @@
         "UUtzinger_RingBuffer",
         "UUtzinger_logger"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/uutzinger/BLE_Serial___NUS-2.1.0.zip",
-      "size": 86126,
-      "previous_version": "2.0.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/uutzinger/BLE_Serial___NUS-2.2.0.zip",
+      "size": 89079,
+      "previous_version": "2.1.0",
       "github_stars": 3,
       "github_forks": 2,
       "github_language": "C++",
@@ -72771,6 +72775,38 @@
       "download_url": "http://www.thissmarthouse.net/"
     },
     {
+      "repository_name": "arunpalanoor/coolEyes",
+      "repository_url": "https://github.com/arunpalanoor/coolEyes",
+      "name": "coolEyes",
+      "version": "0.1.0",
+      "version_history": [
+        {
+          "version": "0.1.0",
+          "seen_at": "2026-12-19T18:01:31.173Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-19T18:01:31.173Z",
+      "last_seen_sha": "5a05045b9d64",
+      "author": "Arun Palanoor",
+      "maintainer": "Arun Palanoor",
+      "sentence": "Expressive animated eyes for ESP32 colour displays.",
+      "paragraph": "Moods, blinking, glances and smooth transitions, drawn anti-aliased into an RGB565 framebuffer that your sketch sends to any display. Eye styles are swappable.",
+      "category": "Display",
+      "architectures": [
+        "*"
+      ],
+      "depends": [
+        "GFX Library for Arduino"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/arunpalanoor/coolEyes-0.1.0.zip",
+      "size": 8615536,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-19T14:34:50Z"
+    },
+    {
       "repository_name": "CoolNeon/CoolNeon_devshield",
       "repository_url": "https://github.com/CoolNeon/CoolNeon_devshield",
       "name": "CoolNeon DevShield",
@@ -81461,6 +81497,35 @@
       "github_forks": 0,
       "github_language": "C++",
       "github_updated_at": "2024-05-01T13:05:58Z"
+    },
+    {
+      "repository_name": "KanatBaran/DeneyapKart-Compat",
+      "repository_url": "https://github.com/KanatBaran/DeneyapKart-Compat",
+      "name": "DeneyapKart Compat",
+      "version": "0.1.0",
+      "version_history": [
+        {
+          "version": "0.1.0",
+          "seen_at": "2026-12-19T18:01:31.173Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-19T18:01:31.173Z",
+      "last_seen_sha": "c582dbedce71",
+      "author": "Baran Kanat",
+      "maintainer": "Baran Kanat <89746898+KanatBaran@users.noreply.github.com>",
+      "sentence": "Compatibility header providing deneyap.h pin definitions for Deneyap Kart v2 on ESP32-S3 environments.",
+      "paragraph": "Lightweight compatibility wrapper for Deneyap Kart v2 (USB Type-C, ESP32-S3) pin macros so sketches using deneyap.h compile in Wokwi and Arduino environments with the standard esp32 core.",
+      "category": "Device Control",
+      "architectures": [
+        "esp32"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/KanatBaran/DeneyapKart_Compat-0.1.0.zip",
+      "size": 6276,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C",
+      "github_updated_at": "2026-12-19T15:47:12Z"
     },
     {
       "repository_name": "Company-of-Things/deploii-library",
@@ -130865,6 +130930,36 @@
       "github_language": "C++",
       "github_updated_at": "2026-03-20T05:14:29Z",
       "download_url": "https://github.com/chunkysteveo/FortniteAPI"
+    },
+    {
+      "repository_name": "NodeWave-EA/fota-client",
+      "repository_url": "https://github.com/NodeWave-EA/fota-client",
+      "name": "fota-client",
+      "version": "0.1.1",
+      "version_history": [
+        {
+          "version": "0.1.1",
+          "seen_at": "2026-12-19T18:01:31.173Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-19T18:01:31.173Z",
+      "last_seen_sha": "f48237595575",
+      "author": "NodeWave EA",
+      "maintainer": "NodeWave EA <info@nodewave.net>",
+      "sentence": "Portable firmware-over-the-air client for ESP32 and ESP8266.",
+      "paragraph": "A hardware-agnostic C++14 FOTA SDK with native Arduino and ESP-IDF platform adapters, verification, and downgrade protection.",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/NodeWave-EA/fota_client-0.1.1.zip",
+      "size": 229939,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-19T07:32:11Z"
     },
     {
       "repository_name": "NodeWave-EA/FOTA-Client-ESP32",
@@ -353833,7 +353928,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10476,
-    "total_dependencies": 5916
+    "with_github_metadata": 10479,
+    "total_dependencies": 5917
   }
 }

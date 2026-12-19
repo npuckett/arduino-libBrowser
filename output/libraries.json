@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-19T01:01:24.707Z",
+  "enhanced_at": "2026-12-19T02:02:09.273Z",
   "total_libraries": 10677,
-  "index_etag": "W/\"9d9fd735b6bff429b93c95490d54ab7b\"",
-  "index_last_modified": "Sat, 19 Dec 2026 01:00:19 GMT",
+  "index_etag": "W/\"8448f5f93650b1ec12b8403fcecd3c19\"",
+  "index_last_modified": "Sat, 19 Dec 2026 02:00:20 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -106174,7 +106174,7 @@
       "repository_name": "Erqos/EQSP32",
       "repository_url": "https://github.com/Erqos/EQSP32",
       "name": "EQSP32",
-      "version": "1.6.1",
+      "version": "2.0.0",
       "version_history": [
         {
           "version": "1.4.0",
@@ -106199,15 +106199,19 @@
         {
           "version": "1.6.1",
           "seen_at": "2026-11-06T00:04:12.340Z"
+        },
+        {
+          "version": "2.0.0",
+          "seen_at": "2026-12-19T02:02:09.167Z"
         }
       ],
-      "release_count": 6,
+      "release_count": 7,
       "first_seen_at": "2026-06-27T08:01:03Z",
-      "last_seen_sha": "e1b0d63059d7",
+      "last_seen_sha": "fa846f738cd9",
       "author": "Erqos Technologies info@erqos.com",
       "maintainer": "Erqos Technologies",
-      "sentence": "A library for controlling your EQSP32 - ESP32 Industrial IoT Controller.",
-      "paragraph": "This library provides the complete EQSP32 hardware and managed IoT APIs, including local and expansion I/O, MQTT integrations, and EQConnect provisioning.",
+      "sentence": "Library for the EQSP32 industrial controller (ESP32-S3), for Arduino-ESP32 core 3.3.12; on core 2.0.17 use version 1.6.x.",
+      "paragraph": "The complete EQSP32 library: local and expansion I/O, power sensing, serial and RS485, Ethernet, LoRa and the managed IoT (Wi-Fi provisioning with EQConnect, MQTT, OTA). For hardware only, without the IoT and Bluetooth code, use EQSP32_Lite.",
       "category": "Device Control",
       "architectures": [
         "esp32"
@@ -106215,9 +106219,9 @@
       "depends": [
         "RadioLib"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/Erqos/EQSP32-1.6.1.zip",
-      "size": 15177173,
-      "previous_version": "1.6.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Erqos/EQSP32-2.0.0.zip",
+      "size": 2301746,
+      "previous_version": "1.6.1",
       "github_stars": 9,
       "github_forks": 0,
       "github_language": "C++",

@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-19T05:01:18.523Z",
-  "total_libraries": 10677,
-  "index_etag": "W/\"8448f5f93650b1ec12b8403fcecd3c19\"",
-  "index_last_modified": "Sat, 19 Dec 2026 05:00:19 GMT",
+  "enhanced_at": "2026-12-19T06:02:51.165Z",
+  "total_libraries": 10679,
+  "index_etag": "W/\"8f770f9e5be8001fdf67c8ed72851dca\"",
+  "index_last_modified": "Sat, 19 Dec 2026 06:00:18 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -106228,6 +106228,35 @@
       "github_updated_at": "2026-06-26T19:15:10Z"
     },
     {
+      "repository_name": "Erqos/EQSP32_Lite",
+      "repository_url": "https://github.com/Erqos/EQSP32_Lite",
+      "name": "EQSP32_Lite",
+      "version": "2.0.0",
+      "version_history": [
+        {
+          "version": "2.0.0",
+          "seen_at": "2026-12-19T06:02:48.279Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-19T06:02:48.279Z",
+      "last_seen_sha": "8385bd943110",
+      "author": "Erqos Technologies info@erqos.com",
+      "maintainer": "Erqos Technologies",
+      "sentence": "Hardware-only library for the EQSP32 industrial controller (ESP32-S3), for Arduino-ESP32 core 3.3.12.",
+      "paragraph": "EQSP32 local and expansion I/O, power sensing, serial and RS485, Ethernet and the local time, without the library's Wi-Fi, Bluetooth, MQTT, OTA, web or LoRa code, so the program keeps that RAM for its own networking. For the managed IoT and EQConnect, use EQSP32.",
+      "category": "Device Control",
+      "architectures": [
+        "esp32"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Erqos/EQSP32_Lite-2.0.0.zip",
+      "size": 693538,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-19T01:14:38Z"
+    },
+    {
       "repository_name": "gavinlyonsrepo/ER_OLEDM1_CH1115",
       "repository_url": "https://github.com/gavinlyonsrepo/ER_OLEDM1_CH1115",
       "name": "ER_OLEDM1_CH1115",
@@ -201058,16 +201087,20 @@
       "repository_name": "miniiot/miniiot-arduino",
       "repository_url": "https://github.com/miniiot/miniiot-arduino",
       "name": "MiniIot",
-      "version": "2.4.0",
+      "version": "2.4.1",
       "version_history": [
         {
           "version": "2.4.0",
           "seen_at": "2025-12-13T07:41:34Z"
+        },
+        {
+          "version": "2.4.1",
+          "seen_at": "2026-12-19T06:02:48.279Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2025-12-13T07:41:34Z",
-      "last_seen_sha": "5cae09e785c0",
+      "last_seen_sha": "88f78d100d88",
       "author": "天才小坑Bee",
       "maintainer": "admin@dgwht.com",
       "sentence": "用于将esp8266、ESP32、STM32F1设备连接到www.miniiot.top物联网平台。",
@@ -201078,10 +201111,6 @@
         "esp32",
         "stm32"
       ],
-      "github_stars": 0,
-      "github_forks": 0,
-      "github_language": "C++",
-      "github_updated_at": "2025-12-12T09:12:09Z",
       "depends": [
         "PubSubClient",
         "ArduinoJson",
@@ -201089,7 +201118,13 @@
         "EthernetWebServer",
         "STM32duino FreeRTOS"
       ],
-      "download_url": "https://github.com/miniiot/miniiot-arduino.git"
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/miniiot/MiniIot-2.4.1.zip",
+      "size": 37965,
+      "previous_version": "2.4.0",
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2025-12-12T09:12:09Z"
     },
     {
       "repository_name": "CurtoLab/miniMachine",
@@ -230300,6 +230335,35 @@
       "github_updated_at": "2026-06-12T23:43:37Z"
     },
     {
+      "repository_name": "Paymos-labs/arduino-paymos",
+      "repository_url": "https://github.com/Paymos-labs/arduino-paymos",
+      "name": "Paymos",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-19T06:02:48.279Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-19T06:02:48.279Z",
+      "last_seen_sha": "1027dfab36ec",
+      "author": "Paymos Labs <support@paymos.io>",
+      "maintainer": "Paymos Labs <support@paymos.io>",
+      "sentence": "Zero-dependency C++17 Paymos crypto payments signing, webhook verification, and catalog library.",
+      "paragraph": "Custodial crypto payment processor library for USDT, USDC, USD1, DAI (2 decimals), and gold-backed XAUT (6 decimals) across 13 deposit networks and 45 ISO 4217 fiats. Supports canonical HMAC-SHA256 request signing, constant-time dual-v1 X-Webhook-Signature verification, RFC 9457 Problem Details, and -fno-exceptions -fno-rtti embedded targets.",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Paymos-labs/Paymos-1.0.0.zip",
+      "size": 54539,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-19T02:34:25Z"
+    },
+    {
       "repository_name": "MOMIZICH/PBEnhancer",
       "repository_url": "https://github.com/MOMIZICH/PBEnhancer",
       "name": "PBEnhancer",
@@ -254637,16 +254701,20 @@
       "repository_name": "mobizt/ReadyMail",
       "repository_url": "https://github.com/mobizt/ReadyMail",
       "name": "ReadyMail",
-      "version": "0.4.2",
+      "version": "0.4.3",
       "version_history": [
         {
           "version": "0.4.2",
           "seen_at": "2026-06-24T08:30:00Z"
+        },
+        {
+          "version": "0.4.3",
+          "seen_at": "2026-12-19T06:02:48.279Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-06-24T08:30:00Z",
-      "last_seen_sha": "2b174eaf2294",
+      "last_seen_sha": "e8e7d6708dd3",
       "author": "Mobizt",
       "maintainer": "Mobizt <suwatchai@outlook.com>",
       "sentence": "The fast and lightweight async Email client library for Arduino.",
@@ -254666,11 +254734,13 @@
         "rp2040",
         "renesas_uno"
       ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/mobizt/ReadyMail-0.4.3.zip",
+      "size": 627391,
+      "previous_version": "0.4.2",
       "github_stars": 10,
       "github_forks": 0,
-      "github_updated_at": "2026-06-23T15:44:21Z",
-      "download_url": "https://github.com/mobizt/ReadyMail",
-      "github_language": "C++"
+      "github_language": "C++",
+      "github_updated_at": "2026-06-23T15:44:21Z"
     },
     {
       "repository_name": "juanmercadin/ReceptorRF",
@@ -353663,7 +353733,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10472,
+    "with_github_metadata": 10474,
     "total_dependencies": 5916
   }
 }

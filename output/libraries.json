@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-20T03:01:48.008Z",
+  "enhanced_at": "2026-12-20T04:01:34.867Z",
   "total_libraries": 10686,
-  "index_etag": "W/\"2c51e02ae26b4f4fad21127b76be79d1\"",
-  "index_last_modified": "Sun, 20 Dec 2026 03:00:19 GMT",
+  "index_etag": "W/\"abac828bea9fcfefda3827459085982c\"",
+  "index_last_modified": "Sun, 20 Dec 2026 04:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -112490,7 +112490,7 @@
       "repository_name": "PedroFnseca/esp32-http-client",
       "repository_url": "https://github.com/PedroFnseca/esp32-http-client",
       "name": "ESP32-HTTP-Client",
-      "version": "1.10.0",
+      "version": "1.10.1",
       "version_history": [
         {
           "version": "1.0.1",
@@ -112579,22 +112579,26 @@
         {
           "version": "1.10.0",
           "seen_at": "2026-11-13T16:02:00.071Z"
+        },
+        {
+          "version": "1.10.1",
+          "seen_at": "2026-12-20T04:01:34.733Z"
         }
       ],
-      "release_count": 22,
+      "release_count": 23,
       "first_seen_at": "2026-03-31T08:07:40Z",
-      "last_seen_sha": "0b34117a034f",
+      "last_seen_sha": "62a2132fa6ac",
       "author": "Pedro Fonseca",
       "maintainer": "Pedro Fonseca <pedropereira.pp26@gmail.com>",
-      "sentence": "A lightweight, low-allocation, high-performance HTTP client library for ESP32.",
-      "paragraph": "Direct stream-to-variable binding, zero-heap streaming parser for REST, SOAP, GraphQL, and JSON-RPC 2.0 services, and minimal memory footprint.",
+      "sentence": "Zero-heap HTTP/HTTPS client for ESP32 with streaming JSON parse, REST auth, TLS, SOAP, GraphQL, and JSON-RPC 2.0.",
+      "paragraph": "Lightweight HTTP/HTTPS request client for ESP32 (Arduino and PlatformIO). Stream JSON responses directly into C++ variables and structs without ArduinoJson, send POST JSON sensor payloads, authenticate with JWT Bearer/Basic/API Key, validate TLS with setCACert/bundles/mTLS, and connect to SOAP 1.1/1.2, GraphQL, JSON-RPC 2.0, LLM APIs, and stateless MCP HTTP bridges.",
       "category": "Communication",
       "architectures": [
         "esp32"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/PedroFnseca/ESP32_HTTP_Client-1.10.0.zip",
-      "size": 5937940,
-      "previous_version": "1.9.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/PedroFnseca/ESP32_HTTP_Client-1.10.1.zip",
+      "size": 6142102,
+      "previous_version": "1.10.0",
       "github_stars": 3,
       "github_forks": 0,
       "github_language": "C++",

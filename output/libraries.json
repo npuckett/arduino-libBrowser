@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-20T17:01:31.657Z",
-  "total_libraries": 10689,
-  "index_etag": "W/\"b549a0fa7da3035551a0259e86715e62\"",
-  "index_last_modified": "Sun, 20 Dec 2026 17:00:19 GMT",
+  "enhanced_at": "2026-12-20T18:01:27.860Z",
+  "total_libraries": 10690,
+  "index_etag": "W/\"3b891c5d2a26a2ee27788b4686373756\"",
+  "index_last_modified": "Sun, 20 Dec 2026 18:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -150530,7 +150530,7 @@
       "repository_name": "nikolaindustry/hyperwisor-iot-arduino-library",
       "repository_url": "https://github.com/nikolaindustry/hyperwisor-iot-arduino-library",
       "name": "Hyperwisor-IOT",
-      "version": "3.4.0",
+      "version": "3.5.0",
       "version_history": [
         {
           "version": "3.0.0",
@@ -150547,11 +150547,15 @@
         {
           "version": "3.4.0",
           "seen_at": "2026-12-06T06:02:57.996Z"
+        },
+        {
+          "version": "3.5.0",
+          "seen_at": "2026-12-20T18:01:26.360Z"
         }
       ],
-      "release_count": 4,
+      "release_count": 5,
       "first_seen_at": "2026-08-12T00:13:17.171Z",
-      "last_seen_sha": "5c07feb34d6c",
+      "last_seen_sha": "0625cfdb0e25",
       "author": "NIKOLAINDUSTRY",
       "maintainer": "NIKOLAINDUSTRY <support@nikolaindustry.com>",
       "sentence": "Connect an ESP32 to the Hyperwisor IoT platform in a few lines.",
@@ -150564,9 +150568,9 @@
         "ArduinoJson",
         "WebSockets"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/nikolaindustry/Hyperwisor_IOT-3.4.0.zip",
-      "size": 81614,
-      "previous_version": "3.3.4",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/nikolaindustry/Hyperwisor_IOT-3.5.0.zip",
+      "size": 86188,
+      "previous_version": "3.4.0",
       "github_stars": 1,
       "github_forks": 0,
       "github_language": "C++",
@@ -325377,6 +325381,35 @@
       "github_updated_at": "2026-09-07T21:56:49Z"
     },
     {
+      "repository_name": "mimi-muse-kun/tinyparts",
+      "repository_url": "https://github.com/mimi-muse-kun/tinyparts",
+      "name": "TinyParts",
+      "version": "0.1.1",
+      "version_history": [
+        {
+          "version": "0.1.1",
+          "seen_at": "2026-12-20T18:01:26.360Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-20T18:01:26.360Z",
+      "last_seen_sha": "5d73e96f7a35",
+      "author": "Mimi",
+      "maintainer": "Mimi",
+      "sentence": "Tiny pay-only-for-what-you-use building blocks: debounced button, H-bridge motor with short brake, periodic timer.",
+      "paragraph": "Header-only, no heap, no float, no virtual functions. Each module is a separate header so unused parts cost nothing. Board-independent: standard Arduino API only.",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/mimi-muse-kun/TinyParts-0.1.1.zip",
+      "size": 13207,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-20T15:08:52Z"
+    },
+    {
       "repository_name": "UnexpectedMaker/tinypico-helper",
       "repository_url": "https://github.com/UnexpectedMaker/tinypico-helper",
       "name": "TinyPICO Helper Library",
@@ -354170,7 +354203,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10484,
+    "with_github_metadata": 10485,
     "total_dependencies": 5916
   }
 }

@@ -1,6 +1,114 @@
 {
-  "since": "2026-12-20T07:01:25.113Z",
+  "since": "2026-12-20T08:01:37.205Z",
   "new_libraries": [],
-  "updated_libraries": [],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "syntax1269/I2C-microSD-Expansion_Arduino",
+        "repository_url": "https://github.com/syntax1269/I2C-microSD-Expansion_Arduino",
+        "name": "I2C_microSD_Expansion",
+        "version": "0.1.73",
+        "version_history": [
+          {
+            "version": "0.1.56",
+            "seen_at": "2026-12-11T20:01:42.846Z"
+          },
+          {
+            "version": "0.1.58",
+            "seen_at": "2026-12-11T22:01:35.648Z"
+          },
+          {
+            "version": "0.1.59",
+            "seen_at": "2026-12-13T02:03:29.572Z"
+          },
+          {
+            "version": "0.1.60",
+            "seen_at": "2026-12-13T08:02:07.515Z"
+          },
+          {
+            "version": "0.1.62",
+            "seen_at": "2026-12-13T10:01:20.209Z"
+          },
+          {
+            "version": "0.1.64",
+            "seen_at": "2026-12-17T08:02:30.970Z"
+          },
+          {
+            "version": "0.1.69",
+            "seen_at": "2026-12-18T08:02:34.780Z"
+          },
+          {
+            "version": "0.1.73",
+            "seen_at": "2026-12-20T08:01:37.205Z"
+          }
+        ],
+        "release_count": 8,
+        "first_seen_at": "2026-12-11T20:01:42.846Z",
+        "last_seen_sha": "91d220d12cb8",
+        "author": "syntax1269",
+        "maintainer": "syntax1269",
+        "sentence": "Arduino host library for the I²C microSD Expansion — SD-card storage over just 2 wires (I2C).",
+        "paragraph": "Host-side file API over the I²C microSD Expansion module. Zero heap, fixed buffers, no String. Open files, write/read, list directories and query card info — the module handles the FAT16/FAT32/exFAT filesystem; your sketch does not.",
+        "category": "Data Storage",
+        "architectures": [
+          "*"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/syntax1269/I2C_microSD_Expansion-0.1.73.zip",
+        "size": 275083,
+        "previous_version": "0.1.69",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-12-04T00:10:12Z"
+      },
+      "old_version": "0.1.69",
+      "new_version": "0.1.73"
+    },
+    {
+      "library": {
+        "repository_name": "kururin-ittyan/Pinstream",
+        "repository_url": "https://github.com/kururin-ittyan/Pinstream",
+        "name": "Pinstream",
+        "version": "1.0.705",
+        "version_history": [
+          {
+            "version": "1.0.0",
+            "seen_at": "2026-12-18T10:01:23.327Z"
+          },
+          {
+            "version": "1.0.500",
+            "seen_at": "2026-12-19T12:01:45.261Z"
+          },
+          {
+            "version": "1.0.705",
+            "seen_at": "2026-12-20T08:01:37.205Z"
+          }
+        ],
+        "release_count": 3,
+        "first_seen_at": "2026-12-18T10:01:23.327Z",
+        "last_seen_sha": "76775bb26cea",
+        "author": "kururin-ittyan",
+        "maintainer": "kururin-ittyan",
+        "sentence": "C++11 header-only iostream-style pin I/O, servo, and logging library for Arduino.",
+        "paragraph": "Provides stream-like operators (<< / >>) for digital/analog pins, PWM, standard Servo, Kondo Kagaku ICS serial servos, transform pipes, toggle/pulse_in/tie helpers, multilingual compile-time diagnostics (EN/JA/FR/TL/DE), and zero-overhead optional logging across ATmega328P, ATmega32U4, ATmega2560, ESP32, RP2040, and Arduino Nano R4.",
+        "category": "Device Control",
+        "architectures": [
+          "avr",
+          "esp32",
+          "rp2040",
+          "renesas_uno"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/Pinstream-1.0.705.zip",
+        "size": 76943,
+        "previous_version": "1.0.500",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-12-16T01:24:57Z"
+      },
+      "old_version": "1.0.500",
+      "new_version": "1.0.705"
+    }
+  ],
   "removed_libraries": []
 }

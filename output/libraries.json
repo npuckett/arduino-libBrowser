@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-20T15:01:06.980Z",
+  "enhanced_at": "2026-12-20T16:01:22.287Z",
   "total_libraries": 10689,
-  "index_etag": "W/\"89da7ad1e984dda45f8302ebf8a715c5\"",
-  "index_last_modified": "Sun, 20 Dec 2026 15:00:19 GMT",
+  "index_etag": "W/\"b549a0fa7da3035551a0259e86715e62\"",
+  "index_last_modified": "Sun, 20 Dec 2026 16:00:18 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -153585,7 +153585,7 @@
       "repository_name": "Johboh/ieee-802_15_4-network-host",
       "repository_url": "https://github.com/Johboh/ieee-802_15_4-network-host",
       "name": "ieee-802_15_4-network-host",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "version_history": [
         {
           "version": "0.1.3",
@@ -153618,11 +153618,15 @@
         {
           "version": "1.1.1",
           "seen_at": "2026-12-01T20:02:15.480Z"
+        },
+        {
+          "version": "1.1.2",
+          "seen_at": "2026-12-20T16:01:22.154Z"
         }
       ],
-      "release_count": 8,
+      "release_count": 9,
       "first_seen_at": "2026-04-07T07:57:25Z",
-      "last_seen_sha": "6df47766a7a2",
+      "last_seen_sha": "6bf4bac261a3",
       "author": "Johan Böhlin <github@johboh.dev>",
       "maintainer": "Johan Böhlin <github@johboh.dev>",
       "sentence": "IEEE 802.15.4 Network Host",
@@ -153637,9 +153641,9 @@
         "ieee-802_15_4",
         "ieee-802_15_4-network-shared"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/Johboh/ieee_802_15_4_network_host-1.1.1.zip",
-      "size": 30683,
-      "previous_version": "1.1.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Johboh/ieee_802_15_4_network_host-1.1.2.zip",
+      "size": 32420,
+      "previous_version": "1.1.1",
       "github_stars": 1,
       "github_forks": 0,
       "github_language": "C++",
@@ -153649,7 +153653,7 @@
       "repository_name": "Johboh/ieee-802_15_4-network-node",
       "repository_url": "https://github.com/Johboh/ieee-802_15_4-network-node",
       "name": "ieee-802_15_4-network-node",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "version_history": [
         {
           "version": "0.2.1",
@@ -153682,11 +153686,15 @@
         {
           "version": "1.1.1",
           "seen_at": "2026-12-01T20:02:15.480Z"
+        },
+        {
+          "version": "1.1.2",
+          "seen_at": "2026-12-20T16:01:22.154Z"
         }
       ],
-      "release_count": 8,
+      "release_count": 9,
       "first_seen_at": "2025-12-08T07:26:03Z",
-      "last_seen_sha": "7f2732c37051",
+      "last_seen_sha": "c8ab6cb40905",
       "author": "Johan Böhlin <github@johboh.dev>",
       "maintainer": "Johan Böhlin <github@johboh.dev>",
       "sentence": "IEEE 802.15.4 Network Node",
@@ -153702,9 +153710,9 @@
         "ieee-802_15_4-network-shared",
         "ConnectionHelper"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/Johboh/ieee_802_15_4_network_node-1.1.1.zip",
-      "size": 35023,
-      "previous_version": "1.1.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Johboh/ieee_802_15_4_network_node-1.1.2.zip",
+      "size": 40022,
+      "previous_version": "1.1.1",
       "github_stars": 1,
       "github_forks": 0,
       "github_language": "C++",
@@ -201344,7 +201352,7 @@
       "repository_name": "miniiot/miniiot-arduino",
       "repository_url": "https://github.com/miniiot/miniiot-arduino",
       "name": "MiniIot",
-      "version": "2.4.1",
+      "version": "3.0.0",
       "version_history": [
         {
           "version": "2.4.0",
@@ -201353,15 +201361,19 @@
         {
           "version": "2.4.1",
           "seen_at": "2026-12-19T06:02:48.279Z"
+        },
+        {
+          "version": "3.0.0",
+          "seen_at": "2026-12-20T16:01:22.154Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2025-12-13T07:41:34Z",
-      "last_seen_sha": "88f78d100d88",
+      "last_seen_sha": "919d6835c56b",
       "author": "天才小坑Bee",
       "maintainer": "admin@dgwht.com",
-      "sentence": "用于将esp8266、ESP32、STM32F1设备连接到www.miniiot.top物联网平台。",
-      "paragraph": "详细文档请访问www.miniiot.top。",
+      "sentence": "将 ESP8266、ESP32、STM32 设备连接到 www.miniiot.top 物联网平台。",
+      "paragraph": "网络(WiFi/W5500)与传输(MQTT/AT)均可插拔替换，统一配置，兼容裸机与 FreeRTOS。依赖 ArduinoJson 7 与 PubSubClient。",
       "category": "Other",
       "architectures": [
         "esp8266",
@@ -201369,15 +201381,15 @@
         "stm32"
       ],
       "depends": [
-        "PubSubClient",
         "ArduinoJson",
-        "Arduino_JSON",
+        "PubSubClient",
+        "Ethernet",
         "EthernetWebServer",
         "STM32duino FreeRTOS"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/miniiot/MiniIot-2.4.1.zip",
-      "size": 37965,
-      "previous_version": "2.4.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/miniiot/MiniIot-3.0.0.zip",
+      "size": 51956,
+      "previous_version": "2.4.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",

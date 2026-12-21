@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-20T23:01:22.207Z",
+  "enhanced_at": "2026-12-21T00:04:37.478Z",
   "total_libraries": 10696,
-  "index_etag": "W/\"30ce199786f3bd5bd80814b1c661df9f\"",
-  "index_last_modified": "Sun, 20 Dec 2026 23:00:20 GMT",
+  "index_etag": "W/\"3d7b9727974ce005cc80fc9ca385aa34\"",
+  "index_last_modified": "Mon, 21 Dec 2026 00:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -237939,7 +237939,7 @@
       "repository_name": "kururin-ittyan/Pinstream",
       "repository_url": "https://github.com/kururin-ittyan/Pinstream",
       "name": "Pinstream",
-      "version": "1.0.705",
+      "version": "1.1.1",
       "version_history": [
         {
           "version": "1.0.0",
@@ -237952,25 +237952,30 @@
         {
           "version": "1.0.705",
           "seen_at": "2026-12-20T08:01:37.205Z"
+        },
+        {
+          "version": "1.1.1",
+          "seen_at": "2026-12-21T00:04:37.371Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-12-18T10:01:23.327Z",
-      "last_seen_sha": "76775bb26cea",
+      "last_seen_sha": "8b35d2ba6ba9",
       "author": "kururin-ittyan",
       "maintainer": "kururin-ittyan",
-      "sentence": "C++11 header-only iostream-style pin I/O, servo, and logging library for Arduino.",
-      "paragraph": "Provides stream-like operators (<< / >>) for digital/analog pins, PWM, standard Servo, Kondo Kagaku ICS serial servos, transform pipes, toggle/pulse_in/tie helpers, multilingual compile-time diagnostics (EN/JA/FR/TL/DE), and zero-overhead optional logging across ATmega328P, ATmega32U4, ATmega2560, ESP32, RP2040, and Arduino Nano R4.",
+      "sentence": "C++11 header-only iostream-style pin I/O, multi-servo, and logging library for Arduino.",
+      "paragraph": "Provides stream-like operators (<< / >>) for digital/analog pins, PWM, servos (Servo / VarSpeedServo / ServoEasing / ServoEaser through one servo:: syntax), Kondo Kagaku ICS serial servos, transform pipes, toggle/pulse_in/tie helpers, multilingual compile-time diagnostics (EN/JA/FR/TL/DE), and zero-overhead optional logging across ATmega328P, ATmega32U4, ATmega2560, ATmega4809 (Nano Every), ESP32, M5Stack / M5Stack Core2, RP2040, RP2350 (Pico 2 / 2 W), Arduino Nano R4, and Arduino UNO R4 Minima / WiFi.",
       "category": "Device Control",
       "architectures": [
         "avr",
+        "megaavr",
         "esp32",
         "rp2040",
         "renesas_uno"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/Pinstream-1.0.705.zip",
-      "size": 76943,
-      "previous_version": "1.0.500",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/Pinstream-1.1.1.zip",
+      "size": 96032,
+      "previous_version": "1.0.705",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",

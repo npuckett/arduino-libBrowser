@@ -1,6 +1,388 @@
 {
-  "since": "2026-12-22T03:01:41.823Z",
-  "new_libraries": [],
-  "updated_libraries": [],
+  "since": "2026-12-22T04:01:30.010Z",
+  "new_libraries": [
+    {
+      "repository_name": "MMJSmartElectronics/MMJ_DAC161S997",
+      "repository_url": "https://github.com/MMJSmartElectronics/MMJ_DAC161S997",
+      "name": "MMJ_DAC161S997",
+      "version": "0.1.0",
+      "version_history": [
+        {
+          "version": "0.1.0",
+          "seen_at": "2026-12-22T04:01:30.010Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-22T04:01:30.010Z",
+      "last_seen_sha": "f0968b034944",
+      "author": "MMJ Smart Electronics <proyectos.smartelec@gmail.com>",
+      "maintainer": "MMJ Smart Electronics <proyectos.smartelec@gmail.com>",
+      "sentence": "Driver for the TI DAC161S997 4-20 mA loop transmitter (InkaBUS 4-20MA board).",
+      "paragraph": "Arduino-style API: DAC161.write(mA). SPI watchdog, NAMUR NE43 error levels, loop-error diagnostics and reset with configuration restore. Portable: AVR, STM32 and ESP32.",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/MMJSmartElectronics/MMJ_DAC161S997-0.1.0.zip",
+      "size": 165874,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-21T23:56:08Z"
+    }
+  ],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "FBSeletronica/ESPNowProtocol",
+        "repository_url": "https://github.com/FBSeletronica/ESPNowProtocol",
+        "name": "ESPNowProtocol",
+        "version": "1.3.0",
+        "version_history": [
+          {
+            "version": "1.2.1",
+            "seen_at": "2026-05-14T08:43:03Z"
+          },
+          {
+            "version": "1.3.0",
+            "seen_at": "2026-12-22T04:01:30.010Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-05-14T08:43:03Z",
+        "last_seen_sha": "7865dcb4dffd",
+        "author": "Fabio Souza",
+        "maintainer": "Fabio Souza",
+        "sentence": "Reliable ESP-NOW communication protocol with ACK and retry",
+        "paragraph": "Library to simplify ESP-NOW communication with reliability features like ACK, retry and telemetry.",
+        "category": "Communication",
+        "architectures": [
+          "esp32"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/FBSeletronica/ESPNowProtocol-1.3.0.zip",
+        "size": 25500,
+        "previous_version": "1.2.1",
+        "github_stars": 10,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-05-13T09:45:48Z"
+      },
+      "old_version": "1.2.1",
+      "new_version": "1.3.0"
+    },
+    {
+      "library": {
+        "repository_name": "NachtRaveVL/Simple-AstroTracker-Arduino",
+        "repository_url": "https://github.com/NachtRaveVL/Simple-AstroTracker-Arduino",
+        "name": "Simple-AstroTracker-Arduino",
+        "version": "0.7.3",
+        "version_history": [
+          {
+            "version": "0.7.1",
+            "seen_at": "2026-08-19T06:05:47.239Z"
+          },
+          {
+            "version": "0.7.3",
+            "seen_at": "2026-12-22T04:01:30.010Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-08-19T06:05:47.239Z",
+        "last_seen_sha": "9f0c40d2ae50",
+        "author": "NachtRaveVL <nachtravevl@gmail.com>",
+        "maintainer": "NachtRaveVL <nachtravevl@gmail.com>",
+        "sentence": "Astruino: Simple automation controller for DIY astronomical tracking systems.",
+        "paragraph": "Controls hobbyist telescope mounts, covers, cameras, heaters, coolers, fans, sensors, logging, publishing, and night scheduling with offline-first celestial tracking and a built-in target catalog.",
+        "category": "Other",
+        "architectures": [
+          "*"
+        ],
+        "depends": [
+          "Adafruit BusIO",
+          "Adafruit FT6206 Library",
+          "Adafruit GFX Library",
+          "Adafruit GPS Library",
+          "Adafruit ILI9341",
+          "Adafruit ST7735 and ST7789 Library",
+          "Adafruit TouchScreen",
+          "Adafruit Unified Sensor",
+          "ArduinoJson",
+          "ArxContainer",
+          "ArxSmartPtr",
+          "DHT sensor library",
+          "I2C_EEPROM",
+          "IoAbstraction",
+          "LiquidCrystalIO",
+          "MQTT",
+          "OneWire",
+          "RTClib",
+          "SimpleCollections",
+          "SD",
+          "SolarCalculator",
+          "TaskManagerIO",
+          "tcUnicodeHelper",
+          "tcMenu",
+          "TFT_eSPI",
+          "Time",
+          "U8g2",
+          "WiFiEspAT",
+          "WiFiNINA_Generic",
+          "WiFi101",
+          "XPT2046_Touchscreen"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/NachtRaveVL/Simple_AstroTracker_Arduino-0.7.3.zip",
+        "size": 399757,
+        "previous_version": "0.7.1",
+        "github_stars": 1,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-08-19T02:48:53Z"
+      },
+      "old_version": "0.7.1",
+      "new_version": "0.7.3"
+    },
+    {
+      "library": {
+        "repository_name": "NachtRaveVL/Simple-Homestead-Arduino",
+        "repository_url": "https://github.com/NachtRaveVL/Simple-Homestead-Arduino",
+        "name": "Simple-Homestead-Arduino",
+        "version": "0.7.3",
+        "version_history": [
+          {
+            "version": "0.7.1",
+            "seen_at": "2026-08-19T06:05:47.239Z"
+          },
+          {
+            "version": "0.7.2",
+            "seen_at": "2026-09-03T06:05:05.136Z"
+          },
+          {
+            "version": "0.7.3",
+            "seen_at": "2026-12-22T04:01:30.010Z"
+          }
+        ],
+        "release_count": 3,
+        "first_seen_at": "2026-08-19T06:05:47.239Z",
+        "last_seen_sha": "6f4d0eb99aa0",
+        "author": "NachtRaveVL <nachtravevl@gmail.com>",
+        "maintainer": "NachtRaveVL <nachtravevl@gmail.com>",
+        "sentence": "Terraduino: Simple automation controller for homestead resource and environmental systems using Arduino-compatible microcontrollers.",
+        "paragraph": "Provides reusable objects and control logic for rainwater harvesting, cisterns, wells, pumps, valves, water routing, thermal storage, circulation, weather and environmental sensing, scheduling, logging, data publishing, persistence, and optional remote sensor integration. Terraduino is designed to operate locally without an internet connection or cloud service. Networking and external transports can be added when required.",
+        "category": "Other",
+        "architectures": [
+          "*"
+        ],
+        "depends": [
+          "Adafruit BusIO",
+          "Adafruit FT6206 Library",
+          "Adafruit GFX Library",
+          "Adafruit GPS Library",
+          "Adafruit ILI9341",
+          "Adafruit ST7735 and ST7789 Library",
+          "Adafruit TouchScreen",
+          "Adafruit Unified Sensor",
+          "ArduinoJson",
+          "ArxContainer",
+          "ArxSmartPtr",
+          "DHT sensor library",
+          "I2C_EEPROM",
+          "IoAbstraction",
+          "LiquidCrystalIO",
+          "MQTT",
+          "OneWire",
+          "RTClib",
+          "SimpleCollections",
+          "SD",
+          "SolarCalculator",
+          "TaskManagerIO",
+          "tcUnicodeHelper",
+          "tcMenu",
+          "TFT_eSPI",
+          "Time",
+          "U8g2",
+          "WiFiEspAT",
+          "WiFiNINA_Generic",
+          "WiFi101",
+          "XPT2046_Touchscreen"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/NachtRaveVL/Simple_Homestead_Arduino-0.7.3.zip",
+        "size": 358396,
+        "previous_version": "0.7.2",
+        "github_stars": 1,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-08-19T02:49:02Z"
+      },
+      "old_version": "0.7.2",
+      "new_version": "0.7.3"
+    },
+    {
+      "library": {
+        "repository_name": "NachtRaveVL/Simple-Hydroponics-Arduino",
+        "repository_url": "https://github.com/NachtRaveVL/Simple-Hydroponics-Arduino",
+        "name": "Simple-Hydroponics-Arduino",
+        "version": "0.7.3",
+        "version_history": [
+          {
+            "version": "0.6.8.0",
+            "seen_at": "2026-04-04T07:43:27Z"
+          },
+          {
+            "version": "0.6.0",
+            "seen_at": "2026-06-30T22:37:15.403Z"
+          },
+          {
+            "version": "0.7.1",
+            "seen_at": "2026-08-19T04:11:51.866Z"
+          },
+          {
+            "version": "0.7.2",
+            "seen_at": "2026-09-03T06:05:05.136Z"
+          },
+          {
+            "version": "0.7.3",
+            "seen_at": "2026-12-22T04:01:30.010Z"
+          }
+        ],
+        "release_count": 5,
+        "first_seen_at": "2026-04-04T07:43:27Z",
+        "last_seen_sha": "7e7053caddea",
+        "author": "NachtRaveVL <nachtravevl@gmail.com>",
+        "maintainer": "NachtRaveVL <nachtravevl@gmail.com>",
+        "sentence": "Hydruino: Simple automation controller for hydroponic grow systems.",
+        "paragraph": "Allows one to set up a system of reservoirs, pumps, probes, relays, and other objects useful in automating the daily lighting, feed dosing, watering, and data monitoring & collection processes involved in hydroponically grown fruits, vegetables, teas, herbs, and salves. Works with a large variety of widely-available aquarium/hobbyist equipment, including popular GPS, RTC, EEPROM, SD card, WiFi, and other modules compatible with Arduino. Contains a large library of crop data to select from that will automatically aim the system for the best growing parameters during the various growth phases for the system configured, along with fully customizable weekly feed/additive amounts and daily feeding/lighting scheduling. With the right setup Hydruino can automatically do things like: enable grow lights for the needed period each day (potentially only turning on to augment daily sunlight hours), drive water pumps and auto-dosers during feedings, spray leafy plants in the morning before lights/sunrise, heat cold water to a specific temp for tropical plants, use CO2 sensors to manage air circulation fans to maintain optimal grow tent parameters, remind when to prune plants, or even use soil moisture sensing to dynamically determine watering schedule.",
+        "category": "Other",
+        "architectures": [
+          "*"
+        ],
+        "depends": [
+          "Adafruit BusIO",
+          "Adafruit FT6206 Library",
+          "Adafruit GFX Library",
+          "Adafruit GPS Library",
+          "Adafruit ILI9341",
+          "Adafruit ST7735 and ST7789 Library",
+          "Adafruit TouchScreen",
+          "Adafruit Unified Sensor",
+          "ArduinoJson",
+          "ArxContainer",
+          "ArxSmartPtr",
+          "DallasTemperature",
+          "DHT sensor library",
+          "I2C_EEPROM",
+          "IoAbstraction",
+          "LiquidCrystalIO",
+          "MQTT",
+          "OneWire",
+          "RTClib",
+          "SimpleCollections",
+          "SD",
+          "SolarCalculator",
+          "TaskManagerIO",
+          "tcUnicodeHelper",
+          "tcMenu",
+          "TFT_eSPI",
+          "Time",
+          "U8g2",
+          "WiFiEspAT",
+          "WiFiNINA_Generic",
+          "WiFi101",
+          "XPT2046_Touchscreen"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/NachtRaveVL/Simple_Hydroponics_Arduino-0.7.3.zip",
+        "size": 15182218,
+        "previous_version": "0.7.2",
+        "github_stars": 90,
+        "github_forks": 10,
+        "github_language": "C++",
+        "github_updated_at": "2026-05-16T09:51:36Z"
+      },
+      "old_version": "0.7.2",
+      "new_version": "0.7.3"
+    },
+    {
+      "library": {
+        "repository_name": "NachtRaveVL/Simple-SolarTracker-Arduino",
+        "repository_url": "https://github.com/NachtRaveVL/Simple-SolarTracker-Arduino",
+        "name": "Simple-SolarTracker-Arduino",
+        "version": "0.7.3",
+        "version_history": [
+          {
+            "version": "0.6.8.0",
+            "seen_at": "2025-09-19T07:36:26Z"
+          },
+          {
+            "version": "0.6.0",
+            "seen_at": "2026-06-30T22:37:15.403Z"
+          },
+          {
+            "version": "0.7.1",
+            "seen_at": "2026-08-19T04:11:51.866Z"
+          },
+          {
+            "version": "0.7.2",
+            "seen_at": "2026-09-03T06:05:05.136Z"
+          },
+          {
+            "version": "0.7.3",
+            "seen_at": "2026-12-22T04:01:30.010Z"
+          }
+        ],
+        "release_count": 5,
+        "first_seen_at": "2025-09-19T07:36:26Z",
+        "last_seen_sha": "c32991e3f080",
+        "author": "NachtRaveVL <nachtravevl@gmail.com>",
+        "maintainer": "NachtRaveVL <nachtravevl@gmail.com>",
+        "sentence": "Helioduino: Simple automation controller for solar tracking systems.",
+        "paragraph": "Allows one to set up a system of panels, servos, LDRs, relays, and other objects useful in controlling both single and dual axis sun tracking solar panel systems, and provides data monitoring & collection abilities while operating panel axis servos and/or linear actuators across the day as the sun moves to maintain optimal panel alignment. Works with a large variety of widely-available aquarium/hobbyist equipment, including popular GPS, RTC, EEPROM, SD card, WiFi, and other modules compatible with Arduino. Can be setup to calculate sun position accurately as possible or to auto-balance two opposing photoresistors per panel axis. With the right setup Helioduino can automatically do things like: drive large panels with multiple in-step linear actuators, engaging axis brakes to prevent large panels from moving/taking strain off motors that can then disengage, spray/wipe panels on routine to keep panels clean, deploy panels at sunrise and retract at sunset or when its too windy out, remind when to realign panels, or even provide panel heating during cold temperatures or when ice is detected.",
+        "category": "Other",
+        "architectures": [
+          "*"
+        ],
+        "depends": [
+          "Adafruit BusIO",
+          "Adafruit FT6206 Library",
+          "Adafruit GFX Library",
+          "Adafruit GPS Library",
+          "Adafruit ILI9341",
+          "Adafruit ST7735 and ST7789 Library",
+          "Adafruit TouchScreen",
+          "Adafruit Unified Sensor",
+          "ArduinoJson",
+          "ArxContainer",
+          "ArxSmartPtr",
+          "DHT sensor library",
+          "I2C_EEPROM",
+          "IoAbstraction",
+          "LiquidCrystalIO",
+          "MQTT",
+          "OneWire",
+          "RTClib",
+          "SimpleCollections",
+          "SD",
+          "SolarCalculator",
+          "TaskManagerIO",
+          "tcUnicodeHelper",
+          "tcMenu",
+          "TFT_eSPI",
+          "Time",
+          "U8g2",
+          "WiFiEspAT",
+          "WiFiNINA_Generic",
+          "WiFi101",
+          "XPT2046_Touchscreen"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/NachtRaveVL/Simple_SolarTracker_Arduino-0.7.3.zip",
+        "size": 1224420,
+        "previous_version": "0.7.2",
+        "github_stars": 37,
+        "github_forks": 2,
+        "github_language": "C++",
+        "github_updated_at": "2026-05-29T21:36:37Z"
+      },
+      "old_version": "0.7.2",
+      "new_version": "0.7.3"
+    }
+  ],
   "removed_libraries": []
 }

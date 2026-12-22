@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-22T11:01:24.995Z",
-  "total_libraries": 10705,
-  "index_etag": "W/\"682e4c4cb2babe546368208cb74c6ece\"",
-  "index_last_modified": "Tue, 22 Dec 2026 11:00:19 GMT",
+  "enhanced_at": "2026-12-22T12:02:39.945Z",
+  "total_libraries": 10706,
+  "index_etag": "W/\"ca1065c1e227c93f847cd9640a2f67d5\"",
+  "index_last_modified": "Tue, 22 Dec 2026 12:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -138304,7 +138304,7 @@
       "repository_name": "GPStarTechnologies/GPStar-Audio-Serial",
       "repository_url": "https://github.com/GPStarTechnologies/GPStar-Audio-Serial",
       "name": "GPStar Audio Serial",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "version_history": [
         {
           "version": "1.0.4",
@@ -138321,23 +138321,27 @@
         {
           "version": "1.0.6",
           "seen_at": "2026-12-11T02:03:16.787Z"
+        },
+        {
+          "version": "1.0.7",
+          "seen_at": "2026-12-22T12:02:38.539Z"
         }
       ],
-      "release_count": 4,
+      "release_count": 5,
       "first_seen_at": "2026-05-06T07:48:04Z",
-      "last_seen_sha": "fa1a029e862b",
+      "last_seen_sha": "0500c8d24c69",
       "author": "GPStar Technologies",
       "maintainer": "GPStar Technologies <contact@gpstartechnologies.com>",
       "sentence": "Control your GPStar Audio boards with serial communication commands.",
-      "paragraph": "A serial communication control library for the GPStar Audio and GPStar Audio XL series of audio boards from GPStar Technologies.",
+      "paragraph": "A serial communication control library for the GPStar Audio, GPStar Audio II and GPStar Audio XL series of audio boards from GPStar Technologies.",
       "category": "Device Control",
       "architectures": [
         "*"
       ],
       "license": "GPL-3.0-or-later",
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/GPStarTechnologies/GPStar_Audio_Serial-1.0.6.zip",
-      "size": 7267163,
-      "previous_version": "1.0.5",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/GPStarTechnologies/GPStar_Audio_Serial-1.0.7.zip",
+      "size": 7267654,
+      "previous_version": "1.0.6",
       "github_stars": 3,
       "github_forks": 1,
       "github_language": "C++",
@@ -154888,6 +154892,39 @@
         "Vector datatype"
       ],
       "download_url": "https://github.com/RCmags/imuFilter"
+    },
+    {
+      "repository_name": "kururin-ittyan/IMUstream",
+      "repository_url": "https://github.com/kururin-ittyan/IMUstream",
+      "name": "IMUstream",
+      "version": "0.1.0",
+      "version_history": [
+        {
+          "version": "0.1.0",
+          "seen_at": "2026-12-22T12:02:38.539Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-22T12:02:38.539Z",
+      "last_seen_sha": "6f0115e764bb",
+      "author": "kururin-ittyan",
+      "maintainer": "kururin-ittyan",
+      "sentence": "Ultra-lightweight header-only IMU library for BMI270, BNO055, MPU9xxx and MPU6xxx.",
+      "paragraph": "C++11 header-only, no dynamic allocation, no virtual functions. Compile-time range/mode selection, opt-in physical conversion and backend-specific extension samples (magnetometer, fusion). Transport is abstracted; Wirestream adapter included as opt-in.",
+      "category": "Sensors",
+      "architectures": [
+        "avr",
+        "esp32"
+      ],
+      "depends": [
+        "Wirestream"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/IMUstream-0.1.0.zip",
+      "size": 69855,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-22T08:10:24Z"
     },
     {
       "repository_name": "dunknowcoding/INA_series_sensor",
@@ -354857,7 +354894,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10500,
-    "total_dependencies": 5940
+    "with_github_metadata": 10501,
+    "total_dependencies": 5941
   }
 }

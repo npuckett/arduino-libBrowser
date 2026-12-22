@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-22T17:01:28.544Z",
-  "total_libraries": 10710,
-  "index_etag": "W/\"ad57c065129f4098ac3a652613a04de2\"",
-  "index_last_modified": "Tue, 22 Dec 2026 17:00:19 GMT",
+  "enhanced_at": "2026-12-22T18:01:43.617Z",
+  "total_libraries": 10712,
+  "index_etag": "W/\"a6a7614e0c662037ad89ce02802d7a33\"",
+  "index_last_modified": "Tue, 22 Dec 2026 18:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -442,6 +442,37 @@
       "github_forks": 15,
       "github_language": "C++",
       "github_updated_at": "2026-06-19T05:00:18Z"
+    },
+    {
+      "repository_name": "107-systems/107-Arduino-MCP2518FD",
+      "repository_url": "https://github.com/107-systems/107-Arduino-MCP2518FD",
+      "name": "107-Arduino-MCP2518FD",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-22T18:01:40.693Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-22T18:01:40.693Z",
+      "last_seen_sha": "c4675f7dfeab",
+      "author": "Alexander Entinger <consulting@lxrobotics.com>",
+      "maintainer": "Alexander Entinger <consulting@lxrobotics.com>",
+      "sentence": "Arduino library for controlling the MCP2518FD in order to receive/transmit CAN and CAN FD frames.",
+      "category": "Communication",
+      "architectures": [
+        "samd",
+        "rp2040",
+        "renesas_portenta",
+        "renesas_uno"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/107-systems/107_Arduino_MCP2518FD-1.0.0.zip",
+      "size": 32016,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-22T13:52:43Z"
     },
     {
       "repository_name": "107-systems/107-Arduino-NMEA-Parser",
@@ -44244,7 +44275,7 @@
       "repository_name": "autoconnecto/autoconnecto-sdk",
       "repository_url": "https://github.com/autoconnecto/autoconnecto-sdk",
       "name": "AutoconnectoSDK",
-      "version": "1.8.13",
+      "version": "1.8.14",
       "version_history": [
         {
           "version": "1.3.5",
@@ -44405,11 +44436,15 @@
         {
           "version": "1.8.13",
           "seen_at": "2026-12-21T12:02:31.148Z"
+        },
+        {
+          "version": "1.8.14",
+          "seen_at": "2026-12-22T18:01:40.693Z"
         }
       ],
-      "release_count": 40,
+      "release_count": 41,
       "first_seen_at": "2026-06-01T08:49:25Z",
-      "last_seen_sha": "1c011cc0657d",
+      "last_seen_sha": "1d7b892e6d8a",
       "author": "Autoconnecto",
       "maintainer": "Autoconnecto <https://github.com/autoconnecto/autoconnecto-sdk/issues>",
       "sentence": "ESP32 MQTT and HTTPS IoT client for Autoconnecto - telemetry, attributes, RPC, OTA.",
@@ -44422,9 +44457,9 @@
       "depends": [
         "ArduinoJson"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/autoconnecto/AutoconnectoSDK-1.8.13.zip",
-      "size": 281831,
-      "previous_version": "1.8.12",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/autoconnecto/AutoconnectoSDK-1.8.14.zip",
+      "size": 282540,
+      "previous_version": "1.8.13",
       "github_stars": 1,
       "github_forks": 0,
       "github_language": "C++",
@@ -104305,16 +104340,20 @@
       "repository_name": "embersync/embersync-arduino",
       "repository_url": "https://github.com/embersync/embersync-arduino",
       "name": "EmberSync",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "version_history": [
         {
           "version": "0.2.0",
           "seen_at": "2026-12-22T16:01:33.978Z"
+        },
+        {
+          "version": "0.2.1",
+          "seen_at": "2026-12-22T18:01:40.693Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-12-22T16:01:33.978Z",
-      "last_seen_sha": "b4bf986368a9",
+      "last_seen_sha": "34a90d56698b",
       "author": "Murtaza",
       "maintainer": "Murtaza",
       "sentence": "Connect ESP32 devices to EmberSync Cloud for telemetry, events and alerts.",
@@ -104323,8 +104362,9 @@
       "architectures": [
         "esp32"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/embersync/EmberSync-0.2.0.zip",
-      "size": 8293,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/embersync/EmberSync-0.2.1.zip",
+      "size": 8688,
+      "previous_version": "0.2.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -154942,20 +154982,24 @@
       "repository_name": "kururin-ittyan/IMUstream",
       "repository_url": "https://github.com/kururin-ittyan/IMUstream",
       "name": "IMUstream",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "version_history": [
         {
           "version": "0.1.0",
           "seen_at": "2026-12-22T12:02:38.539Z"
+        },
+        {
+          "version": "0.2.0",
+          "seen_at": "2026-12-22T18:01:40.693Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-12-22T12:02:38.539Z",
-      "last_seen_sha": "6f0115e764bb",
+      "last_seen_sha": "77c476ebf294",
       "author": "kururin-ittyan",
       "maintainer": "kururin-ittyan",
       "sentence": "Ultra-lightweight header-only IMU library for BMI270, BNO055, MPU9xxx and MPU6xxx.",
-      "paragraph": "C++11 header-only, no dynamic allocation, no virtual functions. Compile-time range/mode selection, opt-in physical conversion and backend-specific extension samples (magnetometer, fusion). Transport is abstracted; Wirestream adapter included as opt-in.",
+      "paragraph": "C++11 header-only, no dynamic allocation, no virtual functions. Compile-time range/mode selection, opt-in physical conversion and backend-specific extensions (BMI270 CAS correction, FIFO/interrupts, feature engine, AUX, calibration/self-test and SPI; magnetometer and fusion samples). Transport is abstracted; Wirestream adapter included as opt-in.",
       "category": "Sensors",
       "architectures": [
         "avr",
@@ -154964,8 +155008,9 @@
       "depends": [
         "Wirestream"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/IMUstream-0.1.0.zip",
-      "size": 69855,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/IMUstream-0.2.0.zip",
+      "size": 179295,
+      "previous_version": "0.1.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -164082,7 +164127,7 @@
       "repository_name": "Neurotech-Hub/KepecsWheel",
       "repository_url": "https://github.com/Neurotech-Hub/KepecsWheel",
       "name": "KepecsWheel",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "version_history": [
         {
           "version": "1.0.7",
@@ -164091,11 +164136,15 @@
         {
           "version": "1.0.8",
           "seen_at": "2026-06-30T22:37:15.403Z"
+        },
+        {
+          "version": "1.0.9",
+          "seen_at": "2026-12-22T18:01:40.693Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2025-07-21T16:03:34Z",
-      "last_seen_sha": "eed1bbad1df8",
+      "last_seen_sha": "80c7d85e659c",
       "author": "Matt Gaidica <gaidica@wustl.edu>",
       "maintainer": "Matt Gaidica <gaidica@wustl.edu>",
       "sentence": "A library for monitoring mouse wheel rotations with data logging capabilities.",
@@ -164111,9 +164160,9 @@
         "Adafruit NeoPixel",
         "Preferences"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/Neurotech-Hub/KepecsWheel-1.0.8.zip",
-      "size": 13387,
-      "previous_version": "1.0.7",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Neurotech-Hub/KepecsWheel-1.0.9.zip",
+      "size": 18304,
+      "previous_version": "1.0.8",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -234885,6 +234934,35 @@
       "github_language": "C++",
       "github_updated_at": "2025-12-29T04:51:59Z",
       "download_url": "https://github.com/petani-koding"
+    },
+    {
+      "repository_name": "pethost-dev/arduino-pethost-status",
+      "repository_url": "https://github.com/pethost-dev/arduino-pethost-status",
+      "name": "PethostStatus",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-22T18:01:40.693Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-22T18:01:40.693Z",
+      "last_seen_sha": "b42fc5a4c84c",
+      "author": "Pethost",
+      "maintainer": "Pethost <support@pethost.dev>",
+      "sentence": "Show Pethost project health, active deployments, CPU and memory on a desk display.",
+      "paragraph": "Read compact status updates from the Pethost CLI over USB serial. Includes a Python companion and ESP32 examples for a problem LED and a 128x64 I2C OLED. Credentials stay on the computer.",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/pethost-dev/PethostStatus-1.0.0.zip",
+      "size": 11244,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "Python",
+      "github_updated_at": "2026-12-22T15:32:02Z"
     },
     {
       "repository_name": "luisllamasbinaburo/Arduino-PetriNet",
@@ -355064,7 +355142,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10505,
+    "with_github_metadata": 10507,
     "total_dependencies": 5942
   }
 }

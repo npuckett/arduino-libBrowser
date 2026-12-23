@@ -1,6 +1,132 @@
 {
-  "since": "2026-12-23T21:01:24.511Z",
-  "new_libraries": [],
+  "since": "2026-12-23T22:01:26.133Z",
+  "new_libraries": [
+    {
+      "repository_name": "omerfatihozdemir3866-cyber/AutoLCD-I2C",
+      "repository_url": "https://github.com/omerfatihozdemir3866-cyber/AutoLCD-I2C",
+      "name": "AutoLcdI2C",
+      "version": "0.1.0",
+      "version_history": [
+        {
+          "version": "0.1.0",
+          "seen_at": "2026-12-23T22:01:26.133Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-23T22:01:26.133Z",
+      "last_seen_sha": "e47ac3c16321",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Drive 16x2 and 20x4 HD44780 character LCDs through a PCF8574 I2C backpack, with automatic address selection.",
+      "paragraph": "Finds the usual 0x27 or 0x3F address, reports I2C failures, supports custom characters, any TwoWire bus and print(). No other library is needed.",
+      "category": "Display",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/AutoLcdI2C-0.1.0.zip",
+      "size": 11814,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-23T18:07:50Z"
+    },
+    {
+      "repository_name": "omerfatihozdemir3866-cyber/DHT-Edge",
+      "repository_url": "https://github.com/omerfatihozdemir3866-cyber/DHT-Edge",
+      "name": "DhtEdge",
+      "version": "0.1.0",
+      "version_history": [
+        {
+          "version": "0.1.0",
+          "seen_at": "2026-12-23T22:01:26.133Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-23T22:01:26.133Z",
+      "last_seen_sha": "18fb7274d282",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Read DHT22 (AM2302) and DHT11 temperature and humidity sensors on ESP32 without disabling interrupts.",
+      "paragraph": "Bits are timed with falling edge interrupts, so Wi-Fi and other interrupts keep running. Every read returns a clear status such as no response or bad checksum. No other library is needed.",
+      "category": "Sensors",
+      "architectures": [
+        "esp32"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/DhtEdge-0.1.0.zip",
+      "size": 9769,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-23T18:07:59Z"
+    },
+    {
+      "repository_name": "ThingsLinker-Libraries/thingslinker-library",
+      "repository_url": "https://github.com/ThingsLinker-Libraries/thingslinker-library",
+      "name": "ThingsLinker",
+      "version": "2.4.0",
+      "version_history": [
+        {
+          "version": "2.4.0",
+          "seen_at": "2026-12-23T22:01:26.133Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-23T22:01:26.133Z",
+      "last_seen_sha": "8ce826a8f864",
+      "author": "ThingsLinker Team",
+      "maintainer": "ThingsLinker <info@thingslinker.com>",
+      "sentence": "Connect ESP32 to the ThingsLinker IoT platform in 3 lines of code.",
+      "paragraph": "Features automatic BLE WiFi provisioning, TLS MQTT, NTP-synced telemetry timestamps, auto-reconnect, optional offline storage of readings while disconnected, persistent key-value storage, 125 virtual pins (V0–V124), and OTA firmware updates. Includes ThingsLinkerGSM class for 4G LTE modems — SIMCom A7672/SIM7672 and Quectel EC200A, EC200N, EC600M, EC800K/M, EG800K/AK, EG810M, EG912N, EG915N/K and EG950A, found automatically — using the modem's own MQTT AT commands (no TinyGSM required). Supports ESP32. Requires: ArduinoJson, PubSubClient.",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "depends": [
+        "ArduinoJson",
+        "PubSubClient"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/ThingsLinker-Libraries/ThingsLinker-2.4.0.zip",
+      "size": 446712,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-11-08T17:25:56Z"
+    },
+    {
+      "repository_name": "Zapnode-app/zapnode-arduino",
+      "repository_url": "https://github.com/Zapnode-app/zapnode-arduino",
+      "name": "Zapnode",
+      "version": "1.1.2",
+      "version_history": [
+        {
+          "version": "1.1.2",
+          "seen_at": "2026-12-23T22:01:26.133Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-23T22:01:26.133Z",
+      "last_seen_sha": "6b6ef0ee42aa",
+      "author": "Zapnode",
+      "maintainer": "Zapnode <support@zapnode.app>",
+      "sentence": "Control IoT boards (ESP32, ESP8266, Raspberry Pi Pico W) from the Zapnode app: switches, sliders, sensor graphs, alerts, timers, GPS tracking.",
+      "paragraph": "Encrypted connection, rolling login code, code updates from the app (OTA), WiFi setup hotspot, GPIO commands and rules on the board, app timers that run on the board with no internet, local control with no internet (local page on the same WiFi, Bluetooth LE on ESP32). Uses the Zapnode server protocol.",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266",
+        "rp2040"
+      ],
+      "depends": [
+        "PubSubClient"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Zapnode-app/Zapnode-1.1.2.zip",
+      "size": 64569,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-23T19:01:59Z"
+    }
+  ],
   "updated_libraries": [],
   "removed_libraries": []
 }

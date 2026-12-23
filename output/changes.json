@@ -1,6 +1,102 @@
 {
-  "since": "2026-12-23T05:01:35.976Z",
-  "new_libraries": [],
+  "since": "2026-12-23T06:02:44.599Z",
+  "new_libraries": [
+    {
+      "repository_name": "joachimhs/BlockuinoPixelArcade",
+      "repository_url": "https://github.com/joachimhs/BlockuinoPixelArcade",
+      "name": "BlockuinoPixelArcade",
+      "version": "0.5.3",
+      "version_history": [
+        {
+          "version": "0.5.3",
+          "seen_at": "2026-12-23T06:02:44.599Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-23T06:02:44.599Z",
+      "last_seen_sha": "16d39788905a",
+      "author": "Joachim Haagen Skeie",
+      "maintainer": "Joachim Haagen Skeie <joachim@skaperiet.no>",
+      "sentence": "An Arduino Library for building pixel-graphics animation and games on WS2812B LED panels. Uses the Adafruit NeoPixel library to control the individual LEDS.",
+      "paragraph": "This library simplifies building LED animations and games on NeoPixel (WS2812-family LEDs) LED Panels. Built for use with the Blockuino Block-coding-library.",
+      "category": "Display",
+      "architectures": [
+        "*"
+      ],
+      "depends": [
+        "Adafruit NeoPixel"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/joachimhs/BlockuinoPixelArcade-0.5.3.zip",
+      "size": 11671,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2025-02-26T14:21:34Z"
+    },
+    {
+      "repository_name": "joachimhs/BlockuinoSensors",
+      "repository_url": "https://github.com/joachimhs/BlockuinoSensors",
+      "name": "BlockuinoSensors",
+      "version": "0.5.1",
+      "version_history": [
+        {
+          "version": "0.5.1",
+          "seen_at": "2026-12-23T06:02:44.599Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-23T06:02:44.599Z",
+      "last_seen_sha": "47cfd975af18",
+      "author": "Joachim Haagen Skeie",
+      "maintainer": "Joachim Haagen Skeie <joachim@skaperiet.no>",
+      "sentence": "An Arduino Library for making reading from analog and digital sensors easier in Blockuino",
+      "paragraph": "An Arduino Library for making reading from analog and digital sensors easier in Blockuino",
+      "category": "Sensors",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/joachimhs/BlockuinoSensors-0.5.1.zip",
+      "size": 8601,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2025-02-26T14:26:43Z"
+    },
+    {
+      "repository_name": "trincabot/Trincabot",
+      "repository_url": "https://github.com/trincabot/Trincabot",
+      "name": "Trincabot",
+      "version": "1.1.0",
+      "version_history": [
+        {
+          "version": "1.1.0",
+          "seen_at": "2026-12-23T06:02:44.599Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-23T06:02:44.599Z",
+      "last_seen_sha": "875a74d1e553",
+      "author": "Trincabot",
+      "maintainer": "Trincabot",
+      "sentence": "Control sencillo, en español, para las tarjetas y robots Trincabot.",
+      "paragraph": "Luces TrincaNeo1 a TrincaNeo4, pines extra TrincaPin1 a TrincaPin16, motores, servos, más de 25 sensores y módulos, pantallas, y control del robot con Home X, Xbox, PS3, PS4, Bluetooth o WiFi. Incluye ejemplos listos para abrir.",
+      "category": "Device Control",
+      "architectures": [
+        "esp32"
+      ],
+      "depends": [
+        "NimBLE-Arduino",
+        "PS4Controller",
+        "PS3 Controller Host"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/trincabot/Trincabot-1.1.0.zip",
+      "size": 100815,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-23T02:30:09Z"
+    }
+  ],
   "updated_libraries": [],
   "removed_libraries": []
 }

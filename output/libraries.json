@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-23T03:01:37.889Z",
+  "enhanced_at": "2026-12-23T04:01:42.250Z",
   "total_libraries": 10715,
-  "index_etag": "W/\"da196fc1d912c11e87e0b973f161d0a0\"",
-  "index_last_modified": "Wed, 23 Dec 2026 03:00:19 GMT",
+  "index_etag": "W/\"aae1a11e6c34f4d2d0d85f5efda54c36\"",
+  "index_last_modified": "Wed, 23 Dec 2026 04:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -116033,16 +116033,20 @@
       "repository_name": "jon-arduino/ESP32WebDisplay",
       "repository_url": "https://github.com/jon-arduino/ESP32WebDisplay",
       "name": "ESP32WebDisplay",
-      "version": "1.1.0",
+      "version": "1.3.0",
       "version_history": [
         {
           "version": "1.1.0",
           "seen_at": "2026-12-07T22:01:22.087Z"
+        },
+        {
+          "version": "1.3.0",
+          "seen_at": "2026-12-23T04:01:42.112Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-12-07T22:01:22.087Z",
-      "last_seen_sha": "cebcb1487064",
+      "last_seen_sha": "6fff41bd5acc",
       "author": "Jon Lotz",
       "maintainer": "Jon Lotz",
       "sentence": "Use any web browser as a remote Adafruit_GFX display and touch screen for ESP32.",
@@ -116057,8 +116061,9 @@
         "AsyncTCP",
         "Adafruit GFX Library"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/jon-arduino/ESP32WebDisplay-1.1.0.zip",
-      "size": 122421,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/jon-arduino/ESP32WebDisplay-1.3.0.zip",
+      "size": 174883,
+      "previous_version": "1.1.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C",
@@ -151815,7 +151820,7 @@
       "repository_name": "syntax1269/I2C-microSD-Expansion_Arduino",
       "repository_url": "https://github.com/syntax1269/I2C-microSD-Expansion_Arduino",
       "name": "I2C_microSD_Expansion",
-      "version": "0.1.76",
+      "version": "0.1.77",
       "version_history": [
         {
           "version": "0.1.56",
@@ -151860,11 +151865,15 @@
         {
           "version": "0.1.76",
           "seen_at": "2026-12-22T08:02:27.765Z"
+        },
+        {
+          "version": "0.1.77",
+          "seen_at": "2026-12-23T04:01:42.112Z"
         }
       ],
-      "release_count": 11,
+      "release_count": 12,
       "first_seen_at": "2026-12-11T20:01:42.846Z",
-      "last_seen_sha": "92da66c2fb1c",
+      "last_seen_sha": "3183291e646e",
       "author": "syntax1269",
       "maintainer": "syntax1269",
       "sentence": "Arduino host library for the I²C microSD Expansion — SD-card storage over just 2 wires (I2C).",
@@ -151873,9 +151882,9 @@
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/syntax1269/I2C_microSD_Expansion-0.1.76.zip",
-      "size": 285935,
-      "previous_version": "0.1.75",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/syntax1269/I2C_microSD_Expansion-0.1.77.zip",
+      "size": 286195,
+      "previous_version": "0.1.76",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -175052,7 +175061,7 @@
       "repository_name": "locple/LCDI2C_Multilingual",
       "repository_url": "https://github.com/locple/LCDI2C_Multilingual",
       "name": "LiquidCrystal I2C Multilingual",
-      "version": "2.1.0",
+      "version": "3.0.0",
       "version_history": [
         {
           "version": "2.0.2",
@@ -175065,24 +175074,28 @@
         {
           "version": "2.1.0",
           "seen_at": "2026-12-01T06:04:03.603Z"
+        },
+        {
+          "version": "3.0.0",
+          "seen_at": "2026-12-23T04:01:42.112Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-02-04T07:19:22Z",
-      "last_seen_sha": "c2a576902999",
+      "last_seen_sha": "80691e89f7ab",
       "author": "Loc P. Le",
       "maintainer": "Loc P. Le <phuocloc@gmail.com>",
-      "sentence": "Display multilingual UTF-8 text on LCD text screens via I2C.",
-      "paragraph": "Displays multilingual UTF-8 strings (in French, Russian, Vietnamese, Katakana, etc.) on LCD text displays (LCD1602, LCD2004, etc.) via I2C.",
+      "sentence": "Display multilingual UTF-8 string on text-based LCDs via I2C.",
+      "paragraph": "Display multilingual UTF-8 string on text-based LCD (LCD1602, LCD2004, etc.) via I2C (PCF8574).",
       "category": "Display",
       "architectures": [
         "avr",
         "esp8266",
         "esp32"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/locple/LiquidCrystal_I2C_Multilingual-2.1.0.zip",
-      "size": 66075,
-      "previous_version": "2.0.2",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/locple/LiquidCrystal_I2C_Multilingual-3.0.0.zip",
+      "size": 95158,
+      "previous_version": "2.1.0",
       "github_stars": 26,
       "github_forks": 6,
       "github_language": "C++",

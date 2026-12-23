@@ -1,6 +1,226 @@
 {
-  "since": "2026-12-23T13:01:26.574Z",
-  "new_libraries": [],
-  "updated_libraries": [],
+  "since": "2026-12-23T14:01:19.469Z",
+  "new_libraries": [
+    {
+      "repository_name": "NimalarubanGokul/EasyOLED",
+      "repository_url": "https://github.com/NimalarubanGokul/EasyOLED",
+      "name": "EasyOLED",
+      "version": "1.0.3",
+      "version_history": [
+        {
+          "version": "1.0.3",
+          "seen_at": "2026-12-23T14:01:19.469Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-23T14:01:19.469Z",
+      "last_seen_sha": "4cd10173c131",
+      "author": "Nimalaruban Gokul, Deevesh Venkatesh",
+      "maintainer": "Nimalaruban Gokul",
+      "sentence": "Wrapper library to simplify SSD1306 OLED drawing and text output.",
+      "paragraph": "Provides helper methods to initialize SSD1306 displays, clear screens, draw basic shapes, and print strings or numbers at specific coordinates.",
+      "category": "Display",
+      "architectures": [
+        "*"
+      ],
+      "depends": [
+        "Adafruit GFX Library",
+        "Adafruit SSD1306"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/NimalarubanGokul/EasyOLED-1.0.3.zip",
+      "size": 4182,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-22T09:46:49Z"
+    },
+    {
+      "repository_name": "tarique0/IoTAlways-Arduino",
+      "repository_url": "https://github.com/tarique0/IoTAlways-Arduino",
+      "name": "IoTAlways",
+      "version": "1.1.1",
+      "version_history": [
+        {
+          "version": "1.1.1",
+          "seen_at": "2026-12-23T14:01:19.469Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-23T14:01:19.469Z",
+      "last_seen_sha": "9429e86dc331",
+      "author": "IoTAlways.com",
+      "maintainer": "IoTAlways.com <admin@iotalways.com>",
+      "sentence": "Send up to 24 values and 8 lights, read 8 dashboard buttons and 8 settings with the free IoTAlways.com cloud.",
+      "paragraph": "One line per value: iot.setField(1, temperature); iot.send(); Read buttons from your dashboard to switch relays, read settings such as set points, limits, modes and times (iot.setting(1)), show alarms as lights, and see live values and charts on iotalways.com. Works on ESP8266 and ESP32 over WiFi (HTTPS), and on any board with an Ethernet or GSM (TinyGSM) client.",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "depends": [
+        "DHT sensor library"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/tarique0/IoTAlways-1.1.1.zip",
+      "size": 26358,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-23T07:40:32Z"
+    },
+    {
+      "repository_name": "metricsis/metricsis-arduino",
+      "repository_url": "https://github.com/metricsis/metricsis-arduino",
+      "name": "MetricsisIoT",
+      "version": "0.2.0",
+      "version_history": [
+        {
+          "version": "0.2.0",
+          "seen_at": "2026-12-23T14:01:19.469Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-23T14:01:19.469Z",
+      "last_seen_sha": "14795a7239a0",
+      "author": "Metricsis",
+      "maintainer": "Metricsis <hello@metricsis.com>",
+      "sentence": "Send sensor readings from an ESP32 to Metricsis over HTTPS or MQTT.",
+      "paragraph": "Buffers events in RAM while the network is down (oldest dropped and counted when full), optionally spills them to LittleFS so a power cut loses nothing that reached flash, retries with backoff, never sends a made-up time, keeps the API key and a lifetime drop counter in NVS. ESP32 with the Arduino core 3.x.",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "depends": [
+        "ArduinoJson"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/metricsis/MetricsisIoT-0.2.0.zip",
+      "size": 134592,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-23T10:44:21Z"
+    },
+    {
+      "repository_name": "alexpg05/tinykw-arduino-en",
+      "repository_url": "https://github.com/alexpg05/tinykw-arduino-en",
+      "name": "TinyKW_EN",
+      "version": "1.1.9",
+      "version_history": [
+        {
+          "version": "1.1.9",
+          "seen_at": "2026-12-23T14:01:19.469Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-23T14:01:19.469Z",
+      "last_seen_sha": "d0368ac7b901",
+      "author": "alexpg05",
+      "maintainer": "alexpg05",
+      "sentence": "Wake word detection and keyword spotting for ESP32-S3.",
+      "paragraph": "Detect custom keywords from a microphone. English model.",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "esp32"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/alexpg05/TinyKW_EN-1.1.9.zip",
+      "size": 346479,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C",
+      "github_updated_at": "2026-12-23T11:07:16Z"
+    }
+  ],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "Johboh/ieee-802_15_4-network-shared",
+        "repository_url": "https://github.com/Johboh/ieee-802_15_4-network-shared",
+        "name": "ieee-802_15_4-network-shared",
+        "version": "0.9.0",
+        "version_history": [
+          {
+            "version": "0.6.6",
+            "seen_at": "2025-12-08T07:26:05Z"
+          },
+          {
+            "version": "0.6.7",
+            "seen_at": "2026-06-30T22:37:15.403Z"
+          },
+          {
+            "version": "0.7.0",
+            "seen_at": "2026-12-20T14:01:20.657Z"
+          },
+          {
+            "version": "0.8.0",
+            "seen_at": "2026-12-20T20:01:45.987Z"
+          },
+          {
+            "version": "0.9.0",
+            "seen_at": "2026-12-23T14:01:19.469Z"
+          }
+        ],
+        "release_count": 5,
+        "first_seen_at": "2025-12-08T07:26:05Z",
+        "last_seen_sha": "bcea738a18b7",
+        "author": "Johan Böhlin <github@johboh.dev>",
+        "maintainer": "Johan Böhlin <github@johboh.dev>",
+        "sentence": "Shared code for the IEEE 802.15.4 Network.",
+        "paragraph": "See https://github.com/Johboh/ieee-802_15_4-network-shared for more details.",
+        "category": "Communication",
+        "architectures": [
+          "esp32"
+        ],
+        "license": "GPL-3.0-or-later",
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/Johboh/ieee_802_15_4_network_shared-0.9.0.zip",
+        "size": 26701,
+        "previous_version": "0.8.0",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-04-06T13:42:00Z"
+      },
+      "old_version": "0.8.0",
+      "new_version": "0.9.0"
+    },
+    {
+      "library": {
+        "repository_name": "NimalarubanGokul/MotorDrive",
+        "repository_url": "https://github.com/NimalarubanGokul/MotorDrive",
+        "name": "MotorDrive",
+        "version": "2.0.1",
+        "version_history": [
+          {
+            "version": "1.0.0",
+            "seen_at": "2026-10-21T16:02:37.261Z"
+          },
+          {
+            "version": "2.0.1",
+            "seen_at": "2026-12-23T14:01:19.469Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-10-21T16:02:37.261Z",
+        "last_seen_sha": "b09cea9058e2",
+        "author": "Nimalaruban Gokul",
+        "maintainer": "Nimalaruban Gokul",
+        "sentence": "MotorDrive library for classic and MX1508 motor drivers, optional sonar, and MPU-6050/6500/9250 gyro turning.",
+        "paragraph": "Supports classic PWM and MX1508 drivers, guarded NewPing sonar on compatible cores, and non-blocking IMU gyro turning.",
+        "category": "Device Control",
+        "architectures": [
+          "*"
+        ],
+        "depends": [
+          "NewPing"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/NimalarubanGokul/MotorDrive-2.0.1.zip",
+        "size": 11161,
+        "previous_version": "1.0.0",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-10-21T12:39:37Z"
+      },
+      "old_version": "1.0.0",
+      "new_version": "2.0.1"
+    }
+  ],
   "removed_libraries": []
 }

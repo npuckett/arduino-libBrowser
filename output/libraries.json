@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-24T13:01:28.728Z",
-  "total_libraries": 10741,
-  "index_etag": "W/\"24a19e17511068ca8092efbb157550c5\"",
-  "index_last_modified": "Thu, 24 Dec 2026 13:00:19 GMT",
+  "enhanced_at": "2026-12-24T14:01:18.663Z",
+  "total_libraries": 10742,
+  "index_etag": "W/\"4f9d62959e3acb7fca92a4eefcea02c5\"",
+  "index_last_modified": "Thu, 24 Dec 2026 14:00:18 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -52332,7 +52332,7 @@
       "repository_name": "yemreeke/BlueGraysIoT",
       "repository_url": "https://github.com/yemreeke/BlueGraysIoT",
       "name": "BlueGraysIoT",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "version_history": [
         {
           "version": "0.1.0",
@@ -52345,15 +52345,19 @@
         {
           "version": "0.2.0",
           "seen_at": "2026-12-05T14:01:48.614Z"
+        },
+        {
+          "version": "0.3.0",
+          "seen_at": "2026-12-24T14:01:17.150Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-11-06T14:01:55.288Z",
-      "last_seen_sha": "ddd32ae46bcf",
+      "last_seen_sha": "38021e18347f",
       "author": "Yunus Emre Eke <info@bluegrays.com>",
       "maintainer": "BlueGrays <info@bluegrays.com>",
       "sentence": "Control ESP32, ESP8266 and Raspberry Pi Pico W boards from the BlueGrays app over a secure WebSocket.",
-      "paragraph": "Switches, sliders, colors and live sensor values with charts in the BlueGrays mobile app. TLS with bundled root certificates, automatic Wi-Fi and server reconnects, rate limiting and state restore after a power cut. The BlueGrays app generates the code. The device key travels only in the connection header and is never printed.",
+      "paragraph": "Switches, sliders, colors and live sensor values with charts in the BlueGrays mobile app. ESP32-CAM photos with flash control and event notifications. TLS with bundled root certificates, automatic Wi-Fi and server reconnects, rate limiting and state restore after a power cut. The BlueGrays app generates the code. The device key travels only in the connection header and is never printed.",
       "category": "Communication",
       "architectures": [
         "esp32",
@@ -52367,9 +52371,9 @@
         "Adafruit NeoPixel",
         "ESP32Servo"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/yemreeke/BlueGraysIoT-0.2.0.zip",
-      "size": 55490,
-      "previous_version": "0.1.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/yemreeke/BlueGraysIoT-0.3.0.zip",
+      "size": 69116,
+      "previous_version": "0.2.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -67157,26 +67161,31 @@
       "repository_name": "IRP-team/ChaparLink",
       "repository_url": "https://github.com/IRP-team/ChaparLink",
       "name": "ChaparLink",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "version_history": [
         {
           "version": "1.0.1",
           "seen_at": "2026-12-24T12:02:39.625Z"
+        },
+        {
+          "version": "1.1.0",
+          "seen_at": "2026-12-24T14:01:17.150Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-12-24T12:02:39.625Z",
-      "last_seen_sha": "a9de4ced9be9",
+      "last_seen_sha": "80e2e92c7a14",
       "author": "shantiya amiri",
       "maintainer": "shantiya amiri <shantiya.amiri.official@gmail.com>",
       "sentence": "Simple and powerful UART messaging.",
-      "paragraph": "Works on ESP32 and Linux boards.",
+      "paragraph": "Named typed messages with CRC and ACK. Any Arduino board, ESP32, Raspberry Pi, Jetson and Python.",
       "category": "Communication",
       "architectures": [
-        "esp32"
+        "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/IRP-team/ChaparLink-1.0.1.zip",
-      "size": 29066,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/IRP-team/ChaparLink-1.1.0.zip",
+      "size": 52906,
+      "previous_version": "1.0.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -96313,7 +96322,7 @@
       "repository_name": "dkworks108/DU_UI",
       "repository_url": "https://github.com/dkworks108/DU_UI",
       "name": "DU_UI",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "version_history": [
         {
           "version": "1.1.0",
@@ -96322,11 +96331,15 @@
         {
           "version": "1.2.0",
           "seen_at": "2026-12-19T08:01:37.849Z"
+        },
+        {
+          "version": "1.3.0",
+          "seen_at": "2026-12-24T14:01:17.150Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-12-18T12:02:37.111Z",
-      "last_seen_sha": "6820a25fdcfa",
+      "last_seen_sha": "ab91ec4f83d0",
       "author": "dkworks108 <dkworks108@gmail.com>",
       "maintainer": "dkworks108 <dkworks108@gmail.com>",
       "sentence": "Zero-config, safety-first Wi-Fi WebSocket & mDNS UI controller for ESP32 robots (Non-Commercial Use Only).",
@@ -96339,9 +96352,9 @@
         "WebSockets",
         "ArduinoJson"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/dkworks108/DU_UI-1.2.0.zip",
-      "size": 31650,
-      "previous_version": "1.1.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/dkworks108/DU_UI-1.3.0.zip",
+      "size": 40328,
+      "previous_version": "1.2.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -130714,6 +130727,39 @@
       "github_language": "C++",
       "github_updated_at": "2026-05-12T17:22:56Z",
       "download_url": "https://github.com/hafidhh/FlowSensor-Arduino"
+    },
+    {
+      "repository_name": "hashiiym/FluxClient",
+      "repository_url": "https://github.com/hashiiym/FluxClient",
+      "name": "FluxClient",
+      "version": "0.1.0",
+      "version_history": [
+        {
+          "version": "0.1.0",
+          "seen_at": "2026-12-24T14:01:17.150Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-24T14:01:17.150Z",
+      "last_seen_sha": "bf7efeab5d98",
+      "author": "Muhammed Hashim CH",
+      "maintainer": "Muhammed Hashim CH",
+      "sentence": "Official ESP32 MQTT-over-TLS telemetry, command/ACK, and structured logging SDK for FLUX.",
+      "paragraph": "Beginner-friendly Arduino client implementing FLUX MQTT Protocol v1 with mandatory TLS CA trust, NTP UTC clock sync, configurable >=10s telemetry intervals, command expiration & deduplication safeguards, and exponential reconnect backoff.",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "depends": [
+        "PubSubClient",
+        "ArduinoJson"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/hashiiym/FluxClient-0.1.0.zip",
+      "size": 12040,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-24T11:18:21Z"
     },
     {
       "repository_name": "FluxGarage/LED-Animator",
@@ -248407,7 +248453,7 @@
       "repository_name": "hmueller01/pubsubclient3",
       "repository_url": "https://github.com/hmueller01/pubsubclient3",
       "name": "PubSubClient3",
-      "version": "3.3.2",
+      "version": "3.3.3",
       "version_history": [
         {
           "version": "3.3.0",
@@ -248420,11 +248466,15 @@
         {
           "version": "3.3.2",
           "seen_at": "2026-09-29T22:02:56.084Z"
+        },
+        {
+          "version": "3.3.3",
+          "seen_at": "2026-12-24T14:01:17.150Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-06-13T08:09:35Z",
-      "last_seen_sha": "087bcdd9751c",
+      "last_seen_sha": "ddba46885616",
       "author": "Nick O'Leary <nick.oleary@gmail.com>",
       "maintainer": "Holger Mueller <github@euhm.de>",
       "sentence": "A client library for MQTT messaging.",
@@ -248434,9 +248484,9 @@
         "*"
       ],
       "license": "MIT",
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/hmueller01/PubSubClient3-3.3.2.zip",
-      "size": 62163,
-      "previous_version": "3.3.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/hmueller01/PubSubClient3-3.3.3.zip",
+      "size": 64400,
+      "previous_version": "3.3.2",
       "github_stars": 58,
       "github_forks": 7,
       "github_language": "C++",
@@ -305871,7 +305921,7 @@
       "repository_name": "steamicc/arduino-steami",
       "repository_url": "https://github.com/steamicc/arduino-steami",
       "name": "STeaMi",
-      "version": "0.80.0",
+      "version": "0.80.1",
       "version_history": [
         {
           "version": "0.26.0",
@@ -306104,11 +306154,15 @@
         {
           "version": "0.80.0",
           "seen_at": "2026-12-24T08:02:17.701Z"
+        },
+        {
+          "version": "0.80.1",
+          "seen_at": "2026-12-24T14:01:17.150Z"
         }
       ],
-      "release_count": 58,
+      "release_count": 59,
       "first_seen_at": "2026-11-24T16:01:44.587Z",
-      "last_seen_sha": "e6c340ef2e4c",
+      "last_seen_sha": "3e3108d5fd84",
       "author": "STeaMi contributors",
       "maintainer": "STeaMi contributors",
       "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
@@ -306120,9 +306174,9 @@
       "depends": [
         "STM32duinoBLE"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.80.0.zip",
-      "size": 514683,
-      "previous_version": "0.79.6",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.80.1.zip",
+      "size": 515150,
+      "previous_version": "0.80.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -356320,7 +356374,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10536,
-    "total_dependencies": 6043
+    "with_github_metadata": 10537,
+    "total_dependencies": 6045
   }
 }

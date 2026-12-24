@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-24T15:01:14.028Z",
-  "total_libraries": 10742,
-  "index_etag": "W/\"4f9d62959e3acb7fca92a4eefcea02c5\"",
-  "index_last_modified": "Thu, 24 Dec 2026 15:00:19 GMT",
+  "enhanced_at": "2026-12-24T16:01:26.562Z",
+  "total_libraries": 10743,
+  "index_etag": "W/\"81e7219e33e70991012e93194e1d21b6\"",
+  "index_last_modified": "Thu, 24 Dec 2026 16:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -114617,6 +114617,35 @@
       "github_language": "C++",
       "github_updated_at": "2026-03-06T11:10:14Z",
       "download_url": "https://github.com/ShravanaHS/ESP32ControlStudio.git"
+    },
+    {
+      "repository_name": "Oliver-Yen/WiFi_CSI.ESP32.HumanActivity",
+      "repository_url": "https://github.com/Oliver-Yen/WiFi_CSI.ESP32.HumanActivity",
+      "name": "ESP32CSIGAIN",
+      "version": "0.1.0",
+      "version_history": [
+        {
+          "version": "0.1.0",
+          "seen_at": "2026-12-24T16:01:24.934Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-24T16:01:24.934Z",
+      "last_seen_sha": "549edebd9e50",
+      "author": "Oliver-Yen_ChatGPT",
+      "maintainer": "Oliver-Yen <oliveryen21@gmail.com>",
+      "sentence": "ESP32 Wi-Fi CSI capture, decoding, activity scoring, JSON output and calibrated fingerprint positioning.",
+      "paragraph": "Library for original ESP32, ESP32-S3, ESP32-C3 and ESP32-C6 using the native ESP-IDF Wi-Fi CSI APIs. Able to use with IDE via JSON output.",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Oliver-Yen/ESP32CSIGAIN-0.1.0.zip",
+      "size": 43731,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-19T14:42:07Z"
     },
     {
       "repository_name": "wicked-rainman/ESP32Dispatcher",
@@ -248329,7 +248358,7 @@
       "repository_name": "Puara/puara-arduino",
       "repository_url": "https://github.com/Puara/puara-arduino",
       "name": "puara-module",
-      "version": "1.0.1",
+      "version": "2.0.0",
       "version_history": [
         {
           "version": "1.0.1",
@@ -248338,21 +248367,25 @@
         {
           "version": "1.0.1",
           "seen_at": "2026-06-30T22:37:15.403Z"
+        },
+        {
+          "version": "2.0.0",
+          "seen_at": "2026-12-24T16:01:24.934Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-02-05T08:01:41Z",
-      "last_seen_sha": "f2ee73f9e81b",
+      "last_seen_sha": "6246c6fb2a09",
       "author": "Edu_Meneses",
       "maintainer": "Edu <emeneses@sat.qc.ca>, SAT <innovation@sat.qc.ca>",
       "sentence": "esp32 DMI helpers",
-      "paragraph": "Puara Module facilitates embedded system development by providing a set of pre-defined modules that manage filesystem, web server, and network connections so users can focus on prototyping the rest of their system. This project is designed for artists and creators interested in developing distributed systems, creating interactive installations, building network-based projects.",
+      "paragraph": "Puara Module facilitates embedded system development by providing a set of pre-defined modules that manage the configuration, the web server, and the network connections so users can focus on prototyping the rest of their system. This project is designed for artists and creators interested in developing distributed systems, creating interactive installations, and building network-based projects.",
       "category": "Device Control",
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/Puara/puara_module-1.0.1.zip",
-      "size": 86984,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Puara/puara_module-2.0.0.zip",
+      "size": 79976,
       "previous_version": "1.0.1",
       "github_stars": 0,
       "github_forks": 0,
@@ -305921,7 +305954,7 @@
       "repository_name": "steamicc/arduino-steami",
       "repository_url": "https://github.com/steamicc/arduino-steami",
       "name": "STeaMi",
-      "version": "0.80.1",
+      "version": "0.80.2",
       "version_history": [
         {
           "version": "0.26.0",
@@ -306158,11 +306191,15 @@
         {
           "version": "0.80.1",
           "seen_at": "2026-12-24T14:01:17.150Z"
+        },
+        {
+          "version": "0.80.2",
+          "seen_at": "2026-12-24T16:01:24.934Z"
         }
       ],
-      "release_count": 59,
+      "release_count": 60,
       "first_seen_at": "2026-11-24T16:01:44.587Z",
-      "last_seen_sha": "3e3108d5fd84",
+      "last_seen_sha": "70c93c1f46d9",
       "author": "STeaMi contributors",
       "maintainer": "STeaMi contributors",
       "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
@@ -306174,9 +306211,9 @@
       "depends": [
         "STM32duinoBLE"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.80.1.zip",
-      "size": 515150,
-      "previous_version": "0.80.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.80.2.zip",
+      "size": 515525,
+      "previous_version": "0.80.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -356374,7 +356411,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10537,
+    "with_github_metadata": 10538,
     "total_dependencies": 6045
   }
 }

@@ -1,6 +1,49 @@
 {
-  "since": "2026-12-25T07:01:46.952Z",
+  "since": "2026-12-25T08:02:35.155Z",
   "new_libraries": [],
-  "updated_libraries": [],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "Lonely-Binary/LonelyBinaryDisplay",
+        "repository_url": "https://github.com/Lonely-Binary/LonelyBinaryDisplay",
+        "name": "Lonely Binary Display",
+        "version": "0.3.0",
+        "version_history": [
+          {
+            "version": "0.2.0",
+            "seen_at": "2026-12-02T06:04:17.715Z"
+          },
+          {
+            "version": "0.3.0",
+            "seen_at": "2026-12-25T08:02:35.155Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-12-02T06:04:17.715Z",
+        "last_seen_sha": "150c872cacac",
+        "author": "Lonely Binary <hello@lonelybinary.com>",
+        "maintainer": "Lonely Binary <hello@lonelybinary.com>",
+        "sentence": "One-line setup for every Lonely Binary display, SPI, parallel, VGA or HDMI, touch included — change one constant to swap panels.",
+        "paragraph": "All Lonely Binary display modules share a 15-pin FPC and one breakout, so swapping a panel is a hardware no-op. This library makes it a software no-op too: LB_Display display(LB_TFT_24) resolves the driver IC, resolution, inversion, column/row offsets, SPI clock and backlight polarity from a built-in panel table, and picks the right GPIOs for the ESP32-S3 or classic ESP32 you selected. Backlight dimming, rotation-aware offsets and a framebuffer are handled for you, by the library's own panel driver. Brought to you by Lonely Binary — this library exists because of the wonderful customers who buy our products and keep supporting our open-source work. Thank you!",
+        "category": "Display",
+        "architectures": [
+          "esp32"
+        ],
+        "license": "MIT",
+        "depends": [
+          "Lonely Binary GFX"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/Lonely-Binary/Lonely_Binary_Display-0.3.0.zip",
+        "size": 3086023,
+        "previous_version": "0.2.0",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-11-05T00:42:24Z"
+      },
+      "old_version": "0.2.0",
+      "new_version": "0.3.0"
+    }
+  ],
   "removed_libraries": []
 }

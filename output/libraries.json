@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-25T17:01:22.977Z",
-  "total_libraries": 10743,
-  "index_etag": "W/\"169796f3e311ce1c667d1af1f02a9939\"",
-  "index_last_modified": "Fri, 25 Dec 2026 17:00:19 GMT",
+  "enhanced_at": "2026-12-25T18:01:45.733Z",
+  "total_libraries": 10748,
+  "index_etag": "W/\"e294e667e362a6c0e2b2074927593386\"",
+  "index_last_modified": "Fri, 25 Dec 2026 18:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -51231,6 +51231,38 @@
       "github_updated_at": "2026-06-27T09:15:28Z"
     },
     {
+      "repository_name": "carstenkoester/BLEConfig",
+      "repository_url": "https://github.com/carstenkoester/BLEConfig",
+      "name": "BLEConfig",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-25T18:01:38.828Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-25T18:01:38.828Z",
+      "last_seen_sha": "9d5bfd6afdd4",
+      "author": "Carsten Koester",
+      "maintainer": "Carsten Koester",
+      "sentence": "Runtime configuration for ESP32 over Bluetooth LE, stored persistently in NVS.",
+      "paragraph": "Declare configuration items (signed and unsigned integers with a valid range, booleans, strings); each becomes a BLE characteristic with a name and format descriptor, and its value is kept in NVS (Preferences) across reboots. Typically opened for a short window after boot.",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "depends": [
+        "NimBLE-Arduino"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/carstenkoester/BLEConfig-1.0.0.zip",
+      "size": 31131,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2025-09-14T00:52:55Z"
+    },
+    {
       "repository_name": "neman-io/Bleeper",
       "repository_url": "https://github.com/workilabs/Bleeper",
       "name": "Bleeper",
@@ -93120,6 +93152,72 @@
       "download_url": "https://github.com/AlessioSavelli/DMXasLED"
     },
     {
+      "repository_name": "carstenkoester/DMXGadget",
+      "repository_url": "https://github.com/carstenkoester/DMXGadget",
+      "name": "DMXGadget",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-25T18:01:38.828Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-25T18:01:38.828Z",
+      "last_seen_sha": "41b9385eebf8",
+      "author": "Carsten Koester",
+      "maintainer": "Carsten Koester",
+      "sentence": "Small DMX-controlled ESP32 props: wireless DMX reception, configuration and status handled for you.",
+      "paragraph": "A DMXGadget sketch only drives its outputs (LEDs, NeoPixels, ...). The library receives DMX over DMXNow (ESP-NOW), sACN (E1.31, over WiFi or Ethernet) or nRF24L01 wireless DMX, offers the DMX address and protocol settings for configuration over Bluetooth LE after boot, and runs a status LED, a watchdog and battery monitoring on the supported boards.",
+      "category": "Device Control",
+      "architectures": [
+        "esp32"
+      ],
+      "depends": [
+        "Adafruit NeoPixel",
+        "Battery_18650_Stats",
+        "BLEConfig",
+        "DMXNow",
+        "WirelessDMXReceiver",
+        "sACN"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/carstenkoester/DMXGadget-1.0.0.zip",
+      "size": 6578098,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-23T21:17:12Z"
+    },
+    {
+      "repository_name": "carstenkoester/DMXNow",
+      "repository_url": "https://github.com/carstenkoester/DMXNow",
+      "name": "DMXNow",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-25T18:01:38.828Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-25T18:01:38.828Z",
+      "last_seen_sha": "3c1fe9893f0d",
+      "author": "Carsten Koester",
+      "maintainer": "Carsten Koester",
+      "sentence": "DMX512 over ESP-NOW: a full universe per packet, transmitter and receiver.",
+      "paragraph": "DMXNow sends DMX universes as ESP-NOW v2 broadcasts (up to 1470-byte packets, so one packet carries a whole universe). Includes the receiver, the transmitter, the packet format documentation and a ready-to-use sACN (E1.31) to DMXNow transmitter sketch for Ethernet boards. Needs the Arduino ESP32 core 3.3 or later.",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/carstenkoester/DMXNow-1.0.0.zip",
+      "size": 43855,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2025-10-08T07:09:09Z"
+    },
+    {
       "repository_name": "mathertel/DMXSerial",
       "repository_url": "https://github.com/mathertel/DMXSerial",
       "name": "DMXSerial",
@@ -104258,7 +104356,7 @@
       "repository_name": "ETLCPP/etl-arduino",
       "repository_url": "https://github.com/ETLCPP/etl-arduino",
       "name": "Embedded Template Library ETL",
-      "version": "20.48.1",
+      "version": "20.50.1",
       "version_history": [
         {
           "version": "20.44.2",
@@ -104275,11 +104373,15 @@
         {
           "version": "20.48.1",
           "seen_at": "2026-07-12T12:14:59.597Z"
+        },
+        {
+          "version": "20.50.1",
+          "seen_at": "2026-12-25T18:01:38.828Z"
         }
       ],
-      "release_count": 4,
+      "release_count": 5,
       "first_seen_at": "2025-12-16T07:19:55Z",
-      "last_seen_sha": "d42275383b41",
+      "last_seen_sha": "736dbbe18e2b",
       "author": "John Wellbelove <john.wellbelove@etlcpp.com>",
       "maintainer": "John Wellbelove <john.wellbelove@etlcpp.com>",
       "sentence": "ETL. A C++ template library tailored for embedded systems.",
@@ -104288,9 +104390,9 @@
         "*"
       ],
       "license": "MIT",
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/ETLCPP/Embedded_Template_Library_ETL-20.48.1.zip",
-      "size": 1349757,
-      "previous_version": "20.48.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/ETLCPP/Embedded_Template_Library_ETL-20.50.1.zip",
+      "size": 1437589,
+      "previous_version": "20.48.1",
       "github_stars": 33,
       "github_forks": 6,
       "github_language": "C++",
@@ -149706,7 +149808,7 @@
       "repository_name": "codewitch-honey-crisis/uix",
       "repository_url": "https://github.com/codewitch-honey-crisis/uix",
       "name": "htcw_uix",
-      "version": "1.3.1",
+      "version": "2.0.0",
       "version_history": [
         {
           "version": "1.8.14",
@@ -149715,29 +149817,29 @@
         {
           "version": "1.3.1",
           "seen_at": "2026-06-30T22:37:15.403Z"
+        },
+        {
+          "version": "2.0.0",
+          "seen_at": "2026-12-25T18:01:38.828Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-02-02T07:58:26Z",
-      "last_seen_sha": "cf34c8d2c9e2",
+      "last_seen_sha": "4cccdc0fea6a",
       "author": "honey the codewitch",
       "maintainer": "honey the codewitch",
-      "sentence": "Provides cross user interface functionality",
-      "paragraph": "Provides cross platform user interface functionality",
+      "sentence": "Provides cross platform user interfaces",
+      "paragraph": "Provides cross platform user interface functionality, drawn with htcw_gfx. Requires a core that compiles as C++17 or better",
       "category": "Display",
       "architectures": [
         "*"
       ],
       "depends": [
-        "htcw_bits",
-        "htcw_io",
-        "htcw_ml",
-        "htcw_data",
         "htcw_gfx"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/codewitch-honey-crisis/htcw_uix-1.3.1.zip",
-      "size": 175891,
-      "previous_version": "1.8.14",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/codewitch-honey-crisis/htcw_uix-2.0.0.zip",
+      "size": 1120055,
+      "previous_version": "1.3.1",
       "github_stars": 15,
       "github_forks": 0,
       "github_language": "C++",
@@ -180424,6 +180526,35 @@
       "github_language": "C",
       "github_updated_at": "2025-11-25T08:13:17Z",
       "download_url": "https://github.com/vChavezB/lwip-Arduino"
+    },
+    {
+      "repository_name": "TMRh20/lwIP-Arduino-Maintained",
+      "repository_url": "https://github.com/TMRh20/lwIP-Arduino-Maintained",
+      "name": "lwIP-Arduino-Maintained",
+      "version": "1.0.1",
+      "version_history": [
+        {
+          "version": "1.0.1",
+          "seen_at": "2026-12-25T18:01:38.828Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-25T18:01:38.828Z",
+      "last_seen_sha": "3dc304ab0c99",
+      "author": "Victor Chavez <chavez-bermudez@fh-aachen.de>",
+      "maintainer": "TMRh20 <tmrh20@gmail.com>",
+      "sentence": "LWIP Library port for Arduino - Actively Maintained",
+      "paragraph": "LWIP port for Arduino",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/TMRh20/lwIP_Arduino_Maintained-1.0.1.zip",
+      "size": 1362006,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C",
+      "github_updated_at": "2026-12-25T15:02:31Z"
     },
     {
       "repository_name": "alecxcode/LX16A-bus",
@@ -305977,7 +306108,7 @@
       "repository_name": "steamicc/arduino-steami",
       "repository_url": "https://github.com/steamicc/arduino-steami",
       "name": "STeaMi",
-      "version": "0.84.0",
+      "version": "0.85.0",
       "version_history": [
         {
           "version": "0.26.0",
@@ -306234,11 +306365,15 @@
         {
           "version": "0.84.0",
           "seen_at": "2026-12-25T16:01:20.468Z"
+        },
+        {
+          "version": "0.85.0",
+          "seen_at": "2026-12-25T18:01:38.828Z"
         }
       ],
-      "release_count": 64,
+      "release_count": 65,
       "first_seen_at": "2026-11-24T16:01:44.587Z",
-      "last_seen_sha": "73ee92e5f3ad",
+      "last_seen_sha": "91ee00a1408c",
       "author": "STeaMi contributors",
       "maintainer": "STeaMi contributors",
       "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
@@ -306250,9 +306385,9 @@
       "depends": [
         "STM32duinoBLE"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.84.0.zip",
-      "size": 548735,
-      "previous_version": "0.83.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.85.0.zip",
+      "size": 550650,
+      "previous_version": "0.84.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -315077,7 +315212,7 @@
       "repository_name": "Sierrastdio/SWP2P",
       "repository_url": "https://github.com/Sierrastdio/SWP2P",
       "name": "SWP2P",
-      "version": "2.1.5",
+      "version": "3.1.5",
       "version_history": [
         {
           "version": "0.0.0",
@@ -315102,22 +315237,26 @@
         {
           "version": "2.1.5",
           "seen_at": "2026-11-24T06:03:03.955Z"
+        },
+        {
+          "version": "3.1.5",
+          "seen_at": "2026-12-25T18:01:38.828Z"
         }
       ],
-      "release_count": 6,
+      "release_count": 7,
       "first_seen_at": "2026-09-01T16:24:13.161Z",
-      "last_seen_sha": "1f79c37dc303",
+      "last_seen_sha": "ed027b9a2905",
       "author": "Sierrastdio",
       "maintainer": "Sierrastdio",
-      "sentence": "A custom software-based peer-to-peer communication library for Arduino.",
+      "sentence": "software-based peer-to-peer masterless Bus Communication library for Arduino.",
       "paragraph": "SWP2P allows multi-node communication using shared clock, busy, ack, and data lines with hardware interrupts. 2 pull-up resistors are required.",
       "category": "Communication",
       "architectures": [
         "avr"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/Sierrastdio/SWP2P-2.1.5.zip",
-      "size": 40459,
-      "previous_version": "1.1.5",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Sierrastdio/SWP2P-3.1.5.zip",
+      "size": 42895,
+      "previous_version": "2.1.5",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -349272,6 +349411,39 @@
       "github_updated_at": "2026-04-02T15:13:21Z"
     },
     {
+      "repository_name": "carstenkoester/WirelessDMXReceiver",
+      "repository_url": "https://github.com/carstenkoester/WirelessDMXReceiver",
+      "name": "WirelessDMXReceiver",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-25T18:01:38.828Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-25T18:01:38.828Z",
+      "last_seen_sha": "0434681d8af7",
+      "author": "Carsten Koester",
+      "maintainer": "Carsten Koester",
+      "sentence": "Receiver for the cheap nRF24L01-based wireless DMX transmitters.",
+      "paragraph": "Receives DMX from commercially available 2.4 GHz wireless DMX transmitters that use an nRF24L01 radio, with an nRF24L01 module on an ESP32. Scans for the transmitter's channel and ID, receives in a background task and keeps a full DMX buffer. Includes an adapter PCB for Feather boards.",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "depends": [
+        "RF24",
+        "RingBuffer"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/carstenkoester/WirelessDMXReceiver-1.0.0.zip",
+      "size": 200616,
+      "github_stars": 2,
+      "github_forks": 2,
+      "github_language": "C++",
+      "github_updated_at": "2026-02-25T08:55:11Z"
+    },
+    {
       "repository_name": "HavishVivek/WirelessRC",
       "repository_url": "https://github.com/HavishVivek/WirelessRC",
       "name": "WirelessRC",
@@ -356463,7 +356635,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10538,
-    "total_dependencies": 6044
+    "with_github_metadata": 10543,
+    "total_dependencies": 6049
   }
 }

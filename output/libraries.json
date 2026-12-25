@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-25T15:01:18.604Z",
+  "enhanced_at": "2026-12-25T16:01:20.561Z",
   "total_libraries": 10743,
-  "index_etag": "W/\"8383cbad99249dc6bb30074cf8c43091\"",
-  "index_last_modified": "Fri, 25 Dec 2026 15:00:19 GMT",
+  "index_etag": "W/\"169796f3e311ce1c667d1af1f02a9939\"",
+  "index_last_modified": "Fri, 25 Dec 2026 16:00:20 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -149295,7 +149295,7 @@
       "repository_name": "codewitch-honey-crisis/gfx",
       "repository_url": "https://github.com/codewitch-honey-crisis/gfx",
       "name": "htcw_gfx",
-      "version": "2.11.10",
+      "version": "3.0.0",
       "version_history": [
         {
           "version": "2.2.17",
@@ -149432,26 +149432,29 @@
         {
           "version": "2.11.10",
           "seen_at": "2026-12-24T02:02:36.198Z"
+        },
+        {
+          "version": "3.0.0",
+          "seen_at": "2026-12-25T16:01:20.468Z"
         }
       ],
-      "release_count": 34,
+      "release_count": 35,
       "first_seen_at": "2026-04-18T08:09:23Z",
-      "last_seen_sha": "033b9aa0a47b",
+      "last_seen_sha": "68e14c87d35b",
       "author": "honey the codewitch",
       "maintainer": "honey the codewitch",
       "sentence": "Provides cross platform graphics",
-      "paragraph": "Provides cross platform graphics functionality",
+      "paragraph": "Provides cross platform graphics functionality. Requires a core that compiles as C++17 or better",
       "category": "Display",
       "architectures": [
         "*"
       ],
       "depends": [
-        "htcw_data",
         "htcw_ml"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/codewitch-honey-crisis/htcw_gfx-2.11.10.zip",
-      "size": 948703,
-      "previous_version": "2.11.9",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/codewitch-honey-crisis/htcw_gfx-3.0.0.zip",
+      "size": 1591414,
+      "previous_version": "2.11.10",
       "github_stars": 140,
       "github_forks": 9,
       "github_language": "C++",
@@ -305974,7 +305977,7 @@
       "repository_name": "steamicc/arduino-steami",
       "repository_url": "https://github.com/steamicc/arduino-steami",
       "name": "STeaMi",
-      "version": "0.83.0",
+      "version": "0.84.0",
       "version_history": [
         {
           "version": "0.26.0",
@@ -306227,11 +306230,15 @@
         {
           "version": "0.83.0",
           "seen_at": "2026-12-25T12:02:48.001Z"
+        },
+        {
+          "version": "0.84.0",
+          "seen_at": "2026-12-25T16:01:20.468Z"
         }
       ],
-      "release_count": 63,
+      "release_count": 64,
       "first_seen_at": "2026-11-24T16:01:44.587Z",
-      "last_seen_sha": "cf618cba5997",
+      "last_seen_sha": "73ee92e5f3ad",
       "author": "STeaMi contributors",
       "maintainer": "STeaMi contributors",
       "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
@@ -306243,9 +306250,9 @@
       "depends": [
         "STM32duinoBLE"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.83.0.zip",
-      "size": 546006,
-      "previous_version": "0.82.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.84.0.zip",
+      "size": 548735,
+      "previous_version": "0.83.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -339700,7 +339707,7 @@
       "repository_name": "uStepper/uStepperS32",
       "repository_url": "https://github.com/uStepper/uStepperS32",
       "name": "uStepperS32",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "version_history": [
         {
           "version": "1.1.0",
@@ -339721,11 +339728,15 @@
         {
           "version": "1.5.0",
           "seen_at": "2026-12-20T22:03:07.634Z"
+        },
+        {
+          "version": "1.6.0",
+          "seen_at": "2026-12-25T16:01:20.468Z"
         }
       ],
-      "release_count": 5,
+      "release_count": 6,
       "first_seen_at": "2025-07-21T16:33:50Z",
-      "last_seen_sha": "ec4b6b26e7c0",
+      "last_seen_sha": "d71526ce3a38",
       "author": "uStepper ApS",
       "maintainer": "Thomas Olsen (thomas@ustepper.com)",
       "sentence": "Library offering support for uStepper S32",
@@ -339734,9 +339745,9 @@
       "architectures": [
         "stm32"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/uStepper/uStepperS32-1.5.0.zip",
-      "size": 6832696,
-      "previous_version": "1.4.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/uStepper/uStepperS32-1.6.0.zip",
+      "size": 6835057,
+      "previous_version": "1.5.0",
       "github_stars": 10,
       "github_forks": 6,
       "github_language": "C++",
@@ -356453,6 +356464,6 @@
     "total_categories": 78,
     "total_architectures": 161,
     "with_github_metadata": 10538,
-    "total_dependencies": 6045
+    "total_dependencies": 6044
   }
 }

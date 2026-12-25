@@ -1,6 +1,49 @@
 {
-  "since": "2026-12-25T01:01:30.314Z",
+  "since": "2026-12-25T02:02:45.928Z",
   "new_libraries": [],
-  "updated_libraries": [],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "iotaps/iotaps-library",
+        "repository_url": "https://github.com/iotaps/iotaps-library",
+        "name": "IoTAPS",
+        "version": "1.0.1",
+        "version_history": [
+          {
+            "version": "1.0.0",
+            "seen_at": "2026-12-20T12:02:36.635Z"
+          },
+          {
+            "version": "1.0.1",
+            "seen_at": "2026-12-25T02:02:45.928Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-12-20T12:02:36.635Z",
+        "last_seen_sha": "4cac89203838",
+        "author": "IoTAPS",
+        "maintainer": "IoTAPS <support@iotaps.com>",
+        "sentence": "Enterprise IoT device SDK for ESP32, ESP8266, Raspberry Pi Pico W, Arduino Wi-Fi, Ethernet, Cellular, Linux, and AVR boards over verified MQTT/TLS.",
+        "paragraph": "Official IoTAPS Library v1.0.1. Connect production fleets to IoTAPS with verified MQTT over TLS, datastreams (virtualWrite), real-time dashboard commands (IOTAPS_WRITE), non-blocking RTOS networking, multi-network failover, flash-backed offline buffering, AP Hotspot and Bluetooth LE provisioning, structured remote logs, and Ed25519-signed OTA firmware updates.",
+        "category": "Communication",
+        "architectures": [
+          "*"
+        ],
+        "depends": [
+          "MQTT",
+          "ArduinoJson"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/iotaps/IoTAPS-1.0.1.zip",
+        "size": 231872,
+        "previous_version": "1.0.0",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-12-20T08:14:39Z"
+      },
+      "old_version": "1.0.0",
+      "new_version": "1.0.1"
+    }
+  ],
   "removed_libraries": []
 }

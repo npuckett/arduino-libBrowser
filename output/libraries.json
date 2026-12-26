@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-26T07:01:45.526Z",
-  "total_libraries": 10751,
-  "index_etag": "W/\"8b1b43cbf01bc8681816f435a293d19b\"",
-  "index_last_modified": "Sat, 26 Dec 2026 07:00:19 GMT",
+  "enhanced_at": "2026-12-26T08:01:43.318Z",
+  "total_libraries": 10752,
+  "index_etag": "W/\"20f986f2eff0b5f6810cbb16213f08f2\"",
+  "index_last_modified": "Sat, 26 Dec 2026 08:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -146106,6 +146106,35 @@
       "download_url": "https://github.com/RobTillaart/HC4067"
     },
     {
+      "repository_name": "Karambite/HCSR04",
+      "repository_url": "https://github.com/Karambite/HCSR04",
+      "name": "hcsr04",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-26T08:01:41.702Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-26T08:01:41.702Z",
+      "last_seen_sha": "e77293aeecd6",
+      "author": "sushe <01sudesh.e@gmail.com>",
+      "maintainer": "sushe <01sudesh.e@gmail.com>",
+      "sentence": "Arduino driver for the HC-SR04 ultrasonic distance sensor, with centimeter or inch readings, echo timeout and status codes for error handling.",
+      "paragraph": "HCSR04",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Karambite/hcsr04-1.0.0.zip",
+      "size": 4317,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-26T05:33:19Z"
+    },
+    {
       "repository_name": "Martinsos/arduino-lib-hc-sr04",
       "repository_url": "https://github.com/Martinsos/arduino-lib-hc-sr04",
       "name": "HCSR04",
@@ -186713,7 +186742,7 @@
       "repository_name": "m5stack/M5UnitUnified",
       "repository_url": "https://github.com/m5stack/M5UnitUnified",
       "name": "M5UnitUnified",
-      "version": "0.6.5",
+      "version": "0.6.6",
       "version_history": [
         {
           "version": "0.5.5",
@@ -186754,14 +186783,18 @@
         {
           "version": "0.6.5",
           "seen_at": "2026-11-12T08:02:09.536Z"
+        },
+        {
+          "version": "0.6.6",
+          "seen_at": "2026-12-26T08:01:41.702Z"
         }
       ],
-      "release_count": 10,
+      "release_count": 11,
       "first_seen_at": "2026-06-10T08:41:02Z",
-      "last_seen_sha": "f5a3a4c2334e",
+      "last_seen_sha": "04effb450d6f",
       "author": "M5Stack",
       "maintainer": "M5Stack",
-      "sentence": "M5UnitUnified is a library for unified handling of various M5 units products.",
+      "sentence": "M5UnitUnified is a library for unified handling of various M5 unit products.",
       "paragraph": "Unified hardware abstraction for M5Stack units with common APIs for I2C, GPIO, UART, and SPI communications.",
       "category": "Device Control",
       "architectures": [
@@ -186771,9 +186804,9 @@
         "M5Utility",
         "M5HAL"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/m5stack/M5UnitUnified-0.6.5.zip",
-      "size": 159616,
-      "previous_version": "0.6.4",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/m5stack/M5UnitUnified-0.6.6.zip",
+      "size": 172253,
+      "previous_version": "0.6.5",
       "github_stars": 26,
       "github_forks": 9,
       "github_language": "C++",
@@ -186840,7 +186873,7 @@
       "repository_name": "m5stack/M5Utility",
       "repository_url": "https://github.com/m5stack/M5Utility",
       "name": "M5Utility",
-      "version": "0.3.2",
+      "version": "0.3.3",
       "version_history": [
         {
           "version": "0.1.0",
@@ -186865,11 +186898,15 @@
         {
           "version": "0.3.2",
           "seen_at": "2026-12-16T08:01:39.019Z"
+        },
+        {
+          "version": "0.3.3",
+          "seen_at": "2026-12-26T08:01:41.702Z"
         }
       ],
-      "release_count": 6,
+      "release_count": 7,
       "first_seen_at": "2026-06-04T08:45:37Z",
-      "last_seen_sha": "e18dd89bc977",
+      "last_seen_sha": "f4336cf0922c",
       "author": "M5Stack",
       "maintainer": "M5Stack",
       "sentence": "Library for other M5 libraries and products",
@@ -186878,9 +186915,9 @@
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/m5stack/M5Utility-0.3.2.zip",
-      "size": 188915,
-      "previous_version": "0.3.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/m5stack/M5Utility-0.3.3.zip",
+      "size": 261211,
+      "previous_version": "0.3.2",
       "github_stars": 5,
       "github_forks": 4,
       "github_language": "C++",
@@ -283649,7 +283686,7 @@
       "repository_name": "wassie-dev/simpleOTAClient-Arduino",
       "repository_url": "https://github.com/wassie-dev/simpleOTAClient-Arduino",
       "name": "SimpleOTAClient",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "version_history": [
         {
           "version": "1.0.0",
@@ -283662,11 +283699,15 @@
         {
           "version": "1.2.0",
           "seen_at": "2026-11-21T16:01:37.608Z"
+        },
+        {
+          "version": "1.3.0",
+          "seen_at": "2026-12-26T08:01:41.702Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-10-30T20:01:38.798Z",
-      "last_seen_sha": "20c2a9db421f",
+      "last_seen_sha": "8c8b9df1aa86",
       "author": "SimpleOTA <support@simpleota.com>",
       "maintainer": "SimpleOTA <support@simpleota.com>",
       "sentence": "Thin Arduino-ESP32 client for the SimpleOTA firmware update platform.",
@@ -283676,9 +283717,9 @@
         "esp32"
       ],
       "license": "MIT",
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/wassie-dev/SimpleOTAClient-1.2.0.zip",
-      "size": 170466,
-      "previous_version": "1.0.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/wassie-dev/SimpleOTAClient-1.3.0.zip",
+      "size": 200921,
+      "previous_version": "1.2.0",
       "github_stars": 1,
       "github_forks": 0,
       "github_language": "C",
@@ -306203,7 +306244,7 @@
       "repository_name": "steamicc/arduino-steami",
       "repository_url": "https://github.com/steamicc/arduino-steami",
       "name": "STeaMi",
-      "version": "0.85.1",
+      "version": "0.85.2",
       "version_history": [
         {
           "version": "0.26.0",
@@ -306468,11 +306509,15 @@
         {
           "version": "0.85.1",
           "seen_at": "2026-12-26T00:03:25.855Z"
+        },
+        {
+          "version": "0.85.2",
+          "seen_at": "2026-12-26T08:01:41.702Z"
         }
       ],
-      "release_count": 66,
+      "release_count": 67,
       "first_seen_at": "2026-11-24T16:01:44.587Z",
-      "last_seen_sha": "34649e2afae1",
+      "last_seen_sha": "d422407902ee",
       "author": "STeaMi contributors",
       "maintainer": "STeaMi contributors",
       "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
@@ -306484,9 +306529,9 @@
       "depends": [
         "STM32duinoBLE"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.85.1.zip",
-      "size": 551032,
-      "previous_version": "0.85.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.85.2.zip",
+      "size": 552873,
+      "previous_version": "0.85.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -325592,7 +325637,7 @@
       "repository_name": "Lodevd/TimLib",
       "repository_url": "https://github.com/Lodevd/TimLib",
       "name": "TimLib",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "version_history": [
         {
           "version": "1.0.1",
@@ -325601,11 +325646,15 @@
         {
           "version": "1.1.0",
           "seen_at": "2026-11-28T22:01:24.883Z"
+        },
+        {
+          "version": "1.1.1",
+          "seen_at": "2026-12-26T08:01:41.702Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-01-09T07:48:09Z",
-      "last_seen_sha": "4133a297c7e5",
+      "last_seen_sha": "a6bd3bc1a34e",
       "author": "Lode Van Dyck",
       "maintainer": "Lode Van Dyck",
       "sentence": "Timer library with different types of timers.",
@@ -325614,9 +325663,9 @@
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/Lodevd/TimLib-1.1.0.zip",
-      "size": 34276,
-      "previous_version": "1.0.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Lodevd/TimLib-1.1.1.zip",
+      "size": 25940,
+      "previous_version": "1.1.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -356734,7 +356783,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10546,
+    "with_github_metadata": 10547,
     "total_dependencies": 6049
   }
 }

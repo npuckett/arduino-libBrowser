@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-26T05:01:25.424Z",
-  "total_libraries": 10749,
-  "index_etag": "W/\"c1febd2f28f5a58063d1ab9602ea8812\"",
-  "index_last_modified": "Sat, 26 Dec 2026 05:00:19 GMT",
+  "enhanced_at": "2026-12-26T06:02:48.890Z",
+  "total_libraries": 10751,
+  "index_etag": "W/\"8b1b43cbf01bc8681816f435a293d19b\"",
+  "index_last_modified": "Sat, 26 Dec 2026 06:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -134602,6 +134602,35 @@
       "download_url": "https://hackaday.io/project/12426-gadgetbox-no-more-shield-stacking-or-ugly-wires"
     },
     {
+      "repository_name": "ldjin1114-stack/gadgetpush-arduino",
+      "repository_url": "https://github.com/ldjin1114-stack/gadgetpush-arduino",
+      "name": "GadgetPush",
+      "version": "0.1.0",
+      "version_history": [
+        {
+          "version": "0.1.0",
+          "seen_at": "2026-12-26T06:02:46.000Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-26T06:02:46.000Z",
+      "last_seen_sha": "4fe1bd251ae7",
+      "author": "TniveLab <support@gadgetpush.app>",
+      "maintainer": "TniveLab <support@gadgetpush.app>",
+      "sentence": "Updates ESP32 boards over Wi-Fi from anywhere, and undoes an update that does not work.",
+      "paragraph": "Upload one file on gadgetpush.app and every board fetches it by itself, also behind routers you do not control. New firmware runs on trial: when it cannot reach the server, the board goes back to the firmware before (OTA with rollback). Free for 5 boards.",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/ldjin1114-stack/GadgetPush-0.1.0.zip",
+      "size": 12280,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-26T03:08:34Z"
+    },
+    {
       "repository_name": "NVSL/gadgetron-software-libraries",
       "repository_url": "https://github.com/NVSL/gadgetron-software-libraries",
       "name": "Gadgetron Libraries",
@@ -186163,6 +186192,35 @@
       "github_forks": 6,
       "github_language": "C++",
       "github_updated_at": "2026-06-15T19:04:38Z"
+    },
+    {
+      "repository_name": "m5stack/M5Unit-Stepmotor",
+      "repository_url": "https://github.com/m5stack/M5Unit-Stepmotor",
+      "name": "M5Unit-StepMotor",
+      "version": "1.0.2",
+      "version_history": [
+        {
+          "version": "1.0.2",
+          "seen_at": "2026-12-26T06:02:46.000Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-26T06:02:46.000Z",
+      "last_seen_sha": "1d85c0888384",
+      "author": "M5Stack",
+      "maintainer": "M5Stack",
+      "sentence": "An Arduino library for the M5Stack Unit Stepmotor (SKU: U241).",
+      "paragraph": "I2C stepper gear motor with speed, position and encoder modes, homing, stall protection and position PID.",
+      "category": "Device Control",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/m5stack/M5Unit_StepMotor-1.0.2.zip",
+      "size": 14277,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-26T03:38:21Z"
     },
     {
       "repository_name": "m5stack/M5Unit-Thermal2",
@@ -356676,7 +356734,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10544,
+    "with_github_metadata": 10546,
     "total_dependencies": 6049
   }
 }

@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-26T19:01:00.980Z",
-  "total_libraries": 10755,
-  "index_etag": "W/\"0db7fd27abaa1dd0598577f577805932\"",
-  "index_last_modified": "Sat, 26 Dec 2026 19:00:19 GMT",
+  "enhanced_at": "2026-12-26T20:01:21.915Z",
+  "total_libraries": 10756,
+  "index_etag": "W/\"eb9844e778acd3903ac6212bc7ffb30a\"",
+  "index_last_modified": "Sat, 26 Dec 2026 20:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -66179,6 +66179,35 @@
       "github_forks": 1,
       "github_language": "C++",
       "github_updated_at": "2025-03-06T20:52:56Z"
+    },
+    {
+      "repository_name": "tabahi/CC1101-universal-radio",
+      "repository_url": "https://github.com/tabahi/CC1101-universal-radio",
+      "name": "CC110-Universal-Radio",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-26T20:01:20.372Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-26T20:01:20.372Z",
+      "last_seen_sha": "9b1fc5abc431",
+      "author": "tabahi",
+      "maintainer": "tabahi <tabahi@duck.com>",
+      "sentence": "Portable, robust driver for the TI CC1101 sub-GHz (315/433/868/915 MHz) transceiver.",
+      "paragraph": "Packet TX/RX with variable or fixed length, address filtering, CRC, FEC, whitening, Manchester, interrupt-driven receive and sleep mode. Works on any Arduino core with the SPI library (ESP32, AVR / Arduino Nano, RP2040 / Raspberry Pi Pico), on any SPI bus and pins, and handles the CC1101 SPI and RX FIFO errata.",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/tabahi/CC110_Universal_Radio-1.0.0.zip",
+      "size": 34750,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-11-15T22:20:39Z"
     },
     {
       "repository_name": "mfurga/cc1101",
@@ -306347,7 +306376,7 @@
       "repository_name": "steamicc/arduino-steami",
       "repository_url": "https://github.com/steamicc/arduino-steami",
       "name": "STeaMi",
-      "version": "0.85.12",
+      "version": "0.85.13",
       "version_history": [
         {
           "version": "0.26.0",
@@ -306628,11 +306657,15 @@
         {
           "version": "0.85.12",
           "seen_at": "2026-12-26T18:01:24.031Z"
+        },
+        {
+          "version": "0.85.13",
+          "seen_at": "2026-12-26T20:01:20.372Z"
         }
       ],
-      "release_count": 70,
+      "release_count": 71,
       "first_seen_at": "2026-11-24T16:01:44.587Z",
-      "last_seen_sha": "66ba315771b6",
+      "last_seen_sha": "9fb76aee6cf1",
       "author": "STeaMi contributors",
       "maintainer": "STeaMi contributors",
       "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
@@ -306644,9 +306677,9 @@
       "depends": [
         "STM32duinoBLE"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.85.12.zip",
-      "size": 556605,
-      "previous_version": "0.85.10",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.85.13.zip",
+      "size": 556758,
+      "previous_version": "0.85.12",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -356982,7 +357015,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10550,
+    "with_github_metadata": 10551,
     "total_dependencies": 6050
   }
 }

@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-26T17:01:22.626Z",
-  "total_libraries": 10754,
-  "index_etag": "W/\"0bf711e45d0939e642237b59f7a58a65\"",
-  "index_last_modified": "Sat, 26 Dec 2026 17:00:19 GMT",
+  "enhanced_at": "2026-12-26T18:01:25.432Z",
+  "total_libraries": 10755,
+  "index_etag": "W/\"0db7fd27abaa1dd0598577f577805932\"",
+  "index_last_modified": "Sat, 26 Dec 2026 18:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -162111,6 +162111,38 @@
       "download_url": "https://github.com/Blue-Crescent/JJYReceiver.git"
     },
     {
+      "repository_name": "Arushan2/JkBmsBle",
+      "repository_url": "https://github.com/Arushan2/JkBmsBle",
+      "name": "JkBmsBle",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-26T18:01:24.031Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-26T18:01:24.031Z",
+      "last_seen_sha": "8bb105b5d69f",
+      "author": "Arushan",
+      "maintainer": "Arushan",
+      "sentence": "ESP32 NimBLE driver for Jikong (JK) BMS over Bluetooth Low Energy (JK02_32S / JK-PB series).",
+      "paragraph": "Connects an ESP32 to a JK BMS via NimBLE-Arduino, verifies frame checksums, parses 32-bit pack current/capacity, up to 24 cell voltages, temperatures, balancing state, alarms, and device/protection settings (Frames 0x01, 0x02, 0x03).",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "depends": [
+        "NimBLE-Arduino"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Arushan2/JkBmsBle-1.0.0.zip",
+      "size": 12415,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-26T15:16:58Z"
+    },
+    {
       "repository_name": "chrissank/JKBMSInterface",
       "repository_url": "https://github.com/chrissank/JKBMSInterface",
       "name": "JKBMSInterface",
@@ -231240,7 +231272,7 @@
       "repository_name": "Domochip/Palazzetti",
       "repository_url": "https://github.com/Domochip/Palazzetti",
       "name": "Palazzetti",
-      "version": "4.1.2",
+      "version": "4.1.3",
       "version_history": [
         {
           "version": "3.4.0",
@@ -231269,11 +231301,15 @@
         {
           "version": "4.1.2",
           "seen_at": "2026-12-23T16:01:47.622Z"
+        },
+        {
+          "version": "4.1.3",
+          "seen_at": "2026-12-26T18:01:24.031Z"
         }
       ],
-      "release_count": 7,
+      "release_count": 8,
       "first_seen_at": "2026-06-08T08:46:40Z",
-      "last_seen_sha": "5d69fa9a2cff",
+      "last_seen_sha": "3982bbb97963",
       "author": "Domochip <domochip@hotmail.com>",
       "maintainer": "Domochip <domochip@hotmail.com>",
       "sentence": "A communication library for fumis/palazzetti stove.",
@@ -231282,9 +231318,9 @@
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/Domochip/Palazzetti-4.1.2.zip",
-      "size": 29124,
-      "previous_version": "4.1.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Domochip/Palazzetti-4.1.3.zip",
+      "size": 29451,
+      "previous_version": "4.1.2",
       "github_stars": 12,
       "github_forks": 6,
       "github_language": "C++",
@@ -306311,7 +306347,7 @@
       "repository_name": "steamicc/arduino-steami",
       "repository_url": "https://github.com/steamicc/arduino-steami",
       "name": "STeaMi",
-      "version": "0.85.10",
+      "version": "0.85.12",
       "version_history": [
         {
           "version": "0.26.0",
@@ -306588,11 +306624,15 @@
         {
           "version": "0.85.10",
           "seen_at": "2026-12-26T12:01:52.861Z"
+        },
+        {
+          "version": "0.85.12",
+          "seen_at": "2026-12-26T18:01:24.031Z"
         }
       ],
-      "release_count": 69,
+      "release_count": 70,
       "first_seen_at": "2026-11-24T16:01:44.587Z",
-      "last_seen_sha": "35b968b98057",
+      "last_seen_sha": "66ba315771b6",
       "author": "STeaMi contributors",
       "maintainer": "STeaMi contributors",
       "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
@@ -306604,9 +306644,9 @@
       "depends": [
         "STM32duinoBLE"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.85.10.zip",
-      "size": 555593,
-      "previous_version": "0.85.9",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.85.12.zip",
+      "size": 556605,
+      "previous_version": "0.85.10",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -327141,16 +327181,20 @@
       "repository_name": "alexpg05/tinykw-arduino-de",
       "repository_url": "https://github.com/alexpg05/tinykw-arduino-de",
       "name": "TinyKW_DE",
-      "version": "1.1.11",
+      "version": "1.1.12",
       "version_history": [
         {
           "version": "1.1.11",
           "seen_at": "2026-12-23T20:01:26.983Z"
+        },
+        {
+          "version": "1.1.12",
+          "seen_at": "2026-12-26T18:01:24.031Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-12-23T20:01:26.983Z",
-      "last_seen_sha": "3088ecce3948",
+      "last_seen_sha": "2debf36f61a2",
       "author": "alexpg05",
       "maintainer": "alexpg05",
       "sentence": "Wake word detection and keyword spotting for ESP32-S3.",
@@ -327159,8 +327203,9 @@
       "architectures": [
         "esp32"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/alexpg05/TinyKW_DE-1.1.11.zip",
-      "size": 345252,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/alexpg05/TinyKW_DE-1.1.12.zip",
+      "size": 345295,
+      "previous_version": "1.1.11",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C",
@@ -327170,7 +327215,7 @@
       "repository_name": "alexpg05/tinykw-arduino-en",
       "repository_url": "https://github.com/alexpg05/tinykw-arduino-en",
       "name": "TinyKW_EN",
-      "version": "1.1.11",
+      "version": "1.1.12",
       "version_history": [
         {
           "version": "1.1.9",
@@ -327183,11 +327228,15 @@
         {
           "version": "1.1.11",
           "seen_at": "2026-12-23T18:01:40.305Z"
+        },
+        {
+          "version": "1.1.12",
+          "seen_at": "2026-12-26T18:01:24.031Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-12-23T14:01:19.469Z",
-      "last_seen_sha": "279e3a05270f",
+      "last_seen_sha": "b55b98b4602c",
       "author": "alexpg05",
       "maintainer": "alexpg05",
       "sentence": "Wake word detection and keyword spotting for ESP32-S3.",
@@ -327196,9 +327245,9 @@
       "architectures": [
         "esp32"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/alexpg05/TinyKW_EN-1.1.11.zip",
-      "size": 346637,
-      "previous_version": "1.1.10",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/alexpg05/TinyKW_EN-1.1.12.zip",
+      "size": 346682,
+      "previous_version": "1.1.11",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C",
@@ -327208,16 +327257,20 @@
       "repository_name": "alexpg05/tinykw-arduino-es",
       "repository_url": "https://github.com/alexpg05/tinykw-arduino-es",
       "name": "TinyKW_ES",
-      "version": "1.1.11",
+      "version": "1.1.12",
       "version_history": [
         {
           "version": "1.1.11",
           "seen_at": "2026-12-23T20:01:26.983Z"
+        },
+        {
+          "version": "1.1.12",
+          "seen_at": "2026-12-26T18:01:24.031Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-12-23T20:01:26.983Z",
-      "last_seen_sha": "e0c3caab1c37",
+      "last_seen_sha": "7d1bbb10e2c7",
       "author": "alexpg05",
       "maintainer": "alexpg05",
       "sentence": "Wake word detection and keyword spotting for ESP32-S3.",
@@ -327226,8 +327279,9 @@
       "architectures": [
         "esp32"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/alexpg05/TinyKW_ES-1.1.11.zip",
-      "size": 355350,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/alexpg05/TinyKW_ES-1.1.12.zip",
+      "size": 355390,
+      "previous_version": "1.1.11",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C",
@@ -327237,16 +327291,20 @@
       "repository_name": "alexpg05/tinykw-arduino-fr",
       "repository_url": "https://github.com/alexpg05/tinykw-arduino-fr",
       "name": "TinyKW_FR",
-      "version": "1.1.11",
+      "version": "1.1.12",
       "version_history": [
         {
           "version": "1.1.11",
           "seen_at": "2026-12-23T20:01:26.983Z"
+        },
+        {
+          "version": "1.1.12",
+          "seen_at": "2026-12-26T18:01:24.031Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-12-23T20:01:26.983Z",
-      "last_seen_sha": "80059c4142f4",
+      "last_seen_sha": "975298d7d817",
       "author": "alexpg05",
       "maintainer": "alexpg05",
       "sentence": "Wake word detection and keyword spotting for ESP32-S3.",
@@ -327255,8 +327313,9 @@
       "architectures": [
         "esp32"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/alexpg05/TinyKW_FR-1.1.11.zip",
-      "size": 345912,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/alexpg05/TinyKW_FR-1.1.12.zip",
+      "size": 345956,
+      "previous_version": "1.1.11",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C",
@@ -327266,16 +327325,20 @@
       "repository_name": "alexpg05/tinykw-arduino-it",
       "repository_url": "https://github.com/alexpg05/tinykw-arduino-it",
       "name": "TinyKW_IT",
-      "version": "1.1.11",
+      "version": "1.1.12",
       "version_history": [
         {
           "version": "1.1.11",
           "seen_at": "2026-12-23T20:01:26.983Z"
+        },
+        {
+          "version": "1.1.12",
+          "seen_at": "2026-12-26T18:01:24.031Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-12-23T20:01:26.983Z",
-      "last_seen_sha": "3b9ea6378c46",
+      "last_seen_sha": "5569e888fb42",
       "author": "alexpg05",
       "maintainer": "alexpg05",
       "sentence": "Wake word detection and keyword spotting for ESP32-S3.",
@@ -327284,8 +327347,9 @@
       "architectures": [
         "esp32"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/alexpg05/TinyKW_IT-1.1.11.zip",
-      "size": 350015,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/alexpg05/TinyKW_IT-1.1.12.zip",
+      "size": 350056,
+      "previous_version": "1.1.11",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C",
@@ -327295,16 +327359,20 @@
       "repository_name": "alexpg05/tinykw-arduino-ja",
       "repository_url": "https://github.com/alexpg05/tinykw-arduino-ja",
       "name": "TinyKW_JA",
-      "version": "1.1.11",
+      "version": "1.1.12",
       "version_history": [
         {
           "version": "1.1.11",
           "seen_at": "2026-12-23T20:01:26.983Z"
+        },
+        {
+          "version": "1.1.12",
+          "seen_at": "2026-12-26T18:01:24.031Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-12-23T20:01:26.983Z",
-      "last_seen_sha": "a1f090bb39e5",
+      "last_seen_sha": "faf5cd0bbb2d",
       "author": "alexpg05",
       "maintainer": "alexpg05",
       "sentence": "Wake word detection and keyword spotting for ESP32-S3.",
@@ -327313,8 +327381,9 @@
       "architectures": [
         "esp32"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/alexpg05/TinyKW_JA-1.1.11.zip",
-      "size": 349608,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/alexpg05/TinyKW_JA-1.1.12.zip",
+      "size": 349652,
+      "previous_version": "1.1.11",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C",
@@ -327324,16 +327393,20 @@
       "repository_name": "alexpg05/tinykw-arduino-pt",
       "repository_url": "https://github.com/alexpg05/tinykw-arduino-pt",
       "name": "TinyKW_PT",
-      "version": "1.1.11",
+      "version": "1.1.12",
       "version_history": [
         {
           "version": "1.1.11",
           "seen_at": "2026-12-23T20:01:26.983Z"
+        },
+        {
+          "version": "1.1.12",
+          "seen_at": "2026-12-26T18:01:24.031Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-12-23T20:01:26.983Z",
-      "last_seen_sha": "7cc555aa55e2",
+      "last_seen_sha": "b0b1bf44ca7b",
       "author": "alexpg05",
       "maintainer": "alexpg05",
       "sentence": "Wake word detection and keyword spotting for ESP32-S3.",
@@ -327342,8 +327415,9 @@
       "architectures": [
         "esp32"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/alexpg05/TinyKW_PT-1.1.11.zip",
-      "size": 356372,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/alexpg05/TinyKW_PT-1.1.12.zip",
+      "size": 356415,
+      "previous_version": "1.1.11",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C",
@@ -327353,16 +327427,20 @@
       "repository_name": "alexpg05/tinykw-arduino-zh",
       "repository_url": "https://github.com/alexpg05/tinykw-arduino-zh",
       "name": "TinyKW_ZH",
-      "version": "1.1.11",
+      "version": "1.1.12",
       "version_history": [
         {
           "version": "1.1.11",
           "seen_at": "2026-12-23T20:01:26.983Z"
+        },
+        {
+          "version": "1.1.12",
+          "seen_at": "2026-12-26T18:01:24.031Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-12-23T20:01:26.983Z",
-      "last_seen_sha": "85aa80501974",
+      "last_seen_sha": "dad349746058",
       "author": "alexpg05",
       "maintainer": "alexpg05",
       "sentence": "Wake word detection and keyword spotting for ESP32-S3.",
@@ -327371,8 +327449,9 @@
       "architectures": [
         "esp32"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/alexpg05/TinyKW_ZH-1.1.11.zip",
-      "size": 348035,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/alexpg05/TinyKW_ZH-1.1.12.zip",
+      "size": 348081,
+      "previous_version": "1.1.11",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C",
@@ -356903,7 +356982,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10549,
-    "total_dependencies": 6049
+    "with_github_metadata": 10550,
+    "total_dependencies": 6050
   }
 }

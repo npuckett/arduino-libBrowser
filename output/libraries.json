@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-26T13:01:16.235Z",
-  "total_libraries": 10753,
-  "index_etag": "W/\"6ccd8e9a8a515610aca52eb6108de800\"",
-  "index_last_modified": "Sat, 26 Dec 2026 13:00:19 GMT",
+  "enhanced_at": "2026-12-26T14:01:21.066Z",
+  "total_libraries": 10754,
+  "index_etag": "W/\"baaffb6ac43811936c830733043b3ad8\"",
+  "index_last_modified": "Sat, 26 Dec 2026 14:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -169885,24 +169885,29 @@
       "repository_name": "ania-7abc/Lcd2004",
       "repository_url": "https://github.com/ania-7abc/Lcd2004",
       "name": "Lcd2004",
-      "version": "2.3.5",
+      "version": "2.3.6",
       "version_history": [
         {
           "version": "2.3.5",
           "seen_at": "2026-10-24T18:02:44.092Z"
+        },
+        {
+          "version": "2.3.6",
+          "seen_at": "2026-12-26T14:01:19.634Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-10-24T18:02:44.092Z",
-      "last_seen_sha": "bf2e03702d2f",
+      "last_seen_sha": "62526e12f621",
       "author": "ania_7",
-      "maintainer": "ania_7 <ania_7@inbox.ru>",
+      "maintainer": "ania_7 <ania.7amail+inbox@gmail.com>",
       "sentence": "A clear, lightweight library for liquid crystal displays that is easy to set up",
       "paragraph": "Supports 4/8-bit parallel and I2C (PCF8574), virtual custom chars (Lcd2004xs), Cyrillic/UTF-8 (Lcd2004ru), and simple graphics via GyverGFX (Lcd2004gfx). Tunable via compile-time macros for low memory.",
       "category": "Display",
       "architectures": [],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/ania-7abc/Lcd2004-2.3.5.zip",
-      "size": 43580,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/ania-7abc/Lcd2004-2.3.6.zip",
+      "size": 43584,
+      "previous_version": "2.3.5",
       "github_stars": 8,
       "github_forks": 0,
       "github_language": "C++",
@@ -207882,7 +207887,7 @@
       "repository_name": "NimalarubanGokul/MotorDrive",
       "repository_url": "https://github.com/NimalarubanGokul/MotorDrive",
       "name": "MotorDrive",
-      "version": "2.0.1",
+      "version": "2.1.1",
       "version_history": [
         {
           "version": "1.0.0",
@@ -207891,15 +207896,19 @@
         {
           "version": "2.0.1",
           "seen_at": "2026-12-23T14:01:19.469Z"
+        },
+        {
+          "version": "2.1.1",
+          "seen_at": "2026-12-26T14:01:19.634Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-10-21T16:02:37.261Z",
-      "last_seen_sha": "b09cea9058e2",
+      "last_seen_sha": "c51695713268",
       "author": "Nimalaruban Gokul",
       "maintainer": "Nimalaruban Gokul",
-      "sentence": "MotorDrive library for classic and MX1508 motor drivers, optional sonar, and MPU-6050/6500/9250 gyro turning.",
-      "paragraph": "Supports classic PWM and MX1508 drivers, guarded NewPing sonar on compatible cores, and non-blocking IMU gyro turning.",
+      "sentence": "Dual DC motor control with optional sonar, gyro turning and MPU-9250 compass navigation.",
+      "paragraph": "Classic and MX1508 drivers, non-blocking sonar and IMU control over I2C or SPI, FIFO, interrupts and low-power modes.",
       "category": "Device Control",
       "architectures": [
         "*"
@@ -207907,9 +207916,9 @@
       "depends": [
         "NewPing"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/NimalarubanGokul/MotorDrive-2.0.1.zip",
-      "size": 11161,
-      "previous_version": "1.0.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/NimalarubanGokul/MotorDrive-2.1.1.zip",
+      "size": 32644,
+      "previous_version": "2.0.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -282488,6 +282497,35 @@
       "github_updated_at": "2026-09-23T03:19:09Z"
     },
     {
+      "repository_name": "OneDevelopmentPL/SimpleBleSerial",
+      "repository_url": "https://github.com/OneDevelopmentPL/SimpleBleSerial",
+      "name": "SimpleBleSerial",
+      "version": "2.0.1",
+      "version_history": [
+        {
+          "version": "2.0.1",
+          "seen_at": "2026-12-26T14:01:19.634Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-26T14:01:19.634Z",
+      "last_seen_sha": "68e5675d5864",
+      "author": "OneDevelopmentPL",
+      "maintainer": "OneDevelopmentPL",
+      "sentence": "A Simple BLE Serial wrapper for ESP32 utilizing the Nordic UART Service.",
+      "paragraph": "Provides an easy-to-use API similar to SoftwareSerial for Bluetooth Low Energy communication with phones and other devices. Includes extra features like RSSI checking, battery service, and chunking.",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/OneDevelopmentPL/SimpleBleSerial-2.0.1.zip",
+      "size": 19030,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-09-27T15:25:33Z"
+    },
+    {
       "repository_name": "gitlab.com/riva-lab/SimpleBME280",
       "repository_url": "https://gitlab.com/riva-lab/SimpleBME280",
       "name": "SimpleBME280",
@@ -349797,7 +349835,7 @@
       "repository_name": "kururin-ittyan/Wirestream",
       "repository_url": "https://github.com/kururin-ittyan/Wirestream",
       "name": "Wirestream",
-      "version": "1.9.0",
+      "version": "1.9.1",
       "version_history": [
         {
           "version": "1.6.0",
@@ -349810,11 +349848,15 @@
         {
           "version": "1.9.0",
           "seen_at": "2026-12-23T00:03:55.114Z"
+        },
+        {
+          "version": "1.9.1",
+          "seen_at": "2026-12-26T14:01:19.634Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-12-21T08:02:56.209Z",
-      "last_seen_sha": "ef61b1d75b77",
+      "last_seen_sha": "c80c2b2d8c3c",
       "author": "kururin-ittyan",
       "maintainer": "kururin-ittyan",
       "sentence": "Header-only I2C master library for Arduino with compile-time configuration.",
@@ -349827,9 +349869,9 @@
         "esp32",
         "renesas_uno"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/Wirestream-1.9.0.zip",
-      "size": 88243,
-      "previous_version": "1.8.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/Wirestream-1.9.1.zip",
+      "size": 88729,
+      "previous_version": "1.9.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -356852,7 +356894,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10548,
+    "with_github_metadata": 10549,
     "total_dependencies": 6050
   }
 }

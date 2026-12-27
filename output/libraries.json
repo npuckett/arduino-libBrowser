@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-27T05:01:21.048Z",
+  "enhanced_at": "2026-12-27T06:02:28.559Z",
   "total_libraries": 10758,
-  "index_etag": "W/\"62b5fbd82c3877f31246cb13ab54915f\"",
-  "index_last_modified": "Sun, 27 Dec 2026 05:00:20 GMT",
+  "index_etag": "W/\"a7233e9a88e51e0071705b8ade286845\"",
+  "index_last_modified": "Sun, 27 Dec 2026 06:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -165456,7 +165456,7 @@
       "repository_name": "EITAKU-2026/KeyReader",
       "repository_url": "https://github.com/EITAKU-2026/KeyReader",
       "name": "KeyReader",
-      "version": "1.1.0",
+      "version": "2.0.0",
       "version_history": [
         {
           "version": "1.0.0",
@@ -165465,23 +165465,27 @@
         {
           "version": "1.1.0",
           "seen_at": "2026-12-22T16:01:33.978Z"
+        },
+        {
+          "version": "2.0.0",
+          "seen_at": "2026-12-27T06:02:28.453Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-12-12T20:01:33.012Z",
-      "last_seen_sha": "c86dfdd263cd",
+      "last_seen_sha": "d4957e1a755b",
       "author": "EITAKU-2026",
       "maintainer": "EITAKU-2026",
-      "sentence": "An easy-to-use password input and buzzer control library for key matrices.",
-      "paragraph": "This library handles key scanning, debouncing, text accumulation, and custom buzzer sound feedback with independent enter/clear buttons. Developed in collaboration with AI. Licensed under the KeyReader Non-Commercial License.",
+      "sentence": "An easy-to-use, display-independent password input and buzzer control library for key matrices.",
+      "paragraph": "This library handles key scanning, debouncing, text accumulation, display-ready text, mask mode, and custom buzzer sound feedback with independent enter/clear buttons. It does not depend on any display library. Developed in collaboration with AI. Licensed under the MIT License.",
       "category": "Signal Input/Output",
       "architectures": [
         "*"
       ],
-      "license": "Custom Non-Commercial",
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/EITAKU-2026/KeyReader-1.1.0.zip",
-      "size": 11486,
-      "previous_version": "1.0.0",
+      "license": "MIT",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/EITAKU-2026/KeyReader-2.0.0.zip",
+      "size": 14696,
+      "previous_version": "1.1.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -306454,7 +306458,7 @@
       "repository_name": "steamicc/arduino-steami",
       "repository_url": "https://github.com/steamicc/arduino-steami",
       "name": "STeaMi",
-      "version": "0.86.0",
+      "version": "0.86.1",
       "version_history": [
         {
           "version": "0.26.0",
@@ -306743,11 +306747,15 @@
         {
           "version": "0.86.0",
           "seen_at": "2026-12-26T22:01:13.492Z"
+        },
+        {
+          "version": "0.86.1",
+          "seen_at": "2026-12-27T06:02:28.453Z"
         }
       ],
-      "release_count": 72,
+      "release_count": 73,
       "first_seen_at": "2026-11-24T16:01:44.587Z",
-      "last_seen_sha": "0f1c9e1c957d",
+      "last_seen_sha": "2d635c7b7e3b",
       "author": "STeaMi contributors",
       "maintainer": "STeaMi contributors",
       "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
@@ -306759,9 +306767,9 @@
       "depends": [
         "STM32duinoBLE"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.86.0.zip",
-      "size": 558357,
-      "previous_version": "0.85.13",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.86.1.zip",
+      "size": 559509,
+      "previous_version": "0.86.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",

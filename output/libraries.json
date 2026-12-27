@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-27T11:01:24.494Z",
-  "total_libraries": 10758,
-  "index_etag": "W/\"61feecb08f177b38036a1791e55b69b6\"",
-  "index_last_modified": "Sun, 27 Dec 2026 11:00:19 GMT",
+  "enhanced_at": "2026-12-27T12:02:41.640Z",
+  "total_libraries": 10761,
+  "index_etag": "W/\"46ae41bf2b2dd4c947324f2310f8c34d\"",
+  "index_last_modified": "Sun, 27 Dec 2026 12:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -134703,16 +134703,20 @@
       "repository_name": "ldjin1114-stack/gadgetpush-arduino",
       "repository_url": "https://github.com/ldjin1114-stack/gadgetpush-arduino",
       "name": "GadgetPush",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "version_history": [
         {
           "version": "0.1.0",
           "seen_at": "2026-12-26T06:02:46.000Z"
+        },
+        {
+          "version": "0.1.1",
+          "seen_at": "2026-12-27T12:02:37.490Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-12-26T06:02:46.000Z",
-      "last_seen_sha": "4fe1bd251ae7",
+      "last_seen_sha": "e02ac4b0f32a",
       "author": "TniveLab <support@gadgetpush.app>",
       "maintainer": "TniveLab <support@gadgetpush.app>",
       "sentence": "Updates ESP32 boards over Wi-Fi from anywhere, and undoes an update that does not work.",
@@ -134721,8 +134725,9 @@
       "architectures": [
         "esp32"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/ldjin1114-stack/GadgetPush-0.1.0.zip",
-      "size": 12280,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/ldjin1114-stack/GadgetPush-0.1.1.zip",
+      "size": 112625,
+      "previous_version": "0.1.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -165461,7 +165466,7 @@
       "repository_name": "EITAKU-2026/KeyReader",
       "repository_url": "https://github.com/EITAKU-2026/KeyReader",
       "name": "KeyReader",
-      "version": "2.0.0",
+      "version": "2.0.2",
       "version_history": [
         {
           "version": "1.0.0",
@@ -165474,11 +165479,15 @@
         {
           "version": "2.0.0",
           "seen_at": "2026-12-27T06:02:28.453Z"
+        },
+        {
+          "version": "2.0.2",
+          "seen_at": "2026-12-27T12:02:37.490Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-12-12T20:01:33.012Z",
-      "last_seen_sha": "d4957e1a755b",
+      "last_seen_sha": "1604e9c35199",
       "author": "EITAKU-2026",
       "maintainer": "EITAKU-2026",
       "sentence": "An easy-to-use, display-independent password input and buzzer control library for key matrices.",
@@ -165488,9 +165497,9 @@
         "*"
       ],
       "license": "MIT",
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/EITAKU-2026/KeyReader-2.0.0.zip",
-      "size": 14696,
-      "previous_version": "1.1.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/EITAKU-2026/KeyReader-2.0.2.zip",
+      "size": 17311,
+      "previous_version": "2.0.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -177748,6 +177757,39 @@
       "github_forks": 0,
       "github_language": "C++",
       "github_updated_at": "2026-11-05T00:42:24Z"
+    },
+    {
+      "repository_name": "Lonely-Binary/LonelyBinaryEPaper",
+      "repository_url": "https://github.com/Lonely-Binary/LonelyBinaryEPaper",
+      "name": "Lonely Binary EPaper",
+      "version": "0.5.0",
+      "version_history": [
+        {
+          "version": "0.5.0",
+          "seen_at": "2026-12-27T12:02:37.490Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-27T12:02:37.490Z",
+      "last_seen_sha": "633eb0778446",
+      "author": "Lonely Binary <hello@lonelybinary.com>",
+      "maintainer": "Lonely Binary <hello@lonelybinary.com>",
+      "sentence": "E-paper with the same drawing API as every Lonely Binary display — change one constant to swap panels.",
+      "paragraph": "LB_EPaper display(LB_LILYGO_T5_213) resolves the controller, resolution, orientation and pins from a built-in panel table. Full and partial refresh, the BUSY handling e-paper needs, and deep sleep between updates are handled for you, by the library's own driver. Drawing is Lonely Binary GFX, so code written for a Lonely Binary TFT or VGA display runs here unchanged. Brought to you by Lonely Binary — this library exists because of the wonderful customers who buy our products and keep supporting our open-source work. Thank you!",
+      "category": "Display",
+      "architectures": [
+        "esp32"
+      ],
+      "license": "MIT",
+      "depends": [
+        "Lonely Binary GFX"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Lonely-Binary/Lonely_Binary_EPaper-0.5.0.zip",
+      "size": 81106,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-11-06T13:08:55Z"
     },
     {
       "repository_name": "Lonely-Binary/Fingerprint",
@@ -268834,6 +268876,35 @@
       "github_updated_at": "2026-06-27T09:00:50Z"
     },
     {
+      "repository_name": "robotechkingsupport-cloud/SafeTick",
+      "repository_url": "https://github.com/robotechkingsupport-cloud/SafeTick",
+      "name": "SafeTick",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-27T12:02:37.490Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-27T12:02:37.490Z",
+      "last_seen_sha": "31324dbc3d76",
+      "author": "Rishab Kumar",
+      "maintainer": "Rishab Kumar <robotechking.support@gmail.com>",
+      "sentence": "Lightweight non-blocking millis() task timer for Arduino Uno and ESP32-S3.",
+      "paragraph": "Eliminates freezing delay() calls with rollover-safe timing, callbacks, pause/resume, and dynamic intervals.",
+      "category": "Timing",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/robotechkingsupport-cloud/SafeTick-1.0.0.zip",
+      "size": 1676,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-27T09:25:40Z"
+    },
+    {
       "repository_name": "sakuraio/SakuraIOArduino",
       "repository_url": "https://github.com/sakuraio/SakuraIOArduino",
       "name": "SakuraIO",
@@ -304777,6 +304848,35 @@
       "download_url": "https://github.com/OPEnSLab-OSU/SSLClient"
     },
     {
+      "repository_name": "safvan13058/ALL_NETWORK_SSLCLIENT",
+      "repository_url": "https://github.com/safvan13058/ALL_NETWORK_SSLCLIENT",
+      "name": "SSLCLIENT_ALL_NETWORK",
+      "version": "0.1.1",
+      "version_history": [
+        {
+          "version": "0.1.1",
+          "seen_at": "2026-12-27T12:02:37.490Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-27T12:02:37.490Z",
+      "last_seen_sha": "a18815ada304",
+      "author": "SAFVAN VP",
+      "maintainer": "SAFVAN VP",
+      "sentence": "Thread-safe MQTT and TLS client for selectable ESP32 network transports.",
+      "paragraph": "ESP32 FreeRTOS MQTT 3.1.1 over TLS with selectable Wi-Fi, Ethernet, cellular/SIM, and custom network transports.",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/safvan13058/SSLCLIENT_ALL_NETWORK-0.1.1.zip",
+      "size": 24741,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-27T09:27:36Z"
+    },
+    {
       "repository_name": "alkonosst/SSLClientESP32",
       "repository_url": "https://github.com/alkonosst/SSLClientESP32",
       "name": "SSLClientESP32",
@@ -306463,7 +306563,7 @@
       "repository_name": "steamicc/arduino-steami",
       "repository_url": "https://github.com/steamicc/arduino-steami",
       "name": "STeaMi",
-      "version": "0.87.1",
+      "version": "0.91.0",
       "version_history": [
         {
           "version": "0.26.0",
@@ -306764,11 +306864,15 @@
         {
           "version": "0.87.1",
           "seen_at": "2026-12-27T10:01:16.576Z"
+        },
+        {
+          "version": "0.91.0",
+          "seen_at": "2026-12-27T12:02:37.490Z"
         }
       ],
-      "release_count": 75,
+      "release_count": 76,
       "first_seen_at": "2026-11-24T16:01:44.587Z",
-      "last_seen_sha": "e106e21e8b89",
+      "last_seen_sha": "fe750b8b3fee",
       "author": "STeaMi contributors",
       "maintainer": "STeaMi contributors",
       "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
@@ -306780,9 +306884,9 @@
       "depends": [
         "STM32duinoBLE"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.87.1.zip",
-      "size": 561986,
-      "previous_version": "0.86.3",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.91.0.zip",
+      "size": 571910,
+      "previous_version": "0.87.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -357118,7 +357222,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10553,
-    "total_dependencies": 6051
+    "with_github_metadata": 10556,
+    "total_dependencies": 6052
   }
 }

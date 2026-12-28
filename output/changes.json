@@ -1,6 +1,261 @@
 {
-  "since": "2026-12-28T13:01:29.334Z",
-  "new_libraries": [],
-  "updated_libraries": [],
+  "since": "2026-12-28T14:01:42.880Z",
+  "new_libraries": [
+    {
+      "repository_name": "agrahub/piddy",
+      "repository_url": "https://github.com/agrahub/piddy",
+      "name": "Piddy",
+      "version": "0.1.0",
+      "version_history": [
+        {
+          "version": "0.1.0",
+          "seen_at": "2026-12-28T14:01:42.880Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-28T14:01:42.880Z",
+      "last_seen_sha": "9de629a67ea8",
+      "author": "Agra Yuda",
+      "maintainer": "Agra Yuda <hub.agrayuda@gmail.com>",
+      "sentence": "Lightweight zero-dependency C99 PID controller.",
+      "paragraph": "Parallel-form PID controller with configurable derivative mode (default derivative-on-measurement), 1st-order low-pass derivative filter, conditional integration anti-windup, output saturation, and configurable precision (PIDDY_REAL).",
+      "category": "Device Control",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/agrahub/Piddy-0.1.0.zip",
+      "size": 72619,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "Python",
+      "github_updated_at": "2026-12-28T11:02:43Z"
+    }
+  ],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "tobiasschuerg/InfluxDB-Client-for-Arduino",
+        "repository_url": "https://github.com/tobiasschuerg/InfluxDB-Client-for-Arduino",
+        "name": "ESP8266 Influxdb",
+        "version": "3.14.0",
+        "version_history": [
+          {
+            "version": "3.13.2",
+            "seen_at": "2026-06-29T09:12:25Z"
+          },
+          {
+            "version": "3.13.2",
+            "seen_at": "2026-06-30T22:37:15.403Z"
+          },
+          {
+            "version": "3.14.0",
+            "seen_at": "2026-12-28T14:01:42.880Z"
+          }
+        ],
+        "release_count": 3,
+        "first_seen_at": "2026-06-29T09:12:25Z",
+        "last_seen_sha": "e7a49764907c",
+        "author": "Tobias Schürg, Vlasta Hajek",
+        "maintainer": "Tobias Schürg, Vlasta Hajek",
+        "sentence": "InfluxDB Client for Arduino.",
+        "paragraph": "This library allows writing and reading data from InfluxDB server or InfluxDB Cloud. Supports authentication, secure communication over TLS, batching and retrying.",
+        "category": "Data Storage",
+        "architectures": [
+          "*"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/tobiasschuerg/ESP8266_Influxdb-3.14.0.zip",
+        "size": 144436,
+        "previous_version": "3.13.2",
+        "github_stars": 414,
+        "github_forks": 101,
+        "github_language": "C++",
+        "github_updated_at": "2026-06-28T22:42:44Z"
+      },
+      "old_version": "3.13.2",
+      "new_version": "3.14.0"
+    },
+    {
+      "library": {
+        "repository_name": "soosp/HttpDigestAuth",
+        "repository_url": "https://github.com/soosp/HttpDigestAuth",
+        "name": "HttpDigestAuth",
+        "version": "0.4.2",
+        "version_history": [
+          {
+            "version": "0.2.0",
+            "seen_at": "2026-06-10T09:02:32Z"
+          },
+          {
+            "version": "0.3.0",
+            "seen_at": "2026-07-06T15:01:44.583Z"
+          },
+          {
+            "version": "0.3.1",
+            "seen_at": "2026-07-06T20:35:33.750Z"
+          },
+          {
+            "version": "0.4.0",
+            "seen_at": "2026-07-07T10:59:14.574Z"
+          },
+          {
+            "version": "0.4.1",
+            "seen_at": "2026-10-16T14:02:38.526Z"
+          },
+          {
+            "version": "0.4.2",
+            "seen_at": "2026-12-28T14:01:42.880Z"
+          }
+        ],
+        "release_count": 6,
+        "first_seen_at": "2026-06-10T09:02:32Z",
+        "last_seen_sha": "a842663b4726",
+        "author": "Péter Soós",
+        "maintainer": "Péter Soós",
+        "sentence": "Thread-safe helper class for HTTP Digest Authentication.",
+        "paragraph": "Stores username, realm, password and the MD5 hash in the format required by HTTP Digest Auth (RFC 7616). Supports persistent storage via the ESP32 Preferences library.",
+        "category": "Communication",
+        "architectures": [
+          "esp32",
+          "esp8266",
+          "atmelavr"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/soosp/HttpDigestAuth-0.4.2.zip",
+        "size": 13205,
+        "previous_version": "0.4.1",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-06-09T15:02:24Z"
+      },
+      "old_version": "0.4.1",
+      "new_version": "0.4.2"
+    },
+    {
+      "library": {
+        "repository_name": "soosp/NetworkProfile",
+        "repository_url": "https://github.com/soosp/NetworkProfile",
+        "name": "NetworkProfile",
+        "version": "0.14.1",
+        "version_history": [
+          {
+            "version": "0.1.0",
+            "seen_at": "2026-07-16T16:27:07.554Z"
+          },
+          {
+            "version": "0.2.0",
+            "seen_at": "2026-07-23T08:50:01.000Z"
+          },
+          {
+            "version": "0.3.0",
+            "seen_at": "2026-07-23T18:23:57.547Z"
+          },
+          {
+            "version": "0.4.0",
+            "seen_at": "2026-07-24T14:32:04.454Z"
+          },
+          {
+            "version": "0.4.1",
+            "seen_at": "2026-07-24T16:30:04.549Z"
+          },
+          {
+            "version": "0.5.0",
+            "seen_at": "2026-07-30T14:44:22.538Z"
+          },
+          {
+            "version": "0.5.1",
+            "seen_at": "2026-07-31T14:46:09.144Z"
+          },
+          {
+            "version": "0.5.2",
+            "seen_at": "2026-08-05T16:30:30.639Z"
+          },
+          {
+            "version": "0.5.3",
+            "seen_at": "2026-08-06T00:18:43.270Z"
+          },
+          {
+            "version": "0.6.0",
+            "seen_at": "2026-08-06T23:59:11.596Z"
+          },
+          {
+            "version": "0.7.0",
+            "seen_at": "2026-08-26T22:58:36.675Z"
+          },
+          {
+            "version": "0.8.0",
+            "seen_at": "2026-08-28T22:17:05.295Z"
+          },
+          {
+            "version": "0.9.0",
+            "seen_at": "2026-09-11T22:02:16.969Z"
+          },
+          {
+            "version": "0.10.0",
+            "seen_at": "2026-10-13T20:02:59.392Z"
+          },
+          {
+            "version": "0.10.1",
+            "seen_at": "2026-10-13T22:02:34.026Z"
+          },
+          {
+            "version": "0.11.0",
+            "seen_at": "2026-10-28T10:02:01.303Z"
+          },
+          {
+            "version": "0.11.2",
+            "seen_at": "2026-10-28T20:02:08.360Z"
+          },
+          {
+            "version": "0.11.3",
+            "seen_at": "2026-10-29T00:04:58.405Z"
+          },
+          {
+            "version": "0.12.0",
+            "seen_at": "2026-12-06T00:04:39.693Z"
+          },
+          {
+            "version": "0.13.0",
+            "seen_at": "2026-12-14T14:01:48.442Z"
+          },
+          {
+            "version": "0.14.0",
+            "seen_at": "2026-12-19T00:03:25.813Z"
+          },
+          {
+            "version": "0.14.1",
+            "seen_at": "2026-12-28T14:01:42.880Z"
+          }
+        ],
+        "release_count": 22,
+        "first_seen_at": "2026-07-16T16:27:07.554Z",
+        "last_seen_sha": "7cfc30139d63",
+        "author": "Péter Soós",
+        "maintainer": "Péter Soós",
+        "sentence": "Thread-safe network interface configuration profiles for ESP32, ESP8266 and AVR.",
+        "paragraph": "WiFiProfile and EthProfile hold a network interface's configuration (DHCP/static IP, DNS, hostname, MAC address, priority for ETH -> WiFi fallback). NtpProfile holds the NTP servers a device synchronises from, and MqttProfile the settings needed to reach an MQTT broker. All four offer thread-safe access, validation, persistent storage via Preferences, and JSON serialisation. Depends on the Host library.",
+        "category": "Communication",
+        "architectures": [
+          "esp32",
+          "esp8266",
+          "avr"
+        ],
+        "license": "MIT",
+        "depends": [
+          "Host",
+          "EEPROMPreferences",
+          "Preferences"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/soosp/NetworkProfile-0.14.1.zip",
+        "size": 102339,
+        "previous_version": "0.14.0",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-07-16T14:26:58Z"
+      },
+      "old_version": "0.14.0",
+      "new_version": "0.14.1"
+    }
+  ],
   "removed_libraries": []
 }

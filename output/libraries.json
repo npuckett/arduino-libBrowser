@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-28T03:02:30.040Z",
-  "total_libraries": 10770,
-  "index_etag": "W/\"12e00ff9273235bf276bc8c9338bdac1\"",
-  "index_last_modified": "Mon, 28 Dec 2026 03:00:19 GMT",
+  "enhanced_at": "2026-12-28T04:02:38.548Z",
+  "total_libraries": 10777,
+  "index_etag": "W/\"e56b1c6f9c291989cba100c016ed76fa\"",
+  "index_last_modified": "Mon, 28 Dec 2026 04:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -51721,6 +51721,39 @@
       "download_url": "https://github.com/GyverLibs/BLESerial_ESP32"
     },
     {
+      "repository_name": "kururin-ittyan/BLEstream",
+      "repository_url": "https://github.com/kururin-ittyan/BLEstream",
+      "name": "BLEstream",
+      "version": "0.1.0",
+      "version_history": [
+        {
+          "version": "0.1.0",
+          "seen_at": "2026-12-28T04:02:29.134Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-28T04:02:29.134Z",
+      "last_seen_sha": "e6f5017faca1",
+      "author": "kururin-ittyan",
+      "maintainer": "kururin-ittyan",
+      "sentence": "Header-only C++11 BLE Peripheral GATT Notify/Write streaming library for Arduino (non-blocking, stream-style << / >>).",
+      "paragraph": "Handles one BLE Peripheral GATT Notify (transmit) / Write (receive) pair as a stream-style interface with automatic re-advertising after disconnect, MTU-aware Notify splitting, transmit rate limiting and fixed-size ring buffers, with compile-time configuration and no virtual functions. The connection state machine core is Arduino-independent and host-testable with a mock stack and injected time; an opt-in ESP32 adapter supports both the ESP32 Arduino core 4.0.0 BLE API (CCCD auto-created for Notify characteristics) and the core 3.3.13 API (explicit BLE2902 CCCD). Transmit data is held while disconnected or while notifications are not subscribed. Includes a bundled RAMstream ring-buffer core. Hardware verification is still pending; see the README verification status.",
+      "category": "Communication",
+      "architectures": [
+        "avr",
+        "esp32"
+      ],
+      "depends": [
+        "RAMstream"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/BLEstream-0.1.0.zip",
+      "size": 48377,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-27T23:57:56Z"
+    },
+    {
       "repository_name": "fun6400/BLEThermalPrinterYHK",
       "repository_url": "https://github.com/fun6400/BLEThermalPrinterYHK",
       "name": "BLEThermalPrinterYHK",
@@ -68111,6 +68144,35 @@
       "github_updated_at": "2026-06-30T11:16:13Z"
     },
     {
+      "repository_name": "Majrooo/ChronoTimer",
+      "repository_url": "https://github.com/Majrooo/ChronoTimer",
+      "name": "ChronoTimer",
+      "version": "1.1.1",
+      "version_history": [
+        {
+          "version": "1.1.1",
+          "seen_at": "2026-12-28T04:02:29.134Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-28T04:02:29.134Z",
+      "last_seen_sha": "4c2bcb95f12e",
+      "author": "Majroo <majrooo@gmail.com>",
+      "maintainer": "Majroo <majrooo@gmail.com>",
+      "sentence": "Tiny rollover-safe millis() timers: periodic, one-shot, N-shot, debounce and stopwatch.",
+      "paragraph": "ChronoTimer is a dependency-free, header-only timer library for non-blocking Arduino code. ChronoTimer is a periodic, one-shot or N-shot timer (due, elapsed, remaining, pause/resume, trigger, setPeriod), ChronoDebounce is an anti-repeat helper for buttons and IR remotes, and ChronoStopwatch measures elapsed time. All classes use 32-bit unsigned arithmetic, so they keep working across the millis() wraparound; they never disable interrupts, never allocate memory and never call delay().",
+      "category": "Timing",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Majrooo/ChronoTimer-1.1.1.zip",
+      "size": 47887,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-27T23:56:50Z"
+    },
+    {
       "repository_name": "ngandimoun/chrysty-arduino",
       "repository_url": "https://github.com/ngandimoun/chrysty-arduino",
       "name": "Chrysty",
@@ -80818,6 +80880,35 @@
       "github_language": "C++",
       "github_updated_at": "2026-03-23T10:36:05Z",
       "download_url": "https://github.com/PRosenb/DeepSleepScheduler"
+    },
+    {
+      "repository_name": "kururin-ittyan/deepstream",
+      "repository_url": "https://github.com/kururin-ittyan/deepstream",
+      "name": "deepstream",
+      "version": "0.1.0",
+      "version_history": [
+        {
+          "version": "0.1.0",
+          "seen_at": "2026-12-28T04:02:29.134Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-28T04:02:29.134Z",
+      "last_seen_sha": "c42f643244a6",
+      "author": "kururin-ittyan",
+      "maintainer": "kururin-ittyan",
+      "sentence": "Header-only C++11 int8 MLP inference and Q-table action selection for Arduino (deep-do), with a bundled pure-Python training script (deep-study).",
+      "paragraph": "The Arduino side (deep-do, src/DeepDoStream.h) runs a one-hidden-layer int8 MLP (In -> Hidden -> Out, each 1..256, compile-time shapes, integer arithmetic only, requantization by rounded right shift, int32 logit argmax) and a read-only Q-table action selector, with no training, backpropagation or dynamic allocation on the microcontroller. Models are const generated headers (AVR PROGMEM placement with zero model RAM via the opt-in ProgmemReader) or a CRC-checked binary form. Training happens on a PC with the bundled dependency-free pure-Python script deep-study-stream/train_mlp.py (XOR example included; it is not part of the Arduino build). Hardware verification is still pending; see the README verification status.",
+      "category": "Data Processing",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/deepstream-0.1.0.zip",
+      "size": 44364,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-27T23:56:42Z"
     },
     {
       "repository_name": "panchocoquito/DefLab_Common",
@@ -255383,6 +255474,35 @@
       "github_updated_at": "2026-05-26T10:33:06Z"
     },
     {
+      "repository_name": "kururin-ittyan/RAMstream",
+      "repository_url": "https://github.com/kururin-ittyan/RAMstream",
+      "name": "RAMstream",
+      "version": "0.1.0",
+      "version_history": [
+        {
+          "version": "0.1.0",
+          "seen_at": "2026-12-28T04:02:29.134Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-28T04:02:29.134Z",
+      "last_seen_sha": "898bf9b43d00",
+      "author": "kururin-ittyan",
+      "maintainer": "kururin-ittyan",
+      "sentence": "Header-only C++11 fixed-capacity ring buffer with stream-style operators for Arduino, no dynamic allocation.",
+      "paragraph": "Fixed-capacity byte ring buffer handled stream-style (<< / >>) with sticky good/fail/eof state: writes to a full buffer fail instead of silently overwriting old data, reads from an empty buffer set eof|fail, and recovery is an explicit clear(). Capacity is a compile-time constant, the index type is minimized for the capacity (uint8_t up to 255, uint16_t up to 65535), and there is no dynamic allocation, no virtual function and no exception. The header has no Arduino or hardware dependency. Thread/interrupt safety is not guaranteed, and no real hardware has been verified yet; see the README verification status.",
+      "category": "Data Processing",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/RAMstream-0.1.0.zip",
+      "size": 23677,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-27T23:54:48Z"
+    },
+    {
       "repository_name": "The-Randalorian/Rando-HX711-Arduino-Library",
       "repository_url": "https://github.com/The-Randalorian/Rando-HX711-Arduino-Library",
       "name": "Rando HX711 Library",
@@ -263376,6 +263496,35 @@
       "github_language": "C++",
       "github_updated_at": "2026-01-19T16:38:22Z",
       "download_url": "https://github.com/pololu/romi-32u4-arduino-library"
+    },
+    {
+      "repository_name": "kururin-ittyan/ROMstream",
+      "repository_url": "https://github.com/kururin-ittyan/ROMstream",
+      "name": "ROMstream",
+      "version": "0.1.0",
+      "version_history": [
+        {
+          "version": "0.1.0",
+          "seen_at": "2026-12-28T04:02:29.134Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-28T04:02:29.134Z",
+      "last_seen_sha": "eec086109c2b",
+      "author": "kururin-ittyan",
+      "maintainer": "kururin-ittyan",
+      "sentence": "Header-only C++11 configuration-record storage on EEPROM-class non-volatile memory for Arduino, with CRC and no mirror buffer.",
+      "paragraph": "Saves and restores a trivially copyable configuration struct as a fixed-format record (magic, format version, length, payload, CRC-16/CCITT-FALSE) on addressable non-volatile memory. load() distinguishes Ok / Empty / VersionMismatch / Corrupt / OutOfRange / BackendError and never silently uses damaged data; saving writes only changed bytes (update semantics), so re-saving identical content writes zero bytes. No wear leveling, no atomicity guarantee (power loss mid-write is detected as Corrupt), no mirror buffer, no dynamic allocation and no virtual functions. The Standardstream adapter concept is bundled inside this library (src/Standardstream.h), not a separate library. The only implemented backend is AVR internal EEPROM (opt-in ROMstreamAvrEeprom.h); ESP32/RP2040/Nano R4/external I2C EEPROM backends are not implemented. No real hardware has been verified yet; see the README verification status.",
+      "category": "Data Storage",
+      "architectures": [
+        "avr"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/ROMstream-0.1.0.zip",
+      "size": 32846,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-27T23:55:26Z"
     },
     {
       "repository_name": "dejwk/roo_backport",
@@ -322950,6 +323099,35 @@
       "github_updated_at": "2026-04-23T02:59:04Z"
     },
     {
+      "repository_name": "kururin-ittyan/TFTstream",
+      "repository_url": "https://github.com/kururin-ittyan/TFTstream",
+      "name": "TFTstream",
+      "version": "0.1.0",
+      "version_history": [
+        {
+          "version": "0.1.0",
+          "seen_at": "2026-12-28T04:02:29.134Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-28T04:02:29.134Z",
+      "last_seen_sha": "491ed67a77fc",
+      "author": "kururin-ittyan",
+      "maintainer": "kururin-ittyan",
+      "sentence": "Header-only C++11 stream-style TFT text output for Arduino, with differential field redraw and no frame buffer.",
+      "paragraph": "Wraps an existing TFT drawing driver (Adafruit_GFX adapter included, opt-in) behind a small driver concept and provides cursor-style immediate output (screen.cursor(x, y) << fg(Red) << \"Temp \" << 23), differential fields that skip redraw (and SPI traffic) when text, position and colors are unchanged, fixed-point and integer formatting without snprintf, and an opt-in horizontal bar. No dynamic allocation, no virtual functions, no full frame buffer; fonts stay with the driver. TFT_eSPI and LovyanGFX adapters are not implemented yet, the Adafruit adapter is verified against a host mock only, and no real display hardware has been verified; see the README verification status.",
+      "category": "Display",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/TFTstream-0.1.0.zip",
+      "size": 38997,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-27T23:56:05Z"
+    },
+    {
       "repository_name": "Tinyu-Zhao/TFTTerminal",
       "repository_url": "https://github.com/TinyuZhao/TFTTerminal",
       "name": "TFTTerminal",
@@ -349434,6 +349612,39 @@
       "download_url": "https://github.com/JiriBilek/WiFiSpi"
     },
     {
+      "repository_name": "kururin-ittyan/WiFistream",
+      "repository_url": "https://github.com/kururin-ittyan/WiFistream",
+      "name": "WiFistream",
+      "version": "0.1.0",
+      "version_history": [
+        {
+          "version": "0.1.0",
+          "seen_at": "2026-12-28T04:02:29.134Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-28T04:02:29.134Z",
+      "last_seen_sha": "fff0dc8d19be",
+      "author": "kururin-ittyan",
+      "maintainer": "kururin-ittyan",
+      "sentence": "Header-only C++11 Wi-Fi connection management and UDP streaming library for Arduino (non-blocking, stream-style << / >>).",
+      "paragraph": "Manages Wi-Fi connection state (connect, timeout, exponential-backoff reconnect, attempt limit) and UDP transmit/receive as a stream-style interface with fixed-size ring buffers, compile-time configuration, no dynamic allocation, no virtual functions and no String concatenation. The connection state machine core is Arduino-independent and host-testable with a mock stack and injected time; an opt-in ESP32 adapter maps WiFi.h / WiFiUdp.h onto the transport concept. Transmit data is held while disconnected and one flush is one UDP packet; reception is a byte stream. Includes a bundled RAMstream ring-buffer core. Hardware verification is still pending; see the README verification status.",
+      "category": "Communication",
+      "architectures": [
+        "avr",
+        "esp32"
+      ],
+      "depends": [
+        "RAMstream"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/WiFistream-0.1.0.zip",
+      "size": 35659,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-27T23:57:17Z"
+    },
+    {
       "repository_name": "jhershey69/WiFiTri",
       "repository_url": "https://github.com/jhershey69/WiFiTri",
       "name": "WiFiTri",
@@ -357609,7 +357820,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10565,
-    "total_dependencies": 6056
+    "with_github_metadata": 10572,
+    "total_dependencies": 6058
   }
 }

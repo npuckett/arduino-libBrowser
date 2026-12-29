@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-29T05:03:18.774Z",
+  "enhanced_at": "2026-12-29T06:03:02.412Z",
   "total_libraries": 10786,
-  "index_etag": "W/\"c43776715ce4736b20e60e4401501e85\"",
-  "index_last_modified": "Tue, 29 Dec 2026 05:00:20 GMT",
+  "index_etag": "W/\"8d36dce7fa9d69cc3ee1b0efa4ae8916\"",
+  "index_last_modified": "Tue, 29 Dec 2026 06:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -315951,30 +315951,36 @@
       "repository_name": "flashstacks06/SureOTA",
       "repository_url": "https://github.com/flashstacks06/SureOTA",
       "name": "SureOTA",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "version_history": [
         {
           "version": "0.3.0",
           "seen_at": "2026-12-26T12:01:52.861Z"
+        },
+        {
+          "version": "0.4.0",
+          "seen_at": "2026-12-29T06:03:02.305Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-12-26T12:01:52.861Z",
-      "last_seen_sha": "28e1e843a463",
+      "last_seen_sha": "d81fdc2c5163",
       "author": "Carlos Bernal",
       "maintainer": "Carlos Bernal",
-      "sentence": "Signed OTA updates for ESP32 and ESP8266, with automatic rollback on ESP32.",
+      "sentence": "Signed OTA updates for ESP32, ESP8266 and Raspberry Pi Pico W / Pico 2 W, with automatic rollback on ESP32.",
       "paragraph": "ECDSA P-256 signatures, trial period, percentage rollout, resumable downloads, channels and key rotation. Documentation in English and Spanish.",
       "category": "Communication",
       "architectures": [
         "esp32",
-        "esp8266"
+        "esp8266",
+        "rp2040"
       ],
       "depends": [
         "ArduinoJson"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/flashstacks06/SureOTA-0.3.0.zip",
-      "size": 1072571,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/flashstacks06/SureOTA-0.4.0.zip",
+      "size": 9508180,
+      "previous_version": "0.3.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",

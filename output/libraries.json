@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-29T15:01:21.010Z",
-  "total_libraries": 10788,
-  "index_etag": "W/\"bf2a2380e66f93c8270d82efaace59be\"",
-  "index_last_modified": "Tue, 29 Dec 2026 15:00:20 GMT",
+  "enhanced_at": "2026-12-29T16:01:36.162Z",
+  "total_libraries": 10790,
+  "index_etag": "W/\"f33be29621d920c719d57b48e25e1951\"",
+  "index_last_modified": "Tue, 29 Dec 2026 16:00:20 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -100239,6 +100239,35 @@
       "github_language": "C++"
     },
     {
+      "repository_name": "Abdullah-Titu/EasyLora_By_T2",
+      "repository_url": "https://github.com/Abdullah-Titu/EasyLora_By_T2",
+      "name": "EasyLora_By_T2",
+      "version": "1.1.0",
+      "version_history": [
+        {
+          "version": "1.1.0",
+          "seen_at": "2026-12-29T16:01:33.133Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-29T16:01:33.133Z",
+      "last_seen_sha": "d0e83ba224b3",
+      "author": "Abdullah Titu",
+      "maintainer": "Abdullah Titu",
+      "sentence": "Easy LoRa library for the Ai-Thinker RA-02 (SX1278, 433 MHz) with one-line send() and receive().",
+      "paragraph": "For Arduino Uno, Nano, STM32 and ESP32. No setup code needed. Sends text, numbers or several values as CSV, with optional confirmed delivery and addressing.",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Abdullah-Titu/EasyLora_By_T2-1.1.0.zip",
+      "size": 20911,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-29T12:07:26Z"
+    },
+    {
       "repository_name": "thegraywaver/EasyMatter",
       "repository_url": "https://github.com/thegraywaver/EasyMatter",
       "name": "EasyMatter",
@@ -170506,7 +170535,7 @@
       "repository_name": "ania-7abc/Lcd2004",
       "repository_url": "https://github.com/ania-7abc/Lcd2004",
       "name": "Lcd2004",
-      "version": "2.3.6",
+      "version": "2.4.2",
       "version_history": [
         {
           "version": "2.3.5",
@@ -170515,20 +170544,24 @@
         {
           "version": "2.3.6",
           "seen_at": "2026-12-26T14:01:19.634Z"
+        },
+        {
+          "version": "2.4.2",
+          "seen_at": "2026-12-29T16:01:33.133Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-10-24T18:02:44.092Z",
-      "last_seen_sha": "62526e12f621",
+      "last_seen_sha": "e6807b259893",
       "author": "ania_7",
       "maintainer": "ania_7 <ania.7amail+inbox@gmail.com>",
       "sentence": "A clear, lightweight library for liquid crystal displays that is easy to set up",
       "paragraph": "Supports 4/8-bit parallel and I2C (PCF8574), virtual custom chars (Lcd2004xs), Cyrillic/UTF-8 (Lcd2004ru), and simple graphics via GyverGFX (Lcd2004gfx). Tunable via compile-time macros for low memory.",
       "category": "Display",
       "architectures": [],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/ania-7abc/Lcd2004-2.3.6.zip",
-      "size": 43584,
-      "previous_version": "2.3.5",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/ania-7abc/Lcd2004-2.4.2.zip",
+      "size": 67910,
+      "previous_version": "2.3.6",
       "github_stars": 8,
       "github_forks": 0,
       "github_language": "C++",
@@ -196480,26 +196513,35 @@
       "repository_name": "mimeindustries/MeArm-Wifi",
       "repository_url": "https://github.com/mimeindustries/MeArm-Wifi",
       "name": "MeArm",
-      "version": "0.1.0",
+      "version": "1.2.0",
       "version_history": [
         {
           "version": "0.1.0",
           "seen_at": "2026-11-26T16:01:37.350Z"
+        },
+        {
+          "version": "1.2.0",
+          "seen_at": "2026-12-29T16:01:33.133Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-11-26T16:01:37.350Z",
-      "last_seen_sha": "1f6c362dcf09",
-      "author": "Ben Pirt <ben.pirt@mime.co.uk>",
+      "last_seen_sha": "6c95974e30d6",
+      "author": "Mime Industries<info@mime.co.uk>",
       "maintainer": "Mime Industries <info@mime.co.uk>",
       "sentence": "A library to control the MeArm Robot Arm",
-      "paragraph": "Used to control the arm through the WiFi board and can also be used to control a generic Arduino",
+      "paragraph": "Control and program the MeArm from a web browser over WiFi. Works with the MeArm WiFi board, which is based on an ESP8266, and with a Raspberry Pi Pico W or Pico 2 W with the MeArm Pi Pico Board.",
       "category": "Other",
       "architectures": [
-        "esp8266"
+        "esp8266",
+        "rp2040"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/mimeindustries/MeArm-0.1.0.zip",
-      "size": 954091,
+      "depends": [
+        "Marceau"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/mimeindustries/MeArm-1.2.0.zip",
+      "size": 2666850,
+      "previous_version": "0.1.0",
       "github_stars": 6,
       "github_forks": 4,
       "github_language": "C++",
@@ -207797,6 +207839,38 @@
         "ArduinoJson"
       ],
       "download_url": "https://github.com/JHershey69/MoonStruck"
+    },
+    {
+      "repository_name": "supurazako/moqumoqu-arduino",
+      "repository_url": "https://github.com/supurazako/moqumoqu-arduino",
+      "name": "Moqumoqu",
+      "version": "0.1.1",
+      "version_history": [
+        {
+          "version": "0.1.1",
+          "seen_at": "2026-12-29T16:01:33.133Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-29T16:01:33.133Z",
+      "last_seen_sha": "da33302149ed",
+      "author": "supurazako <redhot30atama@gmail.com>",
+      "maintainer": "supurazako <redhot30atama@gmail.com>",
+      "sentence": "MOQT draft-22 publish and subscribe over QUIC for M5Stack Basic and Tab5.",
+      "paragraph": "Uses prebuilt Rust archives for TLS, QUIC and MOQT with a small C++ API for M5Unified sketches. Supports M5Stack Basic (ESP32) and Tab5 (ESP32-P4).",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "depends": [
+        "M5Unified"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/supurazako/Moqumoqu-0.1.1.zip",
+      "size": 9606875,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "HTML",
+      "github_updated_at": "2026-12-29T13:54:54Z"
     },
     {
       "repository_name": "RexMORE/MOREbot_Games",
@@ -307411,7 +307485,7 @@
       "repository_name": "steamicc/arduino-steami",
       "repository_url": "https://github.com/steamicc/arduino-steami",
       "name": "STeaMi",
-      "version": "0.108.12",
+      "version": "0.109.1",
       "version_history": [
         {
           "version": "0.26.0",
@@ -307772,11 +307846,15 @@
         {
           "version": "0.108.12",
           "seen_at": "2026-12-29T14:01:17.149Z"
+        },
+        {
+          "version": "0.109.1",
+          "seen_at": "2026-12-29T16:01:33.133Z"
         }
       ],
-      "release_count": 90,
+      "release_count": 91,
       "first_seen_at": "2026-11-24T16:01:44.587Z",
-      "last_seen_sha": "af94baecc0ce",
+      "last_seen_sha": "c6514d53cd8a",
       "author": "STeaMi contributors",
       "maintainer": "STeaMi contributors",
       "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
@@ -307788,9 +307866,9 @@
       "depends": [
         "STM32duinoBLE"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.108.12.zip",
-      "size": 611869,
-      "previous_version": "0.108.8",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.109.1.zip",
+      "size": 612081,
+      "previous_version": "0.108.12",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -336491,16 +336569,20 @@
       "repository_name": "GyverLibs/uButton",
       "repository_url": "https://github.com/GyverLibs/uButton",
       "name": "uButton",
-      "version": "1.1.3",
+      "version": "1.2.0",
       "version_history": [
         {
           "version": "1.1.3",
           "seen_at": "2026-06-30T08:29:41Z"
+        },
+        {
+          "version": "1.2.0",
+          "seen_at": "2026-12-29T16:01:33.133Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-06-30T08:29:41Z",
-      "last_seen_sha": "3bec3ea1ecf9",
+      "last_seen_sha": "14c9bd5ac0f9",
       "author": "AlexGyver <alex@alexgyver.ru>",
       "maintainer": "AlexGyver <alex@alexgyver.ru>",
       "sentence": "Another multifunctional button library for Arduino",
@@ -336509,14 +336591,16 @@
       "architectures": [
         "*"
       ],
-      "github_stars": 9,
-      "github_forks": 3,
-      "github_updated_at": "2026-06-30T07:51:55Z",
       "depends": [
         "GyverIO"
       ],
-      "download_url": "https://github.com/GyverLibs/uButton",
-      "github_language": "C++"
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/GyverLibs/uButton-1.2.0.zip",
+      "size": 18085,
+      "previous_version": "1.1.3",
+      "github_stars": 9,
+      "github_forks": 3,
+      "github_language": "C++",
+      "github_updated_at": "2026-06-30T07:51:55Z"
     },
     {
       "repository_name": "loginov-rocks/UbxGps",
@@ -358368,7 +358452,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10583,
-    "total_dependencies": 6060
+    "with_github_metadata": 10585,
+    "total_dependencies": 6062
   }
 }

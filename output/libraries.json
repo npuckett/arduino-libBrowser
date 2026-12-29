@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-29T11:01:27.755Z",
+  "enhanced_at": "2026-12-29T12:02:28.123Z",
   "total_libraries": 10787,
-  "index_etag": "W/\"0c60977e0ba172902765b4122cefb85e\"",
-  "index_last_modified": "Tue, 29 Dec 2026 11:00:18 GMT",
+  "index_etag": "W/\"8d87ce295b2033479f1dad53461969d4\"",
+  "index_last_modified": "Tue, 29 Dec 2026 12:00:20 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -111846,7 +111846,7 @@
       "repository_name": "jackjansen/esp32_idf5_https_server_compat",
       "repository_url": "https://github.com/jackjansen/esp32_idf5_https_server_compat",
       "name": "esp32_idf5_https_server_compat",
-      "version": "1.1.2",
+      "version": "1.2.0",
       "version_history": [
         {
           "version": "1.1.1",
@@ -111855,11 +111855,15 @@
         {
           "version": "1.1.2",
           "seen_at": "2026-08-13T14:25:57.482Z"
+        },
+        {
+          "version": "1.2.0",
+          "seen_at": "2026-12-29T12:02:28.029Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2025-08-07T13:48:05Z",
-      "last_seen_sha": "809841944f92",
+      "last_seen_sha": "785ae298febe",
       "author": "Frank Hessel <frank@fhessel.de>, Jack Jansen <Jack.Jansen@cwi.nl>",
       "maintainer": "Jack Jansen <Jack.Jansen@cwi.nl>",
       "sentence": "An Arduino library for an alternative ESP32 HTTP/HTTPS web server implementation",
@@ -111871,9 +111875,9 @@
       "depends": [
         "ESP32_IDF5_HTTPS_Server"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/jackjansen/esp32_idf5_https_server_compat-1.1.2.zip",
-      "size": 40615,
-      "previous_version": "1.1.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/jackjansen/esp32_idf5_https_server_compat-1.2.0.zip",
+      "size": 38783,
+      "previous_version": "1.1.2",
       "github_stars": 5,
       "github_forks": 1,
       "github_language": "C++",
@@ -160068,26 +160072,31 @@
       "repository_name": "shoaib-git-123/IoTStudio-Arduino",
       "repository_url": "https://github.com/shoaib-git-123/IoTStudio-Arduino",
       "name": "IoTStudio",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "version_history": [
         {
           "version": "0.1.0",
           "seen_at": "2026-12-17T20:01:20.152Z"
+        },
+        {
+          "version": "0.2.0",
+          "seen_at": "2026-12-29T12:02:28.029Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-12-17T20:01:20.152Z",
-      "last_seen_sha": "779382273e43",
+      "last_seen_sha": "82e3a4236f3c",
       "author": "Mohammad Shoaib",
       "maintainer": "Mohammad Shoaib",
-      "sentence": "Typed telemetry and device discovery for IoT Studio.",
-      "paragraph": "Generate device manifests and newline-delimited JSON telemetry using the IoT Studio protocol.",
+      "sentence": "Zero-heap telemetry, command routing, and safety watchdog for IoT Studio.",
+      "paragraph": "Generate device manifests, newline-delimited JSON telemetry, typed hardware command routing (USB and Wi-Fi), and rollover-safe watchdogs using the IoT Studio protocol.",
       "category": "Communication",
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/shoaib-git-123/IoTStudio-0.1.0.zip",
-      "size": 7851,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/shoaib-git-123/IoTStudio-0.2.0.zip",
+      "size": 21587,
+      "previous_version": "0.1.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -208564,7 +208573,7 @@
       "repository_name": "NimalarubanGokul/MotorDrive",
       "repository_url": "https://github.com/NimalarubanGokul/MotorDrive",
       "name": "MotorDrive",
-      "version": "2.1.1",
+      "version": "2.2.1",
       "version_history": [
         {
           "version": "1.0.0",
@@ -208577,15 +208586,19 @@
         {
           "version": "2.1.1",
           "seen_at": "2026-12-26T14:01:19.634Z"
+        },
+        {
+          "version": "2.2.1",
+          "seen_at": "2026-12-29T12:02:28.029Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-10-21T16:02:37.261Z",
-      "last_seen_sha": "c51695713268",
+      "last_seen_sha": "52debcc64d4e",
       "author": "Nimalaruban Gokul",
       "maintainer": "Nimalaruban Gokul",
-      "sentence": "Dual DC motor control with optional sonar, gyro turning and MPU-9250 compass navigation.",
-      "paragraph": "Classic and MX1508 drivers, non-blocking sonar and IMU control over I2C or SPI, FIFO, interrupts and low-power modes.",
+      "sentence": "Rover motor control for MX1508, L298N, L293D and TB6612FNG drivers, with MPU6050, MPU6500 and MPU9250 IMU support.",
+      "paragraph": "Gyro straight line driving and turns, MPU9250 magnetometer compass headings, wheel encoder odometry, velocity commands for SLAM and ROS stacks, arcade drive, acceleration ramping and non-blocking ultrasonic sensing.",
       "category": "Device Control",
       "architectures": [
         "*"
@@ -208593,9 +208606,9 @@
       "depends": [
         "NewPing"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/NimalarubanGokul/MotorDrive-2.1.1.zip",
-      "size": 32644,
-      "previous_version": "2.0.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/NimalarubanGokul/MotorDrive-2.2.1.zip",
+      "size": 53587,
+      "previous_version": "2.1.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -255674,7 +255687,7 @@
       "repository_name": "RAKWireless/RAKwireless-Audio-library",
       "repository_url": "https://github.com/RAKWireless/RAKwireless-Audio-library",
       "name": "RAKwireless-Audio-library",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "version_history": [
         {
           "version": "1.0.8",
@@ -255687,11 +255700,15 @@
         {
           "version": "2.0.0",
           "seen_at": "2026-10-27T10:02:46.683Z"
+        },
+        {
+          "version": "2.0.1",
+          "seen_at": "2026-12-29T12:02:28.029Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-03-26T08:00:26Z",
-      "last_seen_sha": "7d18154b02a0",
+      "last_seen_sha": "42a287d5d0eb",
       "author": "RAKWireless <rakwireless.com>",
       "maintainer": "RAKWireless <rakwireless.com>",
       "sentence": "RAKWireless library for the RAK audio module",
@@ -255700,9 +255717,9 @@
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/RAKWireless/RAKwireless_Audio_library-2.0.0.zip",
-      "size": 144077953,
-      "previous_version": "1.0.9",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/RAKWireless/RAKwireless_Audio_library-2.0.1.zip",
+      "size": 144100993,
+      "previous_version": "2.0.0",
       "github_stars": 1,
       "github_forks": 3,
       "github_language": "C",

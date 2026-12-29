@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-28T23:01:16.775Z",
-  "total_libraries": 10783,
-  "index_etag": "W/\"58dd4bfd8dbbb9ad37090e2a0ed978a6\"",
-  "index_last_modified": "Mon, 28 Dec 2026 23:00:19 GMT",
+  "enhanced_at": "2026-12-29T00:03:39.593Z",
+  "total_libraries": 10784,
+  "index_etag": "W/\"89dfd720dd812f3c04585fc34374ff0c\"",
+  "index_last_modified": "Tue, 29 Dec 2026 00:00:20 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -71413,7 +71413,7 @@
       "repository_name": "Parvaz-Jamei/CodonTraceSwarm",
       "repository_url": "https://github.com/Parvaz-Jamei/CodonTraceSwarm",
       "name": "CodonTraceSwarm",
-      "version": "0.13.0",
+      "version": "0.14.0",
       "version_history": [
         {
           "version": "0.12.8",
@@ -71434,15 +71434,19 @@
         {
           "version": "0.13.0",
           "seen_at": "2026-12-23T00:03:55.114Z"
+        },
+        {
+          "version": "0.14.0",
+          "seen_at": "2026-12-29T00:03:38.121Z"
         }
       ],
-      "release_count": 5,
+      "release_count": 6,
       "first_seen_at": "2026-10-14T00:06:48.774Z",
-      "last_seen_sha": "9f0405cadc9c",
+      "last_seen_sha": "7cd37ea48814",
       "author": "Parvaz Jamei",
       "maintainer": "Parvaz Jamei",
       "sentence": "Local typed message core with optional sensor, framing, and loopback-guard headers.",
-      "paragraph": "C++11 codec for boards with at least 128 KB SRAM. Optional sensor headers call each sensor's own library and do not invent a reading. Core codec, LineFrame, LoopbackGuard, CommandDecoder, ReconnectOrchestrator, and BME280 compensation math were bench-tested on one ESP32-S3 with bare-wire digital loopback only (core 2.0.17); physical sensors, Wi-Fi, TLS, MQTT brokers, and other boards were not bench-tested or flashed. AVR, megaAVR, SAMD21, UNO R4, ESP8266 and Due are excluded. No Wi-Fi or MQTT stack is bundled: cts/ArduinoMqttAdapter.h adapts a caller-supplied ArduinoMqttClient (MQTT 3.1.1), and TLS and broker authentication stay the caller's job.",
+      "paragraph": "C++11 codec for boards with at least 128 KB SRAM. Optional sensor headers call each sensor's own library (or Wire directly for ADS1115) and do not invent a reading. Core codec, LineFrame, LoopbackGuard, CommandDecoder, ReconnectOrchestrator, and BME280 compensation math were bench-tested on one ESP32-S3 with bare-wire digital loopback only (core 2.0.17); v0.14.0 headers (Ads1115.h, Ads1115Wire.h, I2cBusRecovery.h) and LoopbackGuard cycle-period extensions are compile-verified only on ESP32-S3 until hardware bench re-run. Physical sensors, Wi-Fi, TLS, MQTT brokers, and other boards were not bench-tested or flashed. AVR, megaAVR, SAMD21, UNO R4, ESP8266 and Due are excluded. No Wi-Fi or MQTT stack is bundled: cts/ArduinoMqttAdapter.h adapts a caller-supplied ArduinoMqttClient (MQTT 3.1.1), and TLS and broker authentication stay the caller's job.",
       "category": "Communication",
       "architectures": [
         "esp32",
@@ -71463,9 +71467,9 @@
         "ProtoCentral FDC1004 Capacitive Sensor Library",
         "FDCxCapSense"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/Parvaz-Jamei/CodonTraceSwarm-0.13.0.zip",
-      "size": 466708,
-      "previous_version": "0.12.11",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Parvaz-Jamei/CodonTraceSwarm-0.14.0.zip",
+      "size": 480439,
+      "previous_version": "0.13.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -111804,16 +111808,20 @@
       "repository_name": "jackjansen/esp32_idf5_https_server",
       "repository_url": "https://github.com/jackjansen/esp32_idf5_https_server",
       "name": "ESP32_IDF5_HTTPS_Server",
-      "version": "1.1.1",
+      "version": "1.2.0",
       "version_history": [
         {
           "version": "1.1.1",
           "seen_at": "2025-07-21T16:04:15Z"
+        },
+        {
+          "version": "1.2.0",
+          "seen_at": "2026-12-29T00:03:38.121Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2025-07-21T16:04:15Z",
-      "last_seen_sha": "fb28872cfd7f",
+      "last_seen_sha": "9bb6ddda9f16",
       "author": "Frank Hessel <frank@fhessel.de>",
       "maintainer": "Jack Jansen <Jack.Jansen@cwi.nl>",
       "sentence": "Alternative ESP32 Webserver implementation for the ESP32, supporting HTTPS and HTTP. Compatible with ESP-IDF 5.0 or later.",
@@ -111822,11 +111830,13 @@
       "architectures": [
         "esp32"
       ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/jackjansen/ESP32_IDF5_HTTPS_Server-1.2.0.zip",
+      "size": 1304336,
+      "previous_version": "1.1.1",
       "github_stars": 11,
       "github_forks": 2,
       "github_language": "C++",
-      "github_updated_at": "2025-12-23T02:51:41Z",
-      "download_url": "https://github.com/jackjansen/esp32_idf5_https_server"
+      "github_updated_at": "2025-12-23T02:51:41Z"
     },
     {
       "repository_name": "jackjansen/esp32_idf5_https_server_compat",
@@ -149607,7 +149617,7 @@
       "repository_name": "igor-krechetov/hsmcpp-arduinoide",
       "repository_url": "https://github.com/igor-krechetov/hsmcpp-arduinoide",
       "name": "hsmcpp",
-      "version": "1.0.6",
+      "version": "1.2.2",
       "version_history": [
         {
           "version": "1.0.2",
@@ -149616,11 +149626,15 @@
         {
           "version": "1.0.6",
           "seen_at": "2026-11-02T02:02:58.432Z"
+        },
+        {
+          "version": "1.2.2",
+          "seen_at": "2026-12-29T00:03:38.121Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2025-07-21T16:16:36Z",
-      "last_seen_sha": "b7728e1d2941",
+      "last_seen_sha": "86b50d22f2f7",
       "author": "Ihor Krechetov <ihor.krechetov.public@gmail.com>",
       "maintainer": "Ihor Krechetov <ihor.krechetov.public@gmail.com>",
       "sentence": "C++ library for Hierarchical State Machines (HSM, FSM)",
@@ -149629,9 +149643,9 @@
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/igor-krechetov/hsmcpp-1.0.6.zip",
-      "size": 101274,
-      "previous_version": "1.0.2",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/igor-krechetov/hsmcpp-1.2.2.zip",
+      "size": 120344,
+      "previous_version": "1.0.6",
       "github_stars": 4,
       "github_forks": 1,
       "github_language": "C++",
@@ -223092,6 +223106,35 @@
       "github_forks": 0,
       "github_language": "C++",
       "github_updated_at": "2026-11-26T14:32:39Z"
+    },
+    {
+      "repository_name": "david48483/NowTree",
+      "repository_url": "https://github.com/david48483/NowTree",
+      "name": "NowTree",
+      "version": "0.1.0",
+      "version_history": [
+        {
+          "version": "0.1.0",
+          "seen_at": "2026-12-29T00:03:38.121Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-29T00:03:38.121Z",
+      "last_seen_sha": "c96c516bd859",
+      "author": "david48483",
+      "maintainer": "david48483 <david48483@gmail.com>",
+      "sentence": "A self-organizing tree network for short messages between ESP32 boards, over ESP-NOW.",
+      "paragraph": "Nodes find each other, build a tree and report a short status to one root. The root can send commands to one node or to groups.",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/david48483/NowTree-0.1.0.zip",
+      "size": 389129,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-28T22:49:59Z"
     },
     {
       "repository_name": "Narwhalsss360/NPush",
@@ -307246,7 +307289,7 @@
       "repository_name": "steamicc/arduino-steami",
       "repository_url": "https://github.com/steamicc/arduino-steami",
       "name": "STeaMi",
-      "version": "0.106.1",
+      "version": "0.107.3",
       "version_history": [
         {
           "version": "0.26.0",
@@ -307591,11 +307634,15 @@
         {
           "version": "0.106.1",
           "seen_at": "2026-12-28T22:01:32.896Z"
+        },
+        {
+          "version": "0.107.3",
+          "seen_at": "2026-12-29T00:03:38.121Z"
         }
       ],
-      "release_count": 86,
+      "release_count": 87,
       "first_seen_at": "2026-11-24T16:01:44.587Z",
-      "last_seen_sha": "4294d11ff887",
+      "last_seen_sha": "b47063e2ee2e",
       "author": "STeaMi contributors",
       "maintainer": "STeaMi contributors",
       "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
@@ -307607,9 +307654,9 @@
       "depends": [
         "STM32duinoBLE"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.106.1.zip",
-      "size": 592652,
-      "previous_version": "0.106.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.107.3.zip",
+      "size": 598358,
+      "previous_version": "0.106.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -358114,7 +358161,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10578,
+    "with_github_metadata": 10579,
     "total_dependencies": 6059
   }
 }

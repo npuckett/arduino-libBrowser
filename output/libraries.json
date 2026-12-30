@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-29T23:01:35.069Z",
+  "enhanced_at": "2026-12-30T00:03:44.367Z",
   "total_libraries": 10794,
-  "index_etag": "W/\"c70a3b217a517fc35c1b04ba720973f2\"",
-  "index_last_modified": "Tue, 29 Dec 2026 23:00:20 GMT",
+  "index_etag": "W/\"b69564707444f1f4a04493528f4a037f\"",
+  "index_last_modified": "Wed, 30 Dec 2026 00:00:18 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -51437,7 +51437,7 @@
       "repository_name": "tinyalg/BleKbdHost-Arduino",
       "repository_url": "https://github.com/tinyalg/BleKbdHost-Arduino",
       "name": "BleKbdHost",
-      "version": "0.5.2",
+      "version": "0.6.0",
       "version_history": [
         {
           "version": "0.1.1",
@@ -51466,14 +51466,18 @@
         {
           "version": "0.5.2",
           "seen_at": "2026-12-10T10:01:55.982Z"
+        },
+        {
+          "version": "0.6.0",
+          "seen_at": "2026-12-30T00:03:44.273Z"
         }
       ],
-      "release_count": 7,
+      "release_count": 8,
       "first_seen_at": "2026-11-30T08:03:07.220Z",
-      "last_seen_sha": "7a7311603ede",
+      "last_seen_sha": "f8cb005071a0",
       "author": "TinyAlg",
       "maintainer": "TinyAlg",
-      "sentence": "Connect external BLE HID keyboards to ESP32 and M5Stack.",
+      "sentence": "Connect off-the-shelf BLE HID keyboards to ESP32 and M5Stack.",
       "paragraph": "Non-blocking BLE Central/Host (HOGP) library built on NimBLE-Arduino. Supports Just Works and 6-digit passcode pairing, automatic NVS reconnection, US/JIS keymaps, numpad and media keys, key-release events, and UI-agnostic hooks.",
       "category": "Device Control",
       "architectures": [
@@ -51482,9 +51486,9 @@
       "depends": [
         "NimBLE-Arduino"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/tinyalg/BleKbdHost-0.5.2.zip",
-      "size": 45833,
-      "previous_version": "0.5.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/tinyalg/BleKbdHost-0.6.0.zip",
+      "size": 47032,
+      "previous_version": "0.5.2",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -111874,7 +111878,7 @@
       "repository_name": "jackjansen/esp32_idf5_https_server",
       "repository_url": "https://github.com/jackjansen/esp32_idf5_https_server",
       "name": "ESP32_IDF5_HTTPS_Server",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "version_history": [
         {
           "version": "1.1.1",
@@ -111883,11 +111887,15 @@
         {
           "version": "1.2.0",
           "seen_at": "2026-12-29T00:03:38.121Z"
+        },
+        {
+          "version": "1.2.1",
+          "seen_at": "2026-12-30T00:03:44.273Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2025-07-21T16:04:15Z",
-      "last_seen_sha": "9bb6ddda9f16",
+      "last_seen_sha": "6671c1ac16b3",
       "author": "Frank Hessel <frank@fhessel.de>",
       "maintainer": "Jack Jansen <Jack.Jansen@cwi.nl>",
       "sentence": "Alternative ESP32 Webserver implementation for the ESP32, supporting HTTPS and HTTP. Compatible with ESP-IDF 5.0 or later.",
@@ -111896,9 +111904,9 @@
       "architectures": [
         "esp32"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/jackjansen/ESP32_IDF5_HTTPS_Server-1.2.0.zip",
-      "size": 1304336,
-      "previous_version": "1.1.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/jackjansen/ESP32_IDF5_HTTPS_Server-1.2.1.zip",
+      "size": 1304505,
+      "previous_version": "1.2.0",
       "github_stars": 11,
       "github_forks": 2,
       "github_language": "C++",
@@ -255952,7 +255960,7 @@
       "repository_name": "siteswapjuggler/RAMP",
       "repository_url": "https://github.com/siteswapjuggler/RAMP",
       "name": "Ramp",
-      "version": "0.8.0",
+      "version": "0.9.0",
       "version_history": [
         {
           "version": "0.7.0",
@@ -255965,22 +255973,26 @@
         {
           "version": "0.8.0",
           "seen_at": "2026-12-29T22:01:21.110Z"
+        },
+        {
+          "version": "0.9.0",
+          "seen_at": "2026-12-30T00:03:44.273Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-02-23T08:01:28Z",
-      "last_seen_sha": "8bb99840e5ba",
+      "last_seen_sha": "79865d342e3a",
       "author": "Sylvain Garnavault <garnav@wanadoo.fr>",
       "maintainer": "Sylvain Garnavault <garnav@wanadoo.fr>",
-      "sentence": "Move a value to another one over time, with a choice of curves.",
+      "sentence": "Move a value to another one over time, with a choice of curves, or with a speed and an acceleration.",
       "paragraph": "Works with integers, decimal numbers and RGB colors, with 31 curves and 6 loop modes. Useful to animate LEDs, servos and more, without blocking your sketch.",
       "category": "Data Processing",
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/siteswapjuggler/Ramp-0.8.0.zip",
-      "size": 35407,
-      "previous_version": "0.6.3",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/siteswapjuggler/Ramp-0.9.0.zip",
+      "size": 46725,
+      "previous_version": "0.8.0",
       "github_stars": 153,
       "github_forks": 22,
       "github_language": "C++",

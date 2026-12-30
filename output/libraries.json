@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-30T07:01:25.630Z",
+  "enhanced_at": "2026-12-30T08:02:38.413Z",
   "total_libraries": 10796,
-  "index_etag": "W/\"0e6d0a0628e16b3f78d927507609d05f\"",
-  "index_last_modified": "Wed, 30 Dec 2026 07:00:20 GMT",
+  "index_etag": "W/\"84dbe649a26338c7c61983f0d1d5ab7f\"",
+  "index_last_modified": "Wed, 30 Dec 2026 08:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -100467,7 +100467,7 @@
       "repository_name": "NimalarubanGokul/EasyOLED",
       "repository_url": "https://github.com/NimalarubanGokul/EasyOLED",
       "name": "EasyOLED",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "version_history": [
         {
           "version": "1.0.3",
@@ -100476,26 +100476,33 @@
         {
           "version": "2.0.0",
           "seen_at": "2026-12-26T12:01:52.861Z"
+        },
+        {
+          "version": "2.1.0",
+          "seen_at": "2026-12-30T08:02:38.323Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-12-23T14:01:19.469Z",
-      "last_seen_sha": "b4e576311686",
+      "last_seen_sha": "6824cc8a1ee7",
       "author": "Nimalaruban Gokul, Deevesh Venkatesh",
       "maintainer": "Nimalaruban Gokul",
-      "sentence": "Wrapper library to simplify SSD1306 OLED drawing, gauges, logs, and text output.",
-      "paragraph": "Provides helper methods to initialize SSD1306 displays, batch frame updates, clear screens, draw shapes and progress bars, keep a mini log buffer, and print text or numbers at specific coordinates.",
+      "sentence": "Flicker-free SSD1306 OLED UI wrapper with partial field redraws, sparkline graphs, battery widgets, and log panels.",
+      "paragraph": "Simplifies I2C SSD1306 OLED dashboards with batch rendering, refresh throttling, flicker-free writeField() updates, live rolling sparkline graphs, battery indicators, status pills, progress bars, headers, and a compact ring-buffer log console.",
       "category": "Display",
       "architectures": [
-        "*"
+        "avr",
+        "esp32",
+        "esp8266",
+        "renesas_uno"
       ],
       "depends": [
         "Adafruit GFX Library",
         "Adafruit SSD1306"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/NimalarubanGokul/EasyOLED-2.0.0.zip",
-      "size": 8280,
-      "previous_version": "1.0.3",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/NimalarubanGokul/EasyOLED-2.1.0.zip",
+      "size": 10935,
+      "previous_version": "2.0.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -148497,7 +148504,7 @@
       "repository_name": "Fiooodooor/HLK-LD245X",
       "repository_url": "https://github.com/Fiooodooor/HLK-LD245X",
       "name": "HLK-LD245X",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "version_history": [
         {
           "version": "0.9.5",
@@ -148510,11 +148517,15 @@
         {
           "version": "1.0.1",
           "seen_at": "2026-12-22T08:02:27.765Z"
+        },
+        {
+          "version": "1.0.2",
+          "seen_at": "2026-12-30T08:02:38.323Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-05-18T08:28:46Z",
-      "last_seen_sha": "4119ac2dec9a",
+      "last_seen_sha": "4fae88abddf3",
       "author": "Miłosz Linkiewicz <milosz.lin@gmail.com>",
       "maintainer": "Miłosz Linkiewicz <milosz.lin@gmail.com>",
       "sentence": "Track motion, vehicle speed and presence with Hi-Link HLK-LD2450, HLK-LD2451 and HLK-LD2420 UART radars.",
@@ -148523,9 +148534,9 @@
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/Fiooodooor/HLK_LD245X-1.0.1.zip",
-      "size": 422979,
-      "previous_version": "0.9.5",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Fiooodooor/HLK_LD245X-1.0.2.zip",
+      "size": 423773,
+      "previous_version": "1.0.1",
       "github_stars": 12,
       "github_forks": 4,
       "github_language": "C++",

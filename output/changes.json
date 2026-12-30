@@ -1,6 +1,102 @@
 {
-  "since": "2026-12-30T07:01:25.499Z",
+  "since": "2026-12-30T08:02:38.323Z",
   "new_libraries": [],
-  "updated_libraries": [],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "NimalarubanGokul/EasyOLED",
+        "repository_url": "https://github.com/NimalarubanGokul/EasyOLED",
+        "name": "EasyOLED",
+        "version": "2.1.0",
+        "version_history": [
+          {
+            "version": "1.0.3",
+            "seen_at": "2026-12-23T14:01:19.469Z"
+          },
+          {
+            "version": "2.0.0",
+            "seen_at": "2026-12-26T12:01:52.861Z"
+          },
+          {
+            "version": "2.1.0",
+            "seen_at": "2026-12-30T08:02:38.323Z"
+          }
+        ],
+        "release_count": 3,
+        "first_seen_at": "2026-12-23T14:01:19.469Z",
+        "last_seen_sha": "6824cc8a1ee7",
+        "author": "Nimalaruban Gokul, Deevesh Venkatesh",
+        "maintainer": "Nimalaruban Gokul",
+        "sentence": "Flicker-free SSD1306 OLED UI wrapper with partial field redraws, sparkline graphs, battery widgets, and log panels.",
+        "paragraph": "Simplifies I2C SSD1306 OLED dashboards with batch rendering, refresh throttling, flicker-free writeField() updates, live rolling sparkline graphs, battery indicators, status pills, progress bars, headers, and a compact ring-buffer log console.",
+        "category": "Display",
+        "architectures": [
+          "avr",
+          "esp32",
+          "esp8266",
+          "renesas_uno"
+        ],
+        "depends": [
+          "Adafruit GFX Library",
+          "Adafruit SSD1306"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/NimalarubanGokul/EasyOLED-2.1.0.zip",
+        "size": 10935,
+        "previous_version": "2.0.0",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-12-22T09:46:49Z"
+      },
+      "old_version": "2.0.0",
+      "new_version": "2.1.0"
+    },
+    {
+      "library": {
+        "repository_name": "Fiooodooor/HLK-LD245X",
+        "repository_url": "https://github.com/Fiooodooor/HLK-LD245X",
+        "name": "HLK-LD245X",
+        "version": "1.0.2",
+        "version_history": [
+          {
+            "version": "0.9.5",
+            "seen_at": "2026-05-18T08:28:46Z"
+          },
+          {
+            "version": "0.9.5",
+            "seen_at": "2026-06-30T22:37:15.403Z"
+          },
+          {
+            "version": "1.0.1",
+            "seen_at": "2026-12-22T08:02:27.765Z"
+          },
+          {
+            "version": "1.0.2",
+            "seen_at": "2026-12-30T08:02:38.323Z"
+          }
+        ],
+        "release_count": 4,
+        "first_seen_at": "2026-05-18T08:28:46Z",
+        "last_seen_sha": "4fae88abddf3",
+        "author": "Miłosz Linkiewicz <milosz.lin@gmail.com>",
+        "maintainer": "Miłosz Linkiewicz <milosz.lin@gmail.com>",
+        "sentence": "Track motion, vehicle speed and presence with Hi-Link HLK-LD2450, HLK-LD2451 and HLK-LD2420 UART radars.",
+        "paragraph": "Read LD2450 positions and configure detection zones, monitor LD2451 vehicle speed and direction, or read LD2420 presence, range and 16 gate energies (experimental). Includes examples for Arduino Mega, ESP32, ESP8266 and Raspberry Pi Pico boards.",
+        "category": "Sensors",
+        "architectures": [
+          "*"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/Fiooodooor/HLK_LD245X-1.0.2.zip",
+        "size": 423773,
+        "previous_version": "1.0.1",
+        "github_stars": 12,
+        "github_forks": 4,
+        "github_language": "C++",
+        "github_updated_at": "2026-06-26T20:10:26Z"
+      },
+      "old_version": "1.0.1",
+      "new_version": "1.0.2"
+    }
+  ],
   "removed_libraries": []
 }

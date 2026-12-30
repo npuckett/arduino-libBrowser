@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-30T17:01:13.778Z",
-  "total_libraries": 10796,
-  "index_etag": "W/\"78f623a5f4583730b23dcafbd11042db\"",
-  "index_last_modified": "Wed, 30 Dec 2026 17:00:19 GMT",
+  "enhanced_at": "2026-12-30T18:01:41.743Z",
+  "total_libraries": 10797,
+  "index_etag": "W/\"61c1d7a1d8577ee90f97a8416a089b42\"",
+  "index_last_modified": "Wed, 30 Dec 2026 18:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -19841,16 +19841,20 @@
       "repository_name": "gault3x3fa9/ADRC-Controller-Arduino-Library",
       "repository_url": "https://github.com/gault3x3fa9/ADRC-Controller-Arduino-Library",
       "name": "ADRC",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "version_history": [
         {
           "version": "2.0.0",
           "seen_at": "2026-11-18T00:03:59.771Z"
+        },
+        {
+          "version": "2.1.0",
+          "seen_at": "2026-12-30T18:01:40.363Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-11-18T00:03:59.771Z",
-      "last_seen_sha": "b5cad01dca7b",
+      "last_seen_sha": "b3e87d329f34",
       "author": "gault3x3fa9",
       "maintainer": "gault3x3fa9 <gault3x3fa9@users.noreply.github.com>",
       "sentence": "Linear Active Disturbance Rejection Control (LADRC) for Arduino, with a PID-library-style API.",
@@ -19859,8 +19863,9 @@
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/gault3x3fa9/ADRC-2.0.0.zip",
-      "size": 145472,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/gault3x3fa9/ADRC-2.1.0.zip",
+      "size": 167041,
+      "previous_version": "2.0.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -149145,6 +149150,42 @@
       "github_forks": 5,
       "github_language": "C++",
       "github_updated_at": "2026-06-13T21:34:53Z"
+    },
+    {
+      "repository_name": "DanielKnoop/homee-api-esp32",
+      "repository_url": "https://github.com/DanielKnoop/homee-api-esp32",
+      "name": "homee-api-esp32",
+      "version": "0.6.0",
+      "version_history": [
+        {
+          "version": "0.6.0",
+          "seen_at": "2026-12-30T18:01:40.363Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-30T18:01:40.363Z",
+      "last_seen_sha": "d5905adc6c60",
+      "author": "Daniel Knoop <code@knoop.in>",
+      "maintainer": "Daniel Knoop <code@knoop.in>",
+      "sentence": "Implements a virtual homee hub (homee-in-homee) on ESP32 and ESP8266.",
+      "paragraph": "Exposes nodes and attributes over WebSocket (port 7681) and HTTP, handles UDP discovery on port 15263, and pushes attribute updates to connected homee hubs in real time. Supports multiple nodes and attributes, editable attributes with callbacks, and ArduinoJson v7.",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266"
+      ],
+      "depends": [
+        "ArduinoJson",
+        "ESP Async WebServer",
+        "Async TCP",
+        "ESP Async TCP"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/DanielKnoop/homee_api_esp32-0.6.0.zip",
+      "size": 77424,
+      "github_stars": 7,
+      "github_forks": 1,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-30T14:12:12Z"
     },
     {
       "repository_name": "Mixiaoxiao/Arduino-HomeKit-ESP8266",
@@ -307711,7 +307752,7 @@
       "repository_name": "steamicc/arduino-steami",
       "repository_url": "https://github.com/steamicc/arduino-steami",
       "name": "STeaMi",
-      "version": "0.111.1",
+      "version": "0.111.3",
       "version_history": [
         {
           "version": "0.26.0",
@@ -308092,11 +308133,15 @@
         {
           "version": "0.111.1",
           "seen_at": "2026-12-30T12:02:46.302Z"
+        },
+        {
+          "version": "0.111.3",
+          "seen_at": "2026-12-30T18:01:40.363Z"
         }
       ],
-      "release_count": 95,
+      "release_count": 96,
       "first_seen_at": "2026-11-24T16:01:44.587Z",
-      "last_seen_sha": "d0fe155925d8",
+      "last_seen_sha": "8a5753216104",
       "author": "STeaMi contributors",
       "maintainer": "STeaMi contributors",
       "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
@@ -308108,9 +308153,9 @@
       "depends": [
         "STM32duinoBLE"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.111.1.zip",
-      "size": 613257,
-      "previous_version": "0.110.1",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.111.3.zip",
+      "size": 613739,
+      "previous_version": "0.111.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -358830,7 +358875,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10591,
-    "total_dependencies": 6066
+    "with_github_metadata": 10592,
+    "total_dependencies": 6070
   }
 }

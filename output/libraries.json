@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-31T19:01:08.111Z",
+  "enhanced_at": "2026-12-31T20:01:30.386Z",
   "total_libraries": 10807,
-  "index_etag": "W/\"6b78832a6ba49796117f36c0e12a3ee2\"",
-  "index_last_modified": "Thu, 31 Dec 2026 19:00:19 GMT",
+  "index_etag": "W/\"41b89d0ca7a2b97475956fbb0851f9d3\"",
+  "index_last_modified": "Thu, 31 Dec 2026 20:00:20 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -131486,7 +131486,7 @@
       "repository_name": "flova-platform/flova-sdk",
       "repository_url": "https://github.com/flova-platform/flova-sdk",
       "name": "FlovaSDK",
-      "version": "3.0.1",
+      "version": "4.1.0",
       "version_history": [
         {
           "version": "0.6.3",
@@ -131519,11 +131519,15 @@
         {
           "version": "3.0.1",
           "seen_at": "2026-12-23T16:01:47.622Z"
+        },
+        {
+          "version": "4.1.0",
+          "seen_at": "2026-12-31T20:01:30.260Z"
         }
       ],
-      "release_count": 8,
+      "release_count": 9,
       "first_seen_at": "2026-12-11T20:01:42.846Z",
-      "last_seen_sha": "ecc68232bdc5",
+      "last_seen_sha": "7d8d8fe497a1",
       "author": "Flova",
       "maintainer": "Flova",
       "sentence": "Connect ESP32 and ESP8266 Arduino devices to Flova with bounded local-first datastreams.",
@@ -131533,9 +131537,9 @@
         "esp32",
         "esp8266"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/flova-platform/FlovaSDK-3.0.1.zip",
-      "size": 138416,
-      "previous_version": "3.0.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/flova-platform/FlovaSDK-4.1.0.zip",
+      "size": 133444,
+      "previous_version": "3.0.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -152352,16 +152356,20 @@
       "repository_name": "S-Panta/HydroServerClient",
       "repository_url": "https://github.com/S-Panta/HydroServerClient",
       "name": "HydroServerClient",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "version_history": [
         {
           "version": "1.0.0",
           "seen_at": "2026-12-31T00:03:25.702Z"
+        },
+        {
+          "version": "1.0.1",
+          "seen_at": "2026-12-31T20:01:30.260Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-12-31T00:03:25.702Z",
-      "last_seen_sha": "eaea4518e857",
+      "last_seen_sha": "0b67e97b3738",
       "author": "Sabin Panta <sabinpanta11@gmail.com>",
       "maintainer": "Sabin Panta <sabinpanta11@gmail.com>",
       "sentence": "Arduino Client wrapper for sending measurement using MQTT or HTTP to HydroServer.",
@@ -152373,11 +152381,11 @@
       "depends": [
         "ArduinoJson",
         "ArduinoMqttClient",
-        "ArduinoHttpClient",
-        "StreamDebugger"
+        "ArduinoHttpClient"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/S-Panta/HydroServerClient-1.0.0.zip",
-      "size": 62330,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/S-Panta/HydroServerClient-1.0.1.zip",
+      "size": 61101,
+      "previous_version": "1.0.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -359355,6 +359363,6 @@
     "total_categories": 78,
     "total_architectures": 161,
     "with_github_metadata": 10602,
-    "total_dependencies": 6087
+    "total_dependencies": 6086
   }
 }

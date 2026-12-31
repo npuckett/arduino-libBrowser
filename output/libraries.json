@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-31T11:01:04.828Z",
-  "total_libraries": 10801,
-  "index_etag": "W/\"de8154b6e9353f26f6b066ace1eda03e\"",
-  "index_last_modified": "Thu, 31 Dec 2026 11:00:19 GMT",
+  "enhanced_at": "2026-12-31T12:03:00.684Z",
+  "total_libraries": 10802,
+  "index_etag": "W/\"10ba82b7c27de6c366fbd91587b55f3c\"",
+  "index_last_modified": "Thu, 31 Dec 2026 12:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -165442,6 +165442,38 @@
       "github_forks": 0,
       "github_language": "C++",
       "github_updated_at": "2024-08-13T03:24:37Z"
+    },
+    {
+      "repository_name": "kantiai/KantiTTS",
+      "repository_url": "https://github.com/kantiai/KantiTTS",
+      "name": "KantiTTS",
+      "version": "1.0.1",
+      "version_history": [
+        {
+          "version": "1.0.1",
+          "seen_at": "2026-12-31T12:02:59.218Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-31T12:02:59.218Z",
+      "last_seen_sha": "9be79be7458f",
+      "author": "Kanti AI",
+      "maintainer": "Kanti AI",
+      "sentence": "A small English voice that speaks offline: text to speech (TTS) in 254 KB, on the board itself.",
+      "paragraph": "No cloud, no Wi-Fi, no API key and no SD card needed. Play it through an I2S amplifier, stream 24 kHz samples or save a WAV. For ESP32-S3, ESP32-C3, ESP32-P4, ESP32 WROVER, Pico 2, Teensy 4.1 and STM32 H743. Speech, voice, talking projects, accessibility.",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "esp32",
+        "rp2040",
+        "avr",
+        "stm32"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/kantiai/KantiTTS-1.0.1.zip",
+      "size": 1057708,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C",
+      "github_updated_at": "2026-12-31T09:22:48Z"
     },
     {
       "repository_name": "vincentmuriithi/kari",
@@ -337274,20 +337306,24 @@
       "repository_name": "midilab/uClock",
       "repository_url": "https://github.com/midilab/uClock",
       "name": "uClock",
-      "version": "2.3.0",
+      "version": "2.4.0",
       "version_history": [
         {
           "version": "2.3.0",
           "seen_at": "2026-06-17T09:13:27Z"
+        },
+        {
+          "version": "2.4.0",
+          "seen_at": "2026-12-31T12:02:59.218Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-06-17T09:13:27Z",
-      "last_seen_sha": "10d7f4024097",
+      "last_seen_sha": "f9f16a58e5c2",
       "author": "Romulo Silva <contact@midilab.co>",
       "maintainer": "Romulo Silva <contact@midilab.co>",
       "sentence": "BPM clock generator for Arduino platform.",
-      "paragraph": "A Library to implement BPM clock tick calls using hardware interruption. Supported and tested on AVR boards(ATmega168/328, ATmega16u4/32u4 and ATmega2560) and ARM boards(Teensy, STM32XX, ESP32, Raspberry Pico, Seedstudio XIAO M0 and RP2040)",
+      "paragraph": "A Library to implement BPM clock tick calls using hardware interruption. Supported and tested on AVR boards(ATmega168/328, ATmega16u4/32u4 and ATmega2560) and ARM boards(Teensy, STM32XX, ESP32, Raspberry Pico, Seedstudio XIAO M0 and RP2040/RP2350)",
       "category": "Timing",
       "architectures": [
         "avr",
@@ -337295,13 +337331,16 @@
         "samd",
         "stm32",
         "esp32",
-        "rp2040"
+        "rp2040",
+        "rp2350"
       ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/midilab/uClock-2.4.0.zip",
+      "size": 537540,
+      "previous_version": "2.3.0",
       "github_stars": 251,
       "github_forks": 29,
       "github_language": "C++",
-      "github_updated_at": "2026-06-16T17:18:48Z",
-      "download_url": "https://github.com/midilab/uClock"
+      "github_updated_at": "2026-06-16T17:18:48Z"
     },
     {
       "repository_name": "ucloud/ucloud-iot-sdk-arduino",
@@ -359070,7 +359109,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10596,
+    "with_github_metadata": 10597,
     "total_dependencies": 6075
   }
 }

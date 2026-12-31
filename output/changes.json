@@ -1,6 +1,84 @@
 {
-  "since": "2026-12-31T15:01:26.253Z",
-  "new_libraries": [],
-  "updated_libraries": [],
+  "since": "2026-12-31T16:01:31.369Z",
+  "new_libraries": [
+    {
+      "repository_name": "veersingh671/ESP-NOW-Pro",
+      "repository_url": "https://github.com/veersingh671/ESP-NOW-Pro",
+      "name": "esp-now-pro",
+      "version": "2.1.0",
+      "version_history": [
+        {
+          "version": "2.1.0",
+          "seen_at": "2026-12-31T16:01:31.369Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-31T16:01:31.369Z",
+      "last_seen_sha": "78673f669789",
+      "author": "chiranjeev veer singh <chiranjeeevs799@gmail.com>",
+      "maintainer": "chiranjeev veer singh <chiranjeeevs799@gmail.com>",
+      "sentence": "ESP-NOW-like ESP32 wireless library with automatic fragmentation for large payloads beyond 250 bytes.",
+      "paragraph": "Transports multi-kilobyte payloads on ESP32 by fragmenting data into raw IEEE 802.11 frames with per-fragment CRC-16 checks, duplicate filtering, multi-peer reassembly, and optional end-to-end ACKs.",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/veersingh671/esp_now_pro-2.1.0.zip",
+      "size": 15926,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-31T12:03:49Z"
+    }
+  ],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "Johboh/GCMEncryption",
+        "repository_url": "https://github.com/Johboh/GCMEncryption",
+        "name": "GCMEncryption",
+        "version": "1.0.1",
+        "version_history": [
+          {
+            "version": "0.5.2",
+            "seen_at": "2025-07-21T16:17:45Z"
+          },
+          {
+            "version": "0.5.3",
+            "seen_at": "2026-06-30T22:37:15.403Z"
+          },
+          {
+            "version": "1.0.0",
+            "seen_at": "2026-11-16T18:01:44.856Z"
+          },
+          {
+            "version": "1.0.1",
+            "seen_at": "2026-12-31T16:01:31.369Z"
+          }
+        ],
+        "release_count": 4,
+        "first_seen_at": "2025-07-21T16:17:45Z",
+        "last_seen_sha": "861cc35a5ecb",
+        "author": "Johan Böhlin <github@johboh.dev>",
+        "maintainer": "Johan Böhlin <github@johboh.dev>",
+        "sentence": "Encrypt and decrypt payload using GCM",
+        "paragraph": "Encrypt and decrypt byte arrays using AES-GCM.",
+        "category": "Communication",
+        "architectures": [
+          "esp32"
+        ],
+        "license": "GPL-3.0-or-later",
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/Johboh/GCMEncryption-1.0.1.zip",
+        "size": 32113,
+        "previous_version": "1.0.0",
+        "github_stars": 1,
+        "github_forks": 1,
+        "github_language": "C++",
+        "github_updated_at": "2026-04-05T08:27:18Z"
+      },
+      "old_version": "1.0.0",
+      "new_version": "1.0.1"
+    }
+  ],
   "removed_libraries": []
 }

@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-31T13:01:12.954Z",
+  "enhanced_at": "2026-12-31T14:01:15.646Z",
   "total_libraries": 10802,
-  "index_etag": "W/\"10ba82b7c27de6c366fbd91587b55f3c\"",
-  "index_last_modified": "Thu, 31 Dec 2026 13:00:20 GMT",
+  "index_etag": "W/\"f98d783c3da19db6680a7d32ea0ec100\"",
+  "index_last_modified": "Thu, 31 Dec 2026 14:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -51361,16 +51361,20 @@
       "repository_name": "carstenkoester/BLEConfig",
       "repository_url": "https://github.com/carstenkoester/BLEConfig",
       "name": "BLEConfig",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "version_history": [
         {
           "version": "1.0.0",
           "seen_at": "2026-12-25T18:01:38.828Z"
+        },
+        {
+          "version": "1.1.0",
+          "seen_at": "2026-12-31T14:01:15.554Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-12-25T18:01:38.828Z",
-      "last_seen_sha": "9d5bfd6afdd4",
+      "last_seen_sha": "9fc3fdd4d3b3",
       "author": "Carsten Koester",
       "maintainer": "Carsten Koester",
       "sentence": "Runtime configuration for ESP32 over Bluetooth LE, stored persistently in NVS.",
@@ -51382,8 +51386,9 @@
       "depends": [
         "NimBLE-Arduino"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/carstenkoester/BLEConfig-1.0.0.zip",
-      "size": 31131,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/carstenkoester/BLEConfig-1.1.0.zip",
+      "size": 31669,
+      "previous_version": "1.0.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -93495,7 +93500,7 @@
       "repository_name": "carstenkoester/DMXGadget",
       "repository_url": "https://github.com/carstenkoester/DMXGadget",
       "name": "DMXGadget",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "version_history": [
         {
           "version": "1.0.0",
@@ -93504,11 +93509,15 @@
         {
           "version": "2.0.0",
           "seen_at": "2026-12-28T18:02:04.618Z"
+        },
+        {
+          "version": "2.1.0",
+          "seen_at": "2026-12-31T14:01:15.554Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-12-25T18:01:38.828Z",
-      "last_seen_sha": "1f6aef7c6ade",
+      "last_seen_sha": "b43d7acc91e0",
       "author": "Carsten Koester",
       "maintainer": "Carsten Koester",
       "sentence": "Small DMX-controlled ESP32 props: wireless DMX reception, configuration and status handled for you.",
@@ -93525,9 +93534,9 @@
         "WirelessDMXReceiver",
         "sACN"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/carstenkoester/DMXGadget-2.0.0.zip",
-      "size": 6580066,
-      "previous_version": "1.0.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/carstenkoester/DMXGadget-2.1.0.zip",
+      "size": 6582895,
+      "previous_version": "2.0.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -149851,7 +149860,7 @@
       "repository_name": "igor-krechetov/hsmcpp-arduinoide",
       "repository_url": "https://github.com/igor-krechetov/hsmcpp-arduinoide",
       "name": "hsmcpp",
-      "version": "1.2.4",
+      "version": "1.2.5",
       "version_history": [
         {
           "version": "1.0.2",
@@ -149872,11 +149881,15 @@
         {
           "version": "1.2.4",
           "seen_at": "2026-12-30T20:01:12.118Z"
+        },
+        {
+          "version": "1.2.5",
+          "seen_at": "2026-12-31T14:01:15.554Z"
         }
       ],
-      "release_count": 5,
+      "release_count": 6,
       "first_seen_at": "2025-07-21T16:16:36Z",
-      "last_seen_sha": "72ec842c27b4",
+      "last_seen_sha": "927eefeebfe5",
       "author": "Ihor Krechetov <ihor.krechetov.public@gmail.com>",
       "maintainer": "Ihor Krechetov <ihor.krechetov.public@gmail.com>",
       "sentence": "C++ library for Hierarchical State Machines (HSM, FSM)",
@@ -149885,9 +149898,9 @@
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/igor-krechetov/hsmcpp-1.2.4.zip",
-      "size": 120846,
-      "previous_version": "1.2.3",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/igor-krechetov/hsmcpp-1.2.5.zip",
+      "size": 112362,
+      "previous_version": "1.2.4",
       "github_stars": 4,
       "github_forks": 1,
       "github_language": "C++",
@@ -220345,7 +220358,7 @@
       "repository_name": "nextlabs-iot/nextiot-arduino",
       "repository_url": "https://github.com/nextlabs-iot/nextiot-arduino",
       "name": "NextIoT",
-      "version": "0.7.1",
+      "version": "0.8.1",
       "version_history": [
         {
           "version": "0.6.1",
@@ -220358,11 +220371,15 @@
         {
           "version": "0.7.1",
           "seen_at": "2026-12-17T03:01:41.504Z"
+        },
+        {
+          "version": "0.8.1",
+          "seen_at": "2026-12-31T14:01:15.554Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-12-09T02:02:57.339Z",
-      "last_seen_sha": "192b11273e8c",
+      "last_seen_sha": "c106ce4de3ca",
       "author": "NextLabs",
       "maintainer": "NextLabs",
       "sentence": "Connects ESP32, ESP8266, Raspberry Pi Pico W and Arduino UNO R4 WiFi devices to NextIoT: data, dashboard controls, logs and updates over the air. Needs no other library.",
@@ -220374,9 +220391,9 @@
         "rp2040",
         "renesas_uno"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/nextlabs-iot/NextIoT-0.7.1.zip",
-      "size": 161421,
-      "previous_version": "0.7.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/nextlabs-iot/NextIoT-0.8.1.zip",
+      "size": 183053,
+      "previous_version": "0.7.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -220386,7 +220403,7 @@
       "repository_name": "nextlabs-iot/nextiot-arduino-control",
       "repository_url": "https://github.com/nextlabs-iot/nextiot-arduino-control",
       "name": "NextIoTControl",
-      "version": "0.7.1",
+      "version": "0.8.1",
       "version_history": [
         {
           "version": "0.6.1",
@@ -220399,11 +220416,15 @@
         {
           "version": "0.7.1",
           "seen_at": "2026-12-17T03:01:41.504Z"
+        },
+        {
+          "version": "0.8.1",
+          "seen_at": "2026-12-31T14:01:15.554Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-12-09T02:02:57.339Z",
-      "last_seen_sha": "0b8a9492d5bf",
+      "last_seen_sha": "c0b8b8282584",
       "author": "NextLabs",
       "maintainer": "NextLabs",
       "sentence": "Dashboard switches, your own commands and settings from the NextIoT console. Needs NextIoT Core.",
@@ -220418,9 +220439,9 @@
       "depends": [
         "NextIoTCore"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/nextlabs-iot/NextIoTControl-0.7.1.zip",
-      "size": 22744,
-      "previous_version": "0.7.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/nextlabs-iot/NextIoTControl-0.8.1.zip",
+      "size": 23851,
+      "previous_version": "0.7.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -220430,7 +220451,7 @@
       "repository_name": "nextlabs-iot/nextiot-arduino-core",
       "repository_url": "https://github.com/nextlabs-iot/nextiot-arduino-core",
       "name": "NextIoTCore",
-      "version": "0.7.1",
+      "version": "0.8.1",
       "version_history": [
         {
           "version": "0.6.1",
@@ -220443,11 +220464,15 @@
         {
           "version": "0.7.1",
           "seen_at": "2026-12-17T03:01:41.504Z"
+        },
+        {
+          "version": "0.8.1",
+          "seen_at": "2026-12-31T14:01:15.554Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-12-09T02:02:57.339Z",
-      "last_seen_sha": "257c2d41cef1",
+      "last_seen_sha": "11764d357a20",
       "author": "NextLabs",
       "maintainer": "NextLabs",
       "sentence": "Connects ESP32, ESP8266, Raspberry Pi Pico W and Arduino UNO R4 WiFi devices to NextIoT and sends data: Wi-Fi, HTTPS, the clock, an outbox, logs and deep sleep (ESP32, ESP8266).",
@@ -220459,9 +220484,9 @@
         "rp2040",
         "renesas_uno"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/nextlabs-iot/NextIoTCore-0.7.1.zip",
-      "size": 61146,
-      "previous_version": "0.7.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/nextlabs-iot/NextIoTCore-0.8.1.zip",
+      "size": 62846,
+      "previous_version": "0.7.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -220471,7 +220496,7 @@
       "repository_name": "nextlabs-iot/nextiot-arduino-mqtt",
       "repository_url": "https://github.com/nextlabs-iot/nextiot-arduino-mqtt",
       "name": "NextIoTMqtt",
-      "version": "0.7.1",
+      "version": "0.8.1",
       "version_history": [
         {
           "version": "0.6.1",
@@ -220484,11 +220509,15 @@
         {
           "version": "0.7.1",
           "seen_at": "2026-12-17T03:01:41.504Z"
+        },
+        {
+          "version": "0.8.1",
+          "seen_at": "2026-12-31T14:01:15.554Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-12-09T02:02:57.339Z",
-      "last_seen_sha": "07aef114b6c9",
+      "last_seen_sha": "1c5c76de14dd",
       "author": "NextLabs",
       "maintainer": "NextLabs",
       "sentence": "NextIoT data and commands over one MQTT connection. Needs NextIoT Core.",
@@ -220504,9 +220533,9 @@
         "NextIoTCore",
         "NextIoTControl"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/nextlabs-iot/NextIoTMqtt-0.7.1.zip",
-      "size": 24236,
-      "previous_version": "0.7.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/nextlabs-iot/NextIoTMqtt-0.8.1.zip",
+      "size": 25286,
+      "previous_version": "0.7.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -220516,7 +220545,7 @@
       "repository_name": "nextlabs-iot/nextiot-arduino-ota",
       "repository_url": "https://github.com/nextlabs-iot/nextiot-arduino-ota",
       "name": "NextIoTOta",
-      "version": "0.7.1",
+      "version": "0.8.1",
       "version_history": [
         {
           "version": "0.6.1",
@@ -220529,11 +220558,15 @@
         {
           "version": "0.7.1",
           "seen_at": "2026-12-17T03:01:41.504Z"
+        },
+        {
+          "version": "0.8.1",
+          "seen_at": "2026-12-31T14:01:15.554Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-12-09T02:02:57.339Z",
-      "last_seen_sha": "196a935561b8",
+      "last_seen_sha": "053ce9fcbef9",
       "author": "NextLabs",
       "maintainer": "NextLabs",
       "sentence": "Signed NextIoT updates over the air with rollback, and CA changes from the console. Needs NextIoT Core.",
@@ -220547,9 +220580,9 @@
         "NextIoTCore",
         "NextIoTControl"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/nextlabs-iot/NextIoTOta-0.7.1.zip",
-      "size": 35241,
-      "previous_version": "0.7.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/nextlabs-iot/NextIoTOta-0.8.1.zip",
+      "size": 37471,
+      "previous_version": "0.7.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -220559,7 +220592,7 @@
       "repository_name": "nextlabs-iot/nextiot-arduino-radio",
       "repository_url": "https://github.com/nextlabs-iot/nextiot-arduino-radio",
       "name": "NextIoTRadio",
-      "version": "0.7.1",
+      "version": "0.8.1",
       "version_history": [
         {
           "version": "0.6.1",
@@ -220572,11 +220605,15 @@
         {
           "version": "0.7.1",
           "seen_at": "2026-12-17T03:01:41.504Z"
+        },
+        {
+          "version": "0.8.1",
+          "seen_at": "2026-12-31T14:01:15.554Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-12-09T02:02:57.339Z",
-      "last_seen_sha": "c6105d7d6d3f",
+      "last_seen_sha": "c936697990bc",
       "author": "NextLabs",
       "maintainer": "NextLabs",
       "sentence": "The encrypted ESP-NOW sensor protocol of NextIoT gateways. Needs no other library.",
@@ -220586,9 +220623,9 @@
         "esp32",
         "esp8266"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/nextlabs-iot/NextIoTRadio-0.7.1.zip",
-      "size": 23049,
-      "previous_version": "0.7.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/nextlabs-iot/NextIoTRadio-0.8.1.zip",
+      "size": 24098,
+      "previous_version": "0.7.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -220598,7 +220635,7 @@
       "repository_name": "nextlabs-iot/nextiot-arduino-setup",
       "repository_url": "https://github.com/nextlabs-iot/nextiot-arduino-setup",
       "name": "NextIoTSetup",
-      "version": "0.7.1",
+      "version": "0.8.1",
       "version_history": [
         {
           "version": "0.6.1",
@@ -220611,11 +220648,15 @@
         {
           "version": "0.7.1",
           "seen_at": "2026-12-17T03:01:41.504Z"
+        },
+        {
+          "version": "0.8.1",
+          "seen_at": "2026-12-31T14:01:15.554Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-12-09T02:02:57.339Z",
-      "last_seen_sha": "1380b3108636",
+      "last_seen_sha": "56874a4394e7",
       "author": "NextLabs",
       "maintainer": "NextLabs",
       "sentence": "Set a NextIoT device up over the Serial Monitor or from a phone, without changing its code. Needs NextIoT Core.",
@@ -220630,9 +220671,9 @@
       "depends": [
         "NextIoTCore"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/nextlabs-iot/NextIoTSetup-0.7.1.zip",
-      "size": 21156,
-      "previous_version": "0.7.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/nextlabs-iot/NextIoTSetup-0.8.1.zip",
+      "size": 22473,
+      "previous_version": "0.7.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",

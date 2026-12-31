@@ -1,6 +1,618 @@
 {
-  "since": "2026-12-31T17:01:14.513Z",
-  "new_libraries": [],
-  "updated_libraries": [],
+  "since": "2026-12-31T18:01:24.634Z",
+  "new_libraries": [
+    {
+      "repository_name": "syraio/Arduino_AiConnectMCP",
+      "repository_url": "https://github.com/syraio/Arduino_AiConnectMCP",
+      "name": "AiConnectMCP",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-31T18:01:24.634Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-31T18:01:24.634Z",
+      "last_seen_sha": "0f9fdfa5fa45",
+      "author": "Syra Technology",
+      "maintainer": "Syra Technology <dev.nww@gmail.com>",
+      "sentence": "Define AI tools and handle MCP messages on Arduino.",
+      "paragraph": "Attach serial, HTTP, or remote adapters to the same collection of tools.",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "depends": [
+        "ArduinoJson"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/syraio/AiConnectMCP-1.0.0.zip",
+      "size": 6109,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-30T21:34:39Z"
+    },
+    {
+      "repository_name": "syraio/Arduino_AiConnectRemote",
+      "repository_url": "https://github.com/syraio/Arduino_AiConnectRemote",
+      "name": "AiConnectRemote",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-31T18:01:24.634Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-31T18:01:24.634Z",
+      "last_seen_sha": "fec63196b2d7",
+      "author": "Syra Technology",
+      "maintainer": "Syra Technology <dev.nww@gmail.com>",
+      "sentence": "Connect AiConnectMCP tools to the Syra Remote Access relay.",
+      "paragraph": "Expose ESP32 MCP tools through a secure remote connection.",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "depends": [
+        "AiConnectMCP",
+        "SyraRemoteAccess"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/syraio/AiConnectRemote-1.0.0.zip",
+      "size": 9495,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-30T21:42:33Z"
+    },
+    {
+      "repository_name": "syraio/Arduino_RemoteAccess",
+      "repository_url": "https://github.com/syraio/Arduino_RemoteAccess",
+      "name": "SyraRemoteAccess",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2026-12-31T18:01:24.634Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-31T18:01:24.634Z",
+      "last_seen_sha": "61eae5f744ff",
+      "author": "Syra Technology",
+      "maintainer": "Syra Technology <dev.nww@gmail.com>",
+      "sentence": "Connect an ESP32 to the Syra Remote Access relay over Wi-Fi.",
+      "paragraph": "Receive HTTP requests through a secure relay and return responses from your sketch.",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "depends": [
+        "ArduinoJson",
+        "WebSockets"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/syraio/SyraRemoteAccess-1.0.0.zip",
+      "size": 12000,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-30T21:34:04Z"
+    },
+    {
+      "repository_name": "admin3314/ViraMedar_Weather",
+      "repository_url": "https://github.com/admin3314/ViraMedar_Weather",
+      "name": "ViraMedar Weather",
+      "version": "1.1.0",
+      "version_history": [
+        {
+          "version": "1.1.0",
+          "seen_at": "2026-12-31T18:01:24.634Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-31T18:01:24.634Z",
+      "last_seen_sha": "4cf7e8a2ccdd",
+      "author": "Mostafa MirMousavi (ViraMedar)",
+      "maintainer": "ViraMedar",
+      "sentence": "Smart weather display and editable web dashboard library for ESP8266.",
+      "paragraph": "OLED weather display, SHT31 indoor sensor, WiFi setup, OpenWeatherMap current weather and forecasts, 24-hour chart, configurable OLED pages, and CustomWeb HTML/CSS/JavaScript extensions.",
+      "category": "Display",
+      "architectures": [
+        "esp8266"
+      ],
+      "depends": [
+        "Vira WiFi Manager",
+        "U8g2",
+        "Adafruit SHT31 Library",
+        "ESP Async WebServer",
+        "ArduinoJson",
+        "Json Streaming Parser",
+        "ESP8266 Weather Station"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/admin3314/ViraMedar_Weather-1.1.0.zip",
+      "size": 374405,
+      "github_stars": 1,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-31T07:11:39Z"
+    }
+  ],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "Majrooo/ChronoTimer",
+        "repository_url": "https://github.com/Majrooo/ChronoTimer",
+        "name": "ChronoTimer",
+        "version": "1.2.1",
+        "version_history": [
+          {
+            "version": "1.1.1",
+            "seen_at": "2026-12-28T04:02:29.134Z"
+          },
+          {
+            "version": "1.2.1",
+            "seen_at": "2026-12-31T18:01:24.634Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-12-28T04:02:29.134Z",
+        "last_seen_sha": "e1f0e74a80a0",
+        "author": "Majroo <majrooo@gmail.com>",
+        "maintainer": "Majroo <majrooo@gmail.com>",
+        "sentence": "Tiny rollover-safe millis() timers: periodic, one-shot, N-shot, debounce, rate limit and stopwatch.",
+        "paragraph": "ChronoTimer is a dependency-free, header-only timer library for non-blocking Arduino code. ChronoTimer is a periodic, one-shot or N-shot timer (due, elapsed, remaining, pause/resume, trigger, setPeriod), ChronoDebounce is an anti-repeat helper for buttons and IR remotes, and ChronoRate<N> limits how many events may happen inside a sliding time window, and ChronoStopwatch measures elapsed time. All classes use 32-bit unsigned arithmetic, so they keep working across the millis() wraparound; they never disable interrupts, never allocate memory and never call delay().",
+        "category": "Timing",
+        "architectures": [
+          "*"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/Majrooo/ChronoTimer-1.2.1.zip",
+        "size": 56470,
+        "previous_version": "1.1.1",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-12-27T23:56:50Z"
+      },
+      "old_version": "1.1.1",
+      "new_version": "1.2.1"
+    },
+    {
+      "library": {
+        "repository_name": "pablomarquez76/ESP8266SAM_ES",
+        "repository_url": "https://github.com/pablomarquez76/ESP8266SAM_ES",
+        "name": "ESP8266SAM_ES",
+        "version": "1.1.7",
+        "version_history": [
+          {
+            "version": "1.1.3",
+            "seen_at": "2025-12-02T07:30:51Z"
+          },
+          {
+            "version": "1.1.2",
+            "seen_at": "2026-06-30T22:37:15.403Z"
+          },
+          {
+            "version": "1.1.3",
+            "seen_at": "2026-12-05T20:01:32.464Z"
+          },
+          {
+            "version": "1.1.4",
+            "seen_at": "2026-12-08T00:03:49.867Z"
+          },
+          {
+            "version": "1.1.5",
+            "seen_at": "2026-12-27T16:01:17.276Z"
+          },
+          {
+            "version": "1.1.6",
+            "seen_at": "2026-12-28T22:01:32.896Z"
+          },
+          {
+            "version": "1.1.7",
+            "seen_at": "2026-12-31T18:01:24.634Z"
+          }
+        ],
+        "release_count": 7,
+        "first_seen_at": "2025-12-02T07:30:51Z",
+        "last_seen_sha": "a5661f78938e",
+        "author": "Juan Pablo Marquez <pablo.marquez.dsc@gmail.com>",
+        "maintainer": "Juan Pablo Marquez <pablo.marquez.dsc@gmail.com>",
+        "sentence": "Speech synthesis in spanish on the ESP8266, ESP32, and RP2040",
+        "paragraph": "Speech synthesis program SAM in spanish ported to ESP8266/ESP32/RP2040 and ESP8266Audio",
+        "category": "Signal Input/Output",
+        "architectures": [
+          "esp8266",
+          "esp32",
+          "rp2040"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/pablomarquez76/ESP8266SAM_ES-1.1.7.zip",
+        "size": 57928,
+        "previous_version": "1.1.6",
+        "github_stars": 3,
+        "github_forks": 1,
+        "github_language": "C",
+        "github_updated_at": "2025-12-01T22:57:44Z"
+      },
+      "old_version": "1.1.6",
+      "new_version": "1.1.7"
+    },
+    {
+      "library": {
+        "repository_name": "ArminJo/Arduino-FrequencyDetector",
+        "repository_url": "https://github.com/ArminJo/Arduino-FrequencyDetector",
+        "name": "FrequencyDetector",
+        "version": "2.1.0",
+        "version_history": [
+          {
+            "version": "2.0.2",
+            "seen_at": "2026-04-11T07:37:20Z"
+          },
+          {
+            "version": "2.1.0",
+            "seen_at": "2026-12-31T18:01:24.634Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-04-11T07:37:20Z",
+        "last_seen_sha": "7d5817945f05",
+        "author": "Armin Joachimsmeyer",
+        "maintainer": "Armin Joachimsmeyer <armin.arduino@gmail.com>",
+        "sentence": "Measure the main frequency of analog captured signal connected to an Arduino and check for noise and mute.<br/>",
+        "paragraph": "Detects frequency from 75 Hz to 9612 Hz and works even on an ATTiny85 with 1 MHz up to 2403 Hz. Signal can be delivered e.g. by a microphone.",
+        "category": "Signal Input/Output",
+        "architectures": [
+          "avr"
+        ],
+        "depends": [
+          "ATtinySerialOut"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/ArminJo/FrequencyDetector-2.1.0.zip",
+        "size": 418839,
+        "previous_version": "2.0.2",
+        "github_stars": 46,
+        "github_forks": 8,
+        "github_language": "C++",
+        "github_updated_at": "2026-06-21T21:22:55Z"
+      },
+      "old_version": "2.0.2",
+      "new_version": "2.1.0"
+    },
+    {
+      "library": {
+        "repository_name": "codewitch-honey-crisis/uix",
+        "repository_url": "https://github.com/codewitch-honey-crisis/uix",
+        "name": "htcw_uix",
+        "version": "2.2.0",
+        "version_history": [
+          {
+            "version": "1.8.14",
+            "seen_at": "2026-02-02T07:58:26Z"
+          },
+          {
+            "version": "1.3.1",
+            "seen_at": "2026-06-30T22:37:15.403Z"
+          },
+          {
+            "version": "2.0.0",
+            "seen_at": "2026-12-25T18:01:38.828Z"
+          },
+          {
+            "version": "2.1.0",
+            "seen_at": "2026-12-31T04:01:46.241Z"
+          },
+          {
+            "version": "2.2.0",
+            "seen_at": "2026-12-31T18:01:24.634Z"
+          }
+        ],
+        "release_count": 5,
+        "first_seen_at": "2026-02-02T07:58:26Z",
+        "last_seen_sha": "e6546f29c5fd",
+        "author": "honey the codewitch",
+        "maintainer": "honey the codewitch",
+        "sentence": "Provides cross platform user interfaces",
+        "paragraph": "Provides cross platform user interface functionality, drawn with htcw_gfx. Requires a core that compiles as C++17 or better",
+        "category": "Display",
+        "architectures": [
+          "*"
+        ],
+        "depends": [
+          "htcw_gfx"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/codewitch-honey-crisis/htcw_uix-2.2.0.zip",
+        "size": 1400912,
+        "previous_version": "2.1.0",
+        "github_stars": 15,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-06-26T02:52:41Z"
+      },
+      "old_version": "2.1.0",
+      "new_version": "2.2.0"
+    },
+    {
+      "library": {
+        "repository_name": "Johboh/ieee-802_15_4-network-host",
+        "repository_url": "https://github.com/Johboh/ieee-802_15_4-network-host",
+        "name": "ieee-802_15_4-network-host",
+        "version": "2.1.2",
+        "version_history": [
+          {
+            "version": "0.1.3",
+            "seen_at": "2026-04-07T07:57:25Z"
+          },
+          {
+            "version": "0.1.3",
+            "seen_at": "2026-06-30T22:37:15.403Z"
+          },
+          {
+            "version": "1.0.0",
+            "seen_at": "2026-10-31T12:02:02.280Z"
+          },
+          {
+            "version": "1.0.3",
+            "seen_at": "2026-11-01T10:01:34.186Z"
+          },
+          {
+            "version": "1.0.6",
+            "seen_at": "2026-11-08T16:01:27.502Z"
+          },
+          {
+            "version": "1.0.7",
+            "seen_at": "2026-11-13T16:02:00.071Z"
+          },
+          {
+            "version": "1.1.0",
+            "seen_at": "2026-11-16T22:01:13.600Z"
+          },
+          {
+            "version": "1.1.1",
+            "seen_at": "2026-12-01T20:02:15.480Z"
+          },
+          {
+            "version": "1.1.2",
+            "seen_at": "2026-12-20T16:01:22.154Z"
+          },
+          {
+            "version": "2.0.0",
+            "seen_at": "2026-12-21T08:02:56.209Z"
+          },
+          {
+            "version": "2.1.1",
+            "seen_at": "2026-12-23T16:01:47.622Z"
+          },
+          {
+            "version": "2.1.2",
+            "seen_at": "2026-12-31T18:01:24.634Z"
+          }
+        ],
+        "release_count": 12,
+        "first_seen_at": "2026-04-07T07:57:25Z",
+        "last_seen_sha": "fdf8c41a642b",
+        "author": "Johan Böhlin <github@johboh.dev>",
+        "maintainer": "Johan Böhlin <github@johboh.dev>",
+        "sentence": "IEEE 802.15.4 Network Host",
+        "paragraph": "See https://github.com/Johboh/ieee-802_15_4-network-host for more details.",
+        "category": "Communication",
+        "architectures": [
+          "esp32"
+        ],
+        "license": "GPL-3.0-or-later",
+        "depends": [
+          "GCMEncryption",
+          "ieee-802_15_4",
+          "ieee-802_15_4-network-shared"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/Johboh/ieee_802_15_4_network_host-2.1.2.zip",
+        "size": 39101,
+        "previous_version": "2.1.1",
+        "github_stars": 1,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-04-06T18:08:47Z"
+      },
+      "old_version": "2.1.1",
+      "new_version": "2.1.2"
+    },
+    {
+      "library": {
+        "repository_name": "Johboh/ieee-802_15_4-network-node",
+        "repository_url": "https://github.com/Johboh/ieee-802_15_4-network-node",
+        "name": "ieee-802_15_4-network-node",
+        "version": "2.1.2",
+        "version_history": [
+          {
+            "version": "0.2.1",
+            "seen_at": "2025-12-08T07:26:03Z"
+          },
+          {
+            "version": "0.2.2",
+            "seen_at": "2026-06-30T22:37:15.403Z"
+          },
+          {
+            "version": "1.0.0",
+            "seen_at": "2026-10-31T12:02:02.280Z"
+          },
+          {
+            "version": "1.0.3",
+            "seen_at": "2026-11-01T10:01:34.186Z"
+          },
+          {
+            "version": "1.0.6",
+            "seen_at": "2026-11-08T16:01:27.502Z"
+          },
+          {
+            "version": "1.0.7",
+            "seen_at": "2026-11-13T18:01:44.143Z"
+          },
+          {
+            "version": "1.1.0",
+            "seen_at": "2026-11-16T22:01:13.600Z"
+          },
+          {
+            "version": "1.1.1",
+            "seen_at": "2026-12-01T20:02:15.480Z"
+          },
+          {
+            "version": "1.1.2",
+            "seen_at": "2026-12-20T16:01:22.154Z"
+          },
+          {
+            "version": "2.0.0",
+            "seen_at": "2026-12-21T08:02:56.209Z"
+          },
+          {
+            "version": "2.0.1",
+            "seen_at": "2026-12-21T14:01:25.958Z"
+          },
+          {
+            "version": "2.1.1",
+            "seen_at": "2026-12-23T16:01:47.622Z"
+          },
+          {
+            "version": "2.1.2",
+            "seen_at": "2026-12-31T18:01:24.634Z"
+          }
+        ],
+        "release_count": 13,
+        "first_seen_at": "2025-12-08T07:26:03Z",
+        "last_seen_sha": "db35d058e6b7",
+        "author": "Johan Böhlin <github@johboh.dev>",
+        "maintainer": "Johan Böhlin <github@johboh.dev>",
+        "sentence": "IEEE 802.15.4 Network Node",
+        "paragraph": "See https://github.com/Johboh/ieee-802_15_4-network-node for more details.",
+        "category": "Communication",
+        "architectures": [
+          "esp32"
+        ],
+        "license": "GPL-3.0-or-later",
+        "depends": [
+          "GCMEncryption",
+          "ieee-802_15_4",
+          "ieee-802_15_4-network-shared",
+          "ConnectionHelper"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/Johboh/ieee_802_15_4_network_node-2.1.2.zip",
+        "size": 50239,
+        "previous_version": "2.1.1",
+        "github_stars": 1,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-04-06T15:36:00Z"
+      },
+      "old_version": "2.1.1",
+      "new_version": "2.1.2"
+    },
+    {
+      "library": {
+        "repository_name": "arduinoclassroom/SmoothUI",
+        "repository_url": "https://github.com/arduinoclassroom/SmoothUI",
+        "name": "SmoothUI",
+        "version": "1.1.1",
+        "version_history": [
+          {
+            "version": "1.0.0",
+            "seen_at": "2026-10-17T00:06:05.689Z"
+          },
+          {
+            "version": "1.1.0",
+            "seen_at": "2026-12-29T20:01:25.253Z"
+          },
+          {
+            "version": "1.1.1",
+            "seen_at": "2026-12-31T18:01:24.634Z"
+          }
+        ],
+        "release_count": 3,
+        "first_seen_at": "2026-10-17T00:06:05.689Z",
+        "last_seen_sha": "5de6a98d85fc",
+        "author": "Oshan Dissanayaka",
+        "maintainer": "Oshan Dissanayaka",
+        "sentence": "Smooth, animated menus for OLED and TFT displays: menus, lists, switches, sliders, choices, time pickers, timers, alerts and progress screens.",
+        "paragraph": "One library for SSD1306/SH1106 OLEDs and ST7735/ST7789/ILI9341 TFTs - pick your display by uncommenting one line. Rows unfold, the selection glides and stretches, pages slide, long text scrolls. Works with a rotary encoder or push buttons. Built on Adafruit GFX.",
+        "category": "Display",
+        "architectures": [
+          "esp32",
+          "esp8266",
+          "rp2040",
+          "mbed_rp2040",
+          "stm32",
+          "samd",
+          "nrf52",
+          "renesas_uno",
+          "sam"
+        ],
+        "depends": [
+          "Adafruit GFX Library",
+          "Adafruit BusIO",
+          "Adafruit SSD1306",
+          "Adafruit SH110X",
+          "Adafruit ST7735 and ST7789 Library",
+          "Adafruit ILI9341"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/arduinoclassroom/SmoothUI-1.1.1.zip",
+        "size": 72468,
+        "previous_version": "1.1.0",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-10-16T21:37:40Z"
+      },
+      "old_version": "1.1.0",
+      "new_version": "1.1.1"
+    },
+    {
+      "library": {
+        "repository_name": "thingface-com/thingface-arduino",
+        "repository_url": "https://github.com/thingface-com/thingface-arduino",
+        "name": "ThingFace",
+        "version": "1.35.0",
+        "version_history": [
+          {
+            "version": "1.32.2",
+            "seen_at": "2026-12-29T02:04:36.169Z"
+          },
+          {
+            "version": "1.32.3",
+            "seen_at": "2026-12-30T10:01:24.949Z"
+          },
+          {
+            "version": "1.33.0",
+            "seen_at": "2026-12-30T16:01:40.524Z"
+          },
+          {
+            "version": "1.34.0",
+            "seen_at": "2026-12-31T02:02:54.664Z"
+          },
+          {
+            "version": "1.35.0",
+            "seen_at": "2026-12-31T18:01:24.634Z"
+          }
+        ],
+        "release_count": 5,
+        "first_seen_at": "2026-12-29T02:04:36.169Z",
+        "last_seen_sha": "bb58b8acea8f",
+        "author": "ThingFace",
+        "maintainer": "ThingFace <support@thingface.com>",
+        "sentence": "The device's own web UI, served by the ThingFace cloud behind a login over one outbound WSS connection.",
+        "paragraph": "DevUI is a thin C++ layer over the SDK's C99 core and its ESP-IDF port: the firmware embeds its UI, the cloud serves it and relays the messages. ESP32 family, Arduino core 3.3 (ESP-IDF 5.5, as the SDK's ESP-IDF component asks), tested on 3.3.12; ESP8266 with 4 MB of flash, Arduino core 3.1.2, with a reduced profile (up to 4 sessions, messages of up to 1 KB).",
+        "category": "Communication",
+        "architectures": [
+          "esp32",
+          "esp8266"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/thingface-com/ThingFace-1.35.0.zip",
+        "size": 1081236,
+        "previous_version": "1.34.0",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C",
+        "github_updated_at": "2026-12-28T23:13:32Z"
+      },
+      "old_version": "1.34.0",
+      "new_version": "1.35.0"
+    }
+  ],
   "removed_libraries": []
 }

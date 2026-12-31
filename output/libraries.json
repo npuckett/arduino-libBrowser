@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2026-12-31T01:01:20.964Z",
-  "total_libraries": 10799,
-  "index_etag": "W/\"0a32ab8533a3606de5758c54e025345e\"",
-  "index_last_modified": "Thu, 31 Dec 2026 01:00:19 GMT",
+  "enhanced_at": "2026-12-31T02:02:57.438Z",
+  "total_libraries": 10801,
+  "index_etag": "W/\"84f51ccd64c8ed7b858ee436e3716e11\"",
+  "index_last_modified": "Thu, 31 Dec 2026 02:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -296166,6 +296166,35 @@
       "github_updated_at": "2026-11-26T18:41:09Z"
     },
     {
+      "repository_name": "Alfanmalcpc/SpandaProtocol",
+      "repository_url": "https://github.com/Alfanmalcpc/SpandaProtocol",
+      "name": "SpandaProtocol",
+      "version": "0.0.3",
+      "version_history": [
+        {
+          "version": "0.0.3",
+          "seen_at": "2026-12-31T02:02:54.664Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-31T02:02:54.664Z",
+      "last_seen_sha": "810f8f916206",
+      "author": "Alfan <alfanbinkhoirul@gmail.com>",
+      "maintainer": "Alfan <alfanbinkhoirul@gmail.com>",
+      "sentence": "Standalone IoT Canvas, 64-Sensor Feed, and Direct Cloud Control Library for Spanda.",
+      "paragraph": "Connect ESP32-S3, ESP32, and ESP32-C3 directly to Spanda Studio (without requiring Vega) via StandaloneClient, stream up to 64 real-time sensors including CD74HC4067 analog channels (CH0-CH15), execute OLED/LCD/LED/GPIO/MCP23017/PWM/Servo/RGB/Relay widget commands with chip-aware Strapping Pin Guard, and optionally link/unlink Vega clusters anytime.",
+      "category": "Device Control",
+      "architectures": [
+        "esp32"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Alfanmalcpc/SpandaProtocol-0.0.3.zip",
+      "size": 13473,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-29T17:51:03Z"
+    },
+    {
       "repository_name": "Rmin-code2005/sparkey_gyro",
       "repository_url": "https://github.com/Rmin-code2005/sparkey_gyro",
       "name": "sparkey_gyro",
@@ -324873,7 +324902,7 @@
       "repository_name": "thingface-com/thingface-arduino",
       "repository_url": "https://github.com/thingface-com/thingface-arduino",
       "name": "ThingFace",
-      "version": "1.33.0",
+      "version": "1.34.0",
       "version_history": [
         {
           "version": "1.32.2",
@@ -324886,11 +324915,15 @@
         {
           "version": "1.33.0",
           "seen_at": "2026-12-30T16:01:40.524Z"
+        },
+        {
+          "version": "1.34.0",
+          "seen_at": "2026-12-31T02:02:54.664Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-12-29T02:04:36.169Z",
-      "last_seen_sha": "b7cc2e3bd372",
+      "last_seen_sha": "6e4522fa8fbc",
       "author": "ThingFace",
       "maintainer": "ThingFace <support@thingface.com>",
       "sentence": "The device's own web UI, served by the ThingFace cloud behind a login over one outbound WSS connection.",
@@ -324900,9 +324933,9 @@
         "esp32",
         "esp8266"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/thingface-com/ThingFace-1.33.0.zip",
-      "size": 1051227,
-      "previous_version": "1.32.3",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/thingface-com/ThingFace-1.34.0.zip",
+      "size": 1052397,
+      "previous_version": "1.33.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C",
@@ -344082,6 +344115,35 @@
       "size": 24445
     },
     {
+      "repository_name": "Alfanmalcpc/VegaProtocol",
+      "repository_url": "https://github.com/Alfanmalcpc/VegaProtocol",
+      "name": "VegaProtocol",
+      "version": "0.3.8",
+      "version_history": [
+        {
+          "version": "0.3.8",
+          "seen_at": "2026-12-31T02:02:54.664Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2026-12-31T02:02:54.664Z",
+      "last_seen_sha": "24d0491b54c4",
+      "author": "Alfan <alfanbinkhoirul@gmail.com>",
+      "maintainer": "Alfan <alfanbinkhoirul@gmail.com>",
+      "sentence": "Data Center and Multi-ESP Cluster Protocol Library for Vega.",
+      "paragraph": "Provides Online-Aware Dynamic Master Election, Built-in Distributed MicroSD Relay for Offline Workers, High-Speed UART Backplane (921600/2000000 bps) Parallel Multi-ESP Cloud Upload Dispatch (VegaParallelUploader), Automatic ESP-NOW Channel Sync, Built-in USB Flash Drive mode (USB.h + USBMSC) for ESP32-S3, Swarm Brain parallel task dispatching, UART Backplane CRC32 binary framing, and Strapping Pin Guard for ESP32-S3, ESP32, and ESP32-C3.",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Alfanmalcpc/VegaProtocol-0.3.8.zip",
+      "size": 23587,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2026-12-29T17:51:03Z"
+    },
+    {
       "repository_name": "thewknd/VEML6040",
       "repository_url": "https://github.com/thewknd/VEML6040",
       "name": "VEML6040",
@@ -358974,7 +359036,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10594,
+    "with_github_metadata": 10596,
     "total_dependencies": 6075
   }
 }

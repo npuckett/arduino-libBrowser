@@ -1,6 +1,178 @@
 {
-  "since": "2026-12-31T23:01:16.860Z",
+  "since": "2027-01-01T00:04:40.597Z",
   "new_libraries": [],
-  "updated_libraries": [],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "PowerBroker2/ELMduino",
+        "repository_url": "https://github.com/PowerBroker2/ELMduino",
+        "name": "ELMDuino",
+        "version": "3.5.0",
+        "version_history": [
+          {
+            "version": "3.4.1",
+            "seen_at": "2026-06-24T08:32:05Z"
+          },
+          {
+            "version": "3.5.0",
+            "seen_at": "2027-01-01T00:04:40.597Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-06-24T08:32:05Z",
+        "last_seen_sha": "d408eb10036a",
+        "author": "PowerBroker2 <gitstuff2@gmail.com>",
+        "maintainer": "PowerBroker2 <gitstuff2@gmail.com>",
+        "sentence": "Arduino library to easily interface with the common OBDII scanner: ELM327",
+        "paragraph": "Arduino library to easily interface with the common OBDII scanner: ELM327",
+        "category": "Communication",
+        "architectures": [
+          "*"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/PowerBroker2/ELMDuino-3.5.0.zip",
+        "size": 3737892,
+        "previous_version": "3.4.1",
+        "github_stars": 907,
+        "github_forks": 144,
+        "github_language": "C++",
+        "github_updated_at": "2026-06-30T14:30:23Z"
+      },
+      "old_version": "3.4.1",
+      "new_version": "3.5.0"
+    },
+    {
+      "library": {
+        "repository_name": "feslehrer/ESP32_Carrier_Board",
+        "repository_url": "https://github.com/feslehrer/ESP32_Carrier_Board",
+        "name": "ESP32_Carrier_Board",
+        "version": "1.3.1",
+        "version_history": [
+          {
+            "version": "1.3.0",
+            "seen_at": "2026-12-28T16:01:32.001Z"
+          },
+          {
+            "version": "1.3.1",
+            "seen_at": "2027-01-01T00:04:40.597Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-12-28T16:01:32.001Z",
+        "last_seen_sha": "abfc01d85b9f",
+        "author": "feslehrer",
+        "maintainer": "feslehrer <rahm@fes-es.de>",
+        "sentence": "Funktionssammlung für das ESP32-Carrier-Board von AS-Elektronik.",
+        "paragraph": "Taster-Entprellung, LM75-Temperatursensor, EEE895-CO2-Sensor und Mapping von float-Werten.",
+        "category": "Device Control",
+        "architectures": [
+          "esp32"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/feslehrer/ESP32_Carrier_Board-1.3.1.zip",
+        "size": 9986068,
+        "previous_version": "1.3.0",
+        "github_stars": 1,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-03-25T19:40:23Z"
+      },
+      "old_version": "1.3.0",
+      "new_version": "1.3.1"
+    },
+    {
+      "library": {
+        "repository_name": "jon-arduino/ESP32PhoneDisplay",
+        "repository_url": "https://github.com/jon-arduino/ESP32PhoneDisplay",
+        "name": "ESP32PhoneDisplay",
+        "version": "1.4.0",
+        "version_history": [
+          {
+            "version": "1.0.0",
+            "seen_at": "2026-12-05T22:01:33.858Z"
+          },
+          {
+            "version": "1.3.0",
+            "seen_at": "2026-12-23T02:02:39.862Z"
+          },
+          {
+            "version": "1.4.0",
+            "seen_at": "2027-01-01T00:04:40.597Z"
+          }
+        ],
+        "release_count": 3,
+        "first_seen_at": "2026-12-05T22:01:33.858Z",
+        "last_seen_sha": "9c687e031926",
+        "author": "Jon Lotz",
+        "maintainer": "Jon Lotz",
+        "sentence": "Use an iPhone or iPad as a wireless display for your ESP32 project.",
+        "paragraph": "Draw graphics and receive touch input over BLE or WiFi using the free RemoteGFX app for iPhone and iPad. Adafruit GFX style drawing calls (not yet all of them; see docs/adafruit-gfx-compatibility.md). Supports BLE, WiFi, several displays at once (MultiTransport) and a real TFT next to the phones. Includes RemoteTouchScreen (Adafruit_TouchScreen compatible) and Adafruit_TFTLCD compat layer for easy porting.",
+        "category": "Display",
+        "architectures": [
+          "esp32"
+        ],
+        "depends": [
+          "NimBLE-Arduino",
+          "AsyncTCP",
+          "Adafruit GFX Library"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/jon-arduino/ESP32PhoneDisplay-1.4.0.zip",
+        "size": 405680,
+        "previous_version": "1.3.0",
+        "github_stars": 3,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-11-18T14:25:26Z"
+      },
+      "old_version": "1.3.0",
+      "new_version": "1.4.0"
+    },
+    {
+      "library": {
+        "repository_name": "jon-arduino/ESP32WebDisplay",
+        "repository_url": "https://github.com/jon-arduino/ESP32WebDisplay",
+        "name": "ESP32WebDisplay",
+        "version": "1.4.0",
+        "version_history": [
+          {
+            "version": "1.1.0",
+            "seen_at": "2026-12-07T22:01:22.087Z"
+          },
+          {
+            "version": "1.3.0",
+            "seen_at": "2026-12-23T04:01:42.112Z"
+          },
+          {
+            "version": "1.4.0",
+            "seen_at": "2027-01-01T00:04:40.597Z"
+          }
+        ],
+        "release_count": 3,
+        "first_seen_at": "2026-12-07T22:01:22.087Z",
+        "last_seen_sha": "31b10b5fd841",
+        "author": "Jon Lotz",
+        "maintainer": "Jon Lotz",
+        "sentence": "Use any web browser as a remote Adafruit_GFX display and touch screen for ESP32.",
+        "paragraph": "Add-on for ESP32PhoneDisplay: the ESP32 serves a page that renders the same graphics protocol over a WebSocket.",
+        "category": "Display",
+        "architectures": [
+          "esp32"
+        ],
+        "depends": [
+          "ESP32PhoneDisplay",
+          "ESPAsyncWebServer",
+          "AsyncTCP",
+          "Adafruit GFX Library"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/jon-arduino/ESP32WebDisplay-1.4.0.zip",
+        "size": 197584,
+        "previous_version": "1.3.0",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C",
+        "github_updated_at": "2026-11-18T19:22:24Z"
+      },
+      "old_version": "1.3.0",
+      "new_version": "1.4.0"
+    }
+  ],
   "removed_libraries": []
 }

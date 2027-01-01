@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2027-01-01T09:01:31.391Z",
-  "total_libraries": 10808,
-  "index_etag": "W/\"ac990dba07b1cfd65d540e8091e71aae\"",
-  "index_last_modified": "Fri, 01 Jan 2027 09:00:19 GMT",
+  "enhanced_at": "2027-01-01T10:01:18.498Z",
+  "total_libraries": 10809,
+  "index_etag": "W/\"6465d65560f243082bcc1c0367f57ee3\"",
+  "index_last_modified": "Fri, 01 Jan 2027 10:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -129721,7 +129721,7 @@
       "repository_name": "mobizt/FirebaseClient",
       "repository_url": "https://github.com/mobizt/FirebaseClient",
       "name": "FirebaseClient",
-      "version": "2.2.15",
+      "version": "2.2.16",
       "version_history": [
         {
           "version": "2.2.10",
@@ -129746,11 +129746,15 @@
         {
           "version": "2.2.15",
           "seen_at": "2026-12-18T16:01:26.168Z"
+        },
+        {
+          "version": "2.2.16",
+          "seen_at": "2027-01-01T10:01:16.957Z"
         }
       ],
-      "release_count": 6,
+      "release_count": 7,
       "first_seen_at": "2026-06-30T08:53:26Z",
-      "last_seen_sha": "8b343f9152a5",
+      "last_seen_sha": "61d996adac82",
       "author": "Mobizt",
       "maintainer": "Mobizt <k_suwatchai@hotmail.com>",
       "sentence": "Async Firebase Client library for Arduino",
@@ -129776,9 +129780,9 @@
       "depends": [
         "ESP_SSLClient"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/mobizt/FirebaseClient-2.2.15.zip",
-      "size": 4952160,
-      "previous_version": "2.2.14",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/mobizt/FirebaseClient-2.2.16.zip",
+      "size": 4952325,
+      "previous_version": "2.2.15",
       "github_stars": 273,
       "github_forks": 28,
       "github_language": "C++",
@@ -150857,7 +150861,7 @@
       "repository_name": "codewitch-honey-crisis/uix",
       "repository_url": "https://github.com/codewitch-honey-crisis/uix",
       "name": "htcw_uix",
-      "version": "2.2.0",
+      "version": "2.3.0",
       "version_history": [
         {
           "version": "1.8.14",
@@ -150878,11 +150882,15 @@
         {
           "version": "2.2.0",
           "seen_at": "2026-12-31T18:01:24.634Z"
+        },
+        {
+          "version": "2.3.0",
+          "seen_at": "2027-01-01T10:01:16.957Z"
         }
       ],
-      "release_count": 5,
+      "release_count": 6,
       "first_seen_at": "2026-02-02T07:58:26Z",
-      "last_seen_sha": "e6546f29c5fd",
+      "last_seen_sha": "a798578c7d4f",
       "author": "honey the codewitch",
       "maintainer": "honey the codewitch",
       "sentence": "Provides cross platform user interfaces",
@@ -150894,9 +150902,9 @@
       "depends": [
         "htcw_gfx"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/codewitch-honey-crisis/htcw_uix-2.2.0.zip",
-      "size": 1400912,
-      "previous_version": "2.1.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/codewitch-honey-crisis/htcw_uix-2.3.0.zip",
+      "size": 1510419,
+      "previous_version": "2.2.0",
       "github_stars": 15,
       "github_forks": 0,
       "github_language": "C++",
@@ -209156,7 +209164,7 @@
       "repository_name": "NimalarubanGokul/MotorDrive",
       "repository_url": "https://github.com/NimalarubanGokul/MotorDrive",
       "name": "MotorDrive",
-      "version": "2.4.1",
+      "version": "2.5.0",
       "version_history": [
         {
           "version": "1.0.0",
@@ -209181,15 +209189,19 @@
         {
           "version": "2.4.1",
           "seen_at": "2027-01-01T08:02:32.561Z"
+        },
+        {
+          "version": "2.5.0",
+          "seen_at": "2027-01-01T10:01:16.957Z"
         }
       ],
-      "release_count": 6,
+      "release_count": 7,
       "first_seen_at": "2026-10-21T16:02:37.261Z",
-      "last_seen_sha": "23b75260f059",
+      "last_seen_sha": "77b2112baa6a",
       "author": "Nimalaruban Gokul",
       "maintainer": "Nimalaruban Gokul",
       "sentence": "Rover motor control for MX1508, L298N, L293D and TB6612FNG drivers, with MPU6050, MPU6500 and MPU9250 IMU support, plus SG90, MG90S, MG995 and MG996R servo radar.",
-      "paragraph": "Arbitrary multi-motor channels, custom I2C driver hooks, 4WD and 2WD output support, positional PID tick control, gyro straight line driving and turns, MPU9250 magnetometer compass headings, wheel encoder odometry, velocity commands for SLAM and ROS stacks, arcade drive, acceleration ramping, calibration, diagnostics, and non-blocking ultrasonic sensing, servo sweep, ultrasonic radar and compass-aimed turret.",
+      "paragraph": "Includes MotorDriveLite, a small class for 1 to N motors with speed control and ramping. Arbitrary multi-motor channels, custom I2C driver hooks, 4WD and 2WD output support, positional PID tick control, gyro straight line driving and turns, MPU9250 magnetometer compass headings, wheel encoder odometry, velocity commands for SLAM and ROS stacks, arcade drive, acceleration ramping, calibration, diagnostics, and non-blocking ultrasonic sensing, servo sweep, ultrasonic radar and compass-aimed turret.",
       "category": "Device Control",
       "architectures": [
         "avr",
@@ -209202,9 +209214,9 @@
         "NewPing",
         "Servo"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/NimalarubanGokul/MotorDrive-2.4.1.zip",
-      "size": 74779,
-      "previous_version": "2.4.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/NimalarubanGokul/MotorDrive-2.5.0.zip",
+      "size": 81739,
+      "previous_version": "2.4.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -351141,6 +351153,38 @@
       "github_language": "C"
     },
     {
+      "repository_name": "mariusmoo/WiFiSettingsJSON",
+      "repository_url": "https://github.com/mariusmoo/WiFiSettingsJSON",
+      "name": "WiFiSettingsJSON",
+      "version": "1.0.0",
+      "version_history": [
+        {
+          "version": "1.0.0",
+          "seen_at": "2027-01-01T10:01:16.957Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2027-01-01T10:01:16.957Z",
+      "last_seen_sha": "f876b3e08635",
+      "author": "Marius Milner <mariusm@gmail.com>",
+      "maintainer": "Marius Milner <mariusm@gmail.com>",
+      "sentence": "ESP32 WiFi configuration manager with captive portal and single-file JSON storage in LittleFS.",
+      "paragraph": "Based on ESP-WiFiSettings by Juerd Waalboer, tailored for ESP32 with all WiFi credentials and custom parameters stored in a single LittleFS JSON file via ArduinoJson. Includes non-blocking JSON serialization and update methods for integrating settings into a custom web UI.",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "depends": [
+        "ArduinoJson"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/mariusmoo/WiFiSettingsJSON-1.0.0.zip",
+      "size": 16861,
+      "github_stars": 0,
+      "github_forks": 0,
+      "github_language": "C++",
+      "github_updated_at": "2027-01-01T01:31:36Z"
+    },
+    {
       "repository_name": "SerhiiLe/WiFiSetup",
       "repository_url": "https://github.com/SerhiiLe/WiFiSetup",
       "name": "WiFiSetup",
@@ -359459,7 +359503,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10603,
-    "total_dependencies": 6087
+    "with_github_metadata": 10604,
+    "total_dependencies": 6088
   }
 }

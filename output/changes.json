@@ -1,6 +1,69 @@
 {
-  "since": "2027-01-01T07:01:52.471Z",
+  "since": "2027-01-01T08:02:32.561Z",
   "new_libraries": [],
-  "updated_libraries": [],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "NimalarubanGokul/MotorDrive",
+        "repository_url": "https://github.com/NimalarubanGokul/MotorDrive",
+        "name": "MotorDrive",
+        "version": "2.4.1",
+        "version_history": [
+          {
+            "version": "1.0.0",
+            "seen_at": "2026-10-21T16:02:37.261Z"
+          },
+          {
+            "version": "2.0.1",
+            "seen_at": "2026-12-23T14:01:19.469Z"
+          },
+          {
+            "version": "2.1.1",
+            "seen_at": "2026-12-26T14:01:19.634Z"
+          },
+          {
+            "version": "2.2.1",
+            "seen_at": "2026-12-29T12:02:28.029Z"
+          },
+          {
+            "version": "2.4.0",
+            "seen_at": "2026-12-29T14:01:17.149Z"
+          },
+          {
+            "version": "2.4.1",
+            "seen_at": "2027-01-01T08:02:32.561Z"
+          }
+        ],
+        "release_count": 6,
+        "first_seen_at": "2026-10-21T16:02:37.261Z",
+        "last_seen_sha": "23b75260f059",
+        "author": "Nimalaruban Gokul",
+        "maintainer": "Nimalaruban Gokul",
+        "sentence": "Rover motor control for MX1508, L298N, L293D and TB6612FNG drivers, with MPU6050, MPU6500 and MPU9250 IMU support, plus SG90, MG90S, MG995 and MG996R servo radar.",
+        "paragraph": "Arbitrary multi-motor channels, custom I2C driver hooks, 4WD and 2WD output support, positional PID tick control, gyro straight line driving and turns, MPU9250 magnetometer compass headings, wheel encoder odometry, velocity commands for SLAM and ROS stacks, arcade drive, acceleration ramping, calibration, diagnostics, and non-blocking ultrasonic sensing, servo sweep, ultrasonic radar and compass-aimed turret.",
+        "category": "Device Control",
+        "architectures": [
+          "avr",
+          "esp32",
+          "renesas_uno",
+          "stm32",
+          "zephyr"
+        ],
+        "depends": [
+          "NewPing",
+          "Servo"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/NimalarubanGokul/MotorDrive-2.4.1.zip",
+        "size": 74779,
+        "previous_version": "2.4.0",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-10-21T12:39:37Z"
+      },
+      "old_version": "2.4.0",
+      "new_version": "2.4.1"
+    }
+  ],
   "removed_libraries": []
 }

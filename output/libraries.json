@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2027-01-01T21:01:08.514Z",
+  "enhanced_at": "2027-01-01T22:01:14.585Z",
   "total_libraries": 10812,
-  "index_etag": "W/\"4661cecac4c17ae91b4f8191a502eb52\"",
-  "index_last_modified": "Fri, 01 Jan 2027 21:00:20 GMT",
+  "index_etag": "W/\"43310c6a1a4be6c1f1d5696ce095fe73\"",
+  "index_last_modified": "Fri, 01 Jan 2027 22:00:20 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -78776,7 +78776,7 @@
       "repository_name": "9456078-source/Danich_SSD130x_Fast",
       "repository_url": "https://github.com/9456078-source/Danich_SSD130x_Fast",
       "name": "Danich_SSD130x_Fast",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "version_history": [
         {
           "version": "2.0.0",
@@ -78785,11 +78785,15 @@
         {
           "version": "2.1.0",
           "seen_at": "2026-12-16T18:01:36.512Z"
+        },
+        {
+          "version": "2.1.1",
+          "seen_at": "2027-01-01T22:01:14.456Z"
         }
       ],
-      "release_count": 2,
+      "release_count": 3,
       "first_seen_at": "2026-11-23T18:01:49.221Z",
-      "last_seen_sha": "079a950ac001",
+      "last_seen_sha": "faabf527791a",
       "author": "Danich (D@nik)",
       "maintainer": "Danich (D@nik)",
       "sentence": "Ultra-fast 2-in-1 OLED library (zero-buffer or 1KB smart-dirty buffer) for SSD1306/SSD1309.",
@@ -78798,9 +78802,12 @@
       "architectures": [
         "*"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/9456078-source/Danich_SSD130x_Fast-2.1.0.zip",
-      "size": 38411,
-      "previous_version": "2.0.0",
+      "depends": [
+        "microWire"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/9456078-source/Danich_SSD130x_Fast-2.1.1.zip",
+      "size": 3371884,
+      "previous_version": "2.1.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C",
@@ -240647,16 +240654,20 @@
       "repository_name": "topquark22/PinBridge",
       "repository_url": "https://github.com/topquark22/PinBridge",
       "name": "PinBridge",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "version_history": [
         {
           "version": "1.1.0",
           "seen_at": "2026-12-30T06:02:52.030Z"
+        },
+        {
+          "version": "1.2.0",
+          "seen_at": "2027-01-01T22:01:14.456Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-12-30T06:02:52.030Z",
-      "last_seen_sha": "a53da0d413ad",
+      "last_seen_sha": "ced5ef750189",
       "author": "Geoffrey T. Falk",
       "maintainer": "Geoffrey T. Falk",
       "sentence": "Remote procedure calls (RPC) and discoverable embedded services for Arduino over USB serial.",
@@ -240668,8 +240679,9 @@
       "depends": [
         "TinyCBOR-Embedded"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/topquark22/PinBridge-1.1.0.zip",
-      "size": 160340,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/topquark22/PinBridge-1.2.0.zip",
+      "size": 160510,
+      "previous_version": "1.1.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -290713,32 +290725,39 @@
       "repository_name": "itsbhupendrasingh/SMEAIoT",
       "repository_url": "https://github.com/itsbhupendrasingh/SMEAIoT",
       "name": "SMEAIoT",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "version_history": [
         {
           "version": "1.0.0",
           "seen_at": "2026-11-23T16:01:51.038Z"
+        },
+        {
+          "version": "1.1.0",
+          "seen_at": "2027-01-01T22:01:14.456Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-11-23T16:01:51.038Z",
-      "last_seen_sha": "5ef2784d7194",
+      "last_seen_sha": "326ed0daa13d",
       "author": "SME AIoT <schematicslab@gmail.com>",
       "maintainer": "SME AIoT <schematicslab@gmail.com>",
-      "sentence": "SME AIoT SDK for NuttyFi 2.0 (ESP8266) and NuttyFi32 (ESP32).",
+      "sentence": "SME AIoT SDK for NuttyFi 2.0, NuttyFi32 and other Wi-Fi boards: ESP8266, ESP32, Raspberry Pi Pico W / Pico 2 W and Arduino Nano RP2040 Connect.",
       "paragraph": "Set the dashboard id and token in your sketch and the SDK handles the rest. It sends one pin or a hundred together in a single batch (int, float, digital, text), and works both ways. MQTT is used for real-time when the backend offers it, HTTP otherwise. TLS is verified, traffic is rate limited, and buffers are fixed size so it stays stable under load.",
       "category": "Communication",
       "architectures": [
         "esp8266",
-        "esp32"
+        "esp32",
+        "rp2040",
+        "mbed_nano"
       ],
       "license": "MIT",
       "depends": [
         "ArduinoJson",
         "PubSubClient"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/itsbhupendrasingh/SMEAIoT-1.0.0.zip",
-      "size": 119742,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/itsbhupendrasingh/SMEAIoT-1.1.0.zip",
+      "size": 298949,
+      "previous_version": "1.0.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -359673,6 +359692,6 @@
     "total_categories": 78,
     "total_architectures": 161,
     "with_github_metadata": 10607,
-    "total_dependencies": 6090
+    "total_dependencies": 6091
   }
 }

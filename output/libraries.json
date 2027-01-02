@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2027-01-02T01:01:30.810Z",
-  "total_libraries": 10812,
-  "index_etag": "W/\"502f2d478f80a4e237d79ac53b095a9b\"",
-  "index_last_modified": "Sat, 02 Jan 2027 01:00:20 GMT",
+  "enhanced_at": "2027-01-02T02:02:17.657Z",
+  "total_libraries": 10813,
+  "index_etag": "W/\"69fde123fed6a91e6d4b6a073dea02b0\"",
+  "index_last_modified": "Sat, 02 Jan 2027 02:00:20 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -20972,6 +20972,36 @@
       "download_url": "https://github.com/wollewald/ADXL345_WE"
     },
     {
+      "repository_name": "oaslananka/adxl355",
+      "repository_url": "https://github.com/oaslananka/adxl355",
+      "name": "ADXL355 C and CPP Driver",
+      "version": "0.3.1",
+      "version_history": [
+        {
+          "version": "0.3.1",
+          "seen_at": "2027-01-02T02:02:16.074Z"
+        }
+      ],
+      "release_count": 1,
+      "first_seen_at": "2027-01-02T02:02:16.074Z",
+      "last_seen_sha": "e36d175e9f2b",
+      "author": "Osman Aslan",
+      "maintainer": "Osman Aslan",
+      "sentence": "ADXL355 accelerometer C core and exception-free C++ Arduino SPI adapter.",
+      "paragraph": "Uses the authoritative cross-language repository C core without duplicating register logic. Compiled for Arduino Uno and ESP32-S3.",
+      "category": "Sensors",
+      "architectures": [
+        "avr",
+        "esp32"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/oaslananka/ADXL355_C_and_CPP_Driver-0.3.1.zip",
+      "size": 670342,
+      "github_stars": 2,
+      "github_forks": 2,
+      "github_language": "Python",
+      "github_updated_at": "2026-11-12T00:55:15Z"
+    },
+    {
       "repository_name": "annem/ADXL362",
       "repository_url": "https://github.com/annem/ADXL362",
       "name": "ADXL362",
@@ -26948,7 +26978,7 @@
       "repository_name": "shorepine/amy",
       "repository_url": "https://github.com/shorepine/amy",
       "name": "AMY Synthesizer",
-      "version": "1.2.242",
+      "version": "1.2.246",
       "version_history": [
         {
           "version": "1.2.18",
@@ -27545,11 +27575,15 @@
         {
           "version": "1.2.242",
           "seen_at": "2027-01-01T18:01:36.913Z"
+        },
+        {
+          "version": "1.2.246",
+          "seen_at": "2027-01-02T02:02:16.074Z"
         }
       ],
-      "release_count": 149,
+      "release_count": 150,
       "first_seen_at": "2026-06-30T08:15:25Z",
-      "last_seen_sha": "fcb070bf887d",
+      "last_seen_sha": "eb08821605d9",
       "author": "Brian Whitman <brian@variogram.com>, DAn Ellis <dan.ellis@gmail.com>",
       "maintainer": "Brian Whitman <brian@variogram.com>",
       "sentence": "AMY, the Music Synthesizer Library",
@@ -27570,9 +27604,9 @@
         "samd",
         "avr"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/shorepine/AMY_Synthesizer-1.2.242.zip",
-      "size": 44362750,
-      "previous_version": "1.2.241",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/shorepine/AMY_Synthesizer-1.2.246.zip",
+      "size": 44435501,
+      "previous_version": "1.2.242",
       "github_stars": 652,
       "github_forks": 49,
       "github_language": "C",
@@ -44800,16 +44834,20 @@
       "repository_name": "automatio-co/automatio-arduino",
       "repository_url": "https://github.com/automatio-co/automatio-arduino",
       "name": "Automatio",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "version_history": [
         {
           "version": "1.0.0",
           "seen_at": "2027-01-01T14:01:20.371Z"
+        },
+        {
+          "version": "1.0.1",
+          "seen_at": "2027-01-02T02:02:16.074Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2027-01-01T14:01:20.371Z",
-      "last_seen_sha": "8990c3e68061",
+      "last_seen_sha": "57945d955511",
       "author": "Automatio <support@automatio.ai>",
       "maintainer": "Automatio <support@automatio.ai>",
       "sentence": "Asks a question and gets a short answer from the web, for a display or the serial monitor.",
@@ -44821,8 +44859,9 @@
       "depends": [
         "ArduinoJson"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/automatio-co/Automatio-1.0.0.zip",
-      "size": 17023,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/automatio-co/Automatio-1.0.1.zip",
+      "size": 18296,
+      "previous_version": "1.0.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -51196,7 +51235,7 @@
       "repository_name": "uutzinger/Arduino_BLESerial",
       "repository_url": "https://github.com/uutzinger/Arduino_BLESerial",
       "name": "BLE Serial - NUS",
-      "version": "2.2.0",
+      "version": "2.2.1",
       "version_history": [
         {
           "version": "1.2.0",
@@ -51241,25 +51280,29 @@
         {
           "version": "2.2.0",
           "seen_at": "2026-12-19T18:01:31.173Z"
+        },
+        {
+          "version": "2.2.1",
+          "seen_at": "2027-01-02T02:02:16.074Z"
         }
       ],
-      "release_count": 11,
+      "release_count": 12,
       "first_seen_at": "2026-04-08T08:14:23Z",
-      "last_seen_sha": "3c28efb638be",
+      "last_seen_sha": "1ae8070bd003",
       "author": "Urs Utzinger",
       "maintainer": "Urs Utzinger",
       "sentence": "Library creating a Nordic UART Service on a BLE device. Server mode.",
       "paragraph": "Provides Serial over BLE. This is not a serial port emulation but a Nordic UART Service (NUS) implementation using the NimBLE-Arduino library.",
-      "category": "Uncategorized",
+      "category": "Communication",
       "architectures": [],
       "depends": [
         "NimBLE-Arduino",
         "UUtzinger_RingBuffer",
         "UUtzinger_logger"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/uutzinger/BLE_Serial___NUS-2.2.0.zip",
-      "size": 89079,
-      "previous_version": "2.1.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/uutzinger/BLE_Serial___NUS-2.2.1.zip",
+      "size": 89228,
+      "previous_version": "2.2.0",
       "github_stars": 3,
       "github_forks": 2,
       "github_language": "C++",
@@ -78776,7 +78819,7 @@
       "repository_name": "9456078-source/Danich_SSD130x_Fast",
       "repository_url": "https://github.com/9456078-source/Danich_SSD130x_Fast",
       "name": "Danich_SSD130x_Fast",
-      "version": "2.1.1",
+      "version": "2.1.2",
       "version_history": [
         {
           "version": "2.0.0",
@@ -78789,11 +78832,15 @@
         {
           "version": "2.1.1",
           "seen_at": "2027-01-01T22:01:14.456Z"
+        },
+        {
+          "version": "2.1.2",
+          "seen_at": "2027-01-02T02:02:16.074Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-11-23T18:01:49.221Z",
-      "last_seen_sha": "faabf527791a",
+      "last_seen_sha": "6be64345857d",
       "author": "Danich (D@nik)",
       "maintainer": "Danich (D@nik)",
       "sentence": "Ultra-fast 2-in-1 OLED library (zero-buffer or 1KB smart-dirty buffer) for SSD1306/SSD1309.",
@@ -78805,9 +78852,9 @@
       "depends": [
         "microWire"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/9456078-source/Danich_SSD130x_Fast-2.1.1.zip",
-      "size": 3371884,
-      "previous_version": "2.1.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/9456078-source/Danich_SSD130x_Fast-2.1.2.zip",
+      "size": 3372122,
+      "previous_version": "2.1.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C",
@@ -359705,7 +359752,7 @@
   "stats": {
     "total_categories": 78,
     "total_architectures": 161,
-    "with_github_metadata": 10607,
+    "with_github_metadata": 10608,
     "total_dependencies": 6092
   }
 }

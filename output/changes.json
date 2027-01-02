@@ -1,6 +1,178 @@
 {
-  "since": "2027-01-02T09:01:17.252Z",
+  "since": "2027-01-02T10:01:16.013Z",
   "new_libraries": [],
-  "updated_libraries": [],
+  "updated_libraries": [
+    {
+      "library": {
+        "repository_name": "yemreeke/BlueGraysIoT",
+        "repository_url": "https://github.com/yemreeke/BlueGraysIoT",
+        "name": "BlueGraysIoT",
+        "version": "0.3.2",
+        "version_history": [
+          {
+            "version": "0.1.0",
+            "seen_at": "2026-11-06T14:01:55.288Z"
+          },
+          {
+            "version": "0.1.1",
+            "seen_at": "2026-11-08T20:01:46.242Z"
+          },
+          {
+            "version": "0.2.0",
+            "seen_at": "2026-12-05T14:01:48.614Z"
+          },
+          {
+            "version": "0.3.0",
+            "seen_at": "2026-12-24T14:01:17.150Z"
+          },
+          {
+            "version": "0.3.1",
+            "seen_at": "2027-01-02T04:01:45.121Z"
+          },
+          {
+            "version": "0.3.2",
+            "seen_at": "2027-01-02T10:01:16.013Z"
+          }
+        ],
+        "release_count": 6,
+        "first_seen_at": "2026-11-06T14:01:55.288Z",
+        "last_seen_sha": "2571ee3efaff",
+        "author": "Yunus Emre Eke <info@bluegrays.com>",
+        "maintainer": "BlueGrays <info@bluegrays.com>",
+        "sentence": "Control ESP32, ESP8266 and Raspberry Pi Pico W boards from the BlueGrays app over a secure WebSocket.",
+        "paragraph": "Switches, sliders, colors and live sensor values with charts in the BlueGrays mobile app. ESP32-CAM photos with flash control and event notifications. TLS with bundled root certificates, automatic Wi-Fi and server reconnects, rate limiting and state restore after a power cut. The BlueGrays app generates the code. The device key travels only in the connection header and is never printed.",
+        "category": "Communication",
+        "architectures": [
+          "esp32",
+          "esp8266",
+          "rp2040"
+        ],
+        "depends": [
+          "WebSockets",
+          "ArduinoJson",
+          "DHT sensor library",
+          "Adafruit NeoPixel",
+          "ESP32Servo"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/yemreeke/BlueGraysIoT-0.3.2.zip",
+        "size": 70888,
+        "previous_version": "0.3.1",
+        "github_stars": 0,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2026-11-06T01:03:30Z"
+      },
+      "old_version": "0.3.1",
+      "new_version": "0.3.2"
+    },
+    {
+      "library": {
+        "repository_name": "Johboh/HomeAssistantEntities",
+        "repository_url": "https://github.com/Johboh/HomeAssistantEntities",
+        "name": "HomeAssistantEntities",
+        "version": "10.1.0",
+        "version_history": [
+          {
+            "version": "8.0.21",
+            "seen_at": "2026-04-28T08:03:09Z"
+          },
+          {
+            "version": "8.0.22",
+            "seen_at": "2026-09-01T16:24:13.161Z"
+          },
+          {
+            "version": "9.0.0",
+            "seen_at": "2026-10-31T08:01:45.381Z"
+          },
+          {
+            "version": "10.0.0",
+            "seen_at": "2026-11-07T12:02:00.783Z"
+          },
+          {
+            "version": "10.0.1",
+            "seen_at": "2026-11-07T16:01:49.466Z"
+          },
+          {
+            "version": "10.0.2",
+            "seen_at": "2026-11-14T10:01:40.812Z"
+          },
+          {
+            "version": "10.0.3",
+            "seen_at": "2026-12-27T20:01:26.984Z"
+          },
+          {
+            "version": "10.1.0",
+            "seen_at": "2027-01-02T10:01:16.013Z"
+          }
+        ],
+        "release_count": 8,
+        "first_seen_at": "2026-04-28T08:03:09Z",
+        "last_seen_sha": "e17d9fdb684c",
+        "author": "Johan Böhlin <github@johboh.dev>",
+        "maintainer": "Johan Böhlin <github@johboh.dev>",
+        "sentence": "Library for providing sensors and actuators to Home Assistant using MQTT.",
+        "paragraph": "Simplify and standardize the use of sensors and actuators in Home Assistant.",
+        "category": "Communication",
+        "architectures": [
+          "esp8266",
+          "esp32"
+        ],
+        "license": "MIT",
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/Johboh/HomeAssistantEntities-10.1.0.zip",
+        "size": 259624,
+        "previous_version": "10.0.3",
+        "github_stars": 20,
+        "github_forks": 5,
+        "github_language": "C++",
+        "github_updated_at": "2026-04-28T05:58:49Z"
+      },
+      "old_version": "10.0.3",
+      "new_version": "10.1.0"
+    },
+    {
+      "library": {
+        "repository_name": "flashstacks06/SimpleMenu",
+        "repository_url": "https://github.com/flashstacks06/SimpleMenu",
+        "name": "SimpleMenu",
+        "version": "1.3.0",
+        "version_history": [
+          {
+            "version": "1.0.1",
+            "seen_at": "2026-06-30T22:37:15.403Z"
+          },
+          {
+            "version": "1.3.0",
+            "seen_at": "2027-01-02T10:01:16.013Z"
+          }
+        ],
+        "release_count": 2,
+        "first_seen_at": "2026-06-30T22:37:15.403Z",
+        "last_seen_sha": "b6547951c01f",
+        "author": "Carlos Bernal Estrella",
+        "maintainer": "Carlos Bernal Estrella <cbernalestrella@gmail.com>",
+        "sentence": "Librería para crear menús interactivos en pantallas LCD 20x4 I2C con encoder rotativo.",
+        "paragraph": "SimpleMenu es una librería para Arduino que facilita la creación de menús interactivos en pantallas LCD 20x4 con conexión I2C, utilizando un encoder rotativo con botón para navegación y selección.",
+        "category": "Display",
+        "architectures": [
+          "avr",
+          "esp32",
+          "esp8266"
+        ],
+        "depends": [
+          "LiquidCrystal I2C",
+          "Encoder"
+        ],
+        "download_url": "https://downloads.arduino.cc/libraries/github.com/flashstacks06/SimpleMenu-1.3.0.zip",
+        "size": 20299,
+        "previous_version": "1.0.1",
+        "github_stars": 1,
+        "github_forks": 0,
+        "github_language": "C++",
+        "github_updated_at": "2025-08-10T03:45:49Z"
+      },
+      "old_version": "1.0.1",
+      "new_version": "1.3.0"
+    }
+  ],
   "removed_libraries": []
 }

@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2027-01-02T09:01:17.364Z",
+  "enhanced_at": "2027-01-02T10:01:16.153Z",
   "total_libraries": 10814,
-  "index_etag": "W/\"3878aa4ae8df29d3e678aeb6afe87a2b\"",
-  "index_last_modified": "Sat, 02 Jan 2027 09:00:20 GMT",
+  "index_etag": "W/\"223d14eae0861ed06e3b37545048f724\"",
+  "index_last_modified": "Sat, 02 Jan 2027 10:00:19 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -52693,7 +52693,7 @@
       "repository_name": "yemreeke/BlueGraysIoT",
       "repository_url": "https://github.com/yemreeke/BlueGraysIoT",
       "name": "BlueGraysIoT",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "version_history": [
         {
           "version": "0.1.0",
@@ -52714,11 +52714,15 @@
         {
           "version": "0.3.1",
           "seen_at": "2027-01-02T04:01:45.121Z"
+        },
+        {
+          "version": "0.3.2",
+          "seen_at": "2027-01-02T10:01:16.013Z"
         }
       ],
-      "release_count": 5,
+      "release_count": 6,
       "first_seen_at": "2026-11-06T14:01:55.288Z",
-      "last_seen_sha": "e9c4b8b84715",
+      "last_seen_sha": "2571ee3efaff",
       "author": "Yunus Emre Eke <info@bluegrays.com>",
       "maintainer": "BlueGrays <info@bluegrays.com>",
       "sentence": "Control ESP32, ESP8266 and Raspberry Pi Pico W boards from the BlueGrays app over a secure WebSocket.",
@@ -52736,9 +52740,9 @@
         "Adafruit NeoPixel",
         "ESP32Servo"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/yemreeke/BlueGraysIoT-0.3.1.zip",
-      "size": 70661,
-      "previous_version": "0.3.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/yemreeke/BlueGraysIoT-0.3.2.zip",
+      "size": 70888,
+      "previous_version": "0.3.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -149349,7 +149353,7 @@
       "repository_name": "Johboh/HomeAssistantEntities",
       "repository_url": "https://github.com/Johboh/HomeAssistantEntities",
       "name": "HomeAssistantEntities",
-      "version": "10.0.3",
+      "version": "10.1.0",
       "version_history": [
         {
           "version": "8.0.21",
@@ -149378,11 +149382,15 @@
         {
           "version": "10.0.3",
           "seen_at": "2026-12-27T20:01:26.984Z"
+        },
+        {
+          "version": "10.1.0",
+          "seen_at": "2027-01-02T10:01:16.013Z"
         }
       ],
-      "release_count": 7,
+      "release_count": 8,
       "first_seen_at": "2026-04-28T08:03:09Z",
-      "last_seen_sha": "bac66e45334f",
+      "last_seen_sha": "e17d9fdb684c",
       "author": "Johan Böhlin <github@johboh.dev>",
       "maintainer": "Johan Böhlin <github@johboh.dev>",
       "sentence": "Library for providing sensors and actuators to Home Assistant using MQTT.",
@@ -149393,9 +149401,9 @@
         "esp32"
       ],
       "license": "MIT",
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/Johboh/HomeAssistantEntities-10.0.3.zip",
-      "size": 252044,
-      "previous_version": "10.0.2",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Johboh/HomeAssistantEntities-10.1.0.zip",
+      "size": 259624,
+      "previous_version": "10.0.3",
       "github_stars": 20,
       "github_forks": 5,
       "github_language": "C++",
@@ -285546,26 +285554,37 @@
       "repository_name": "flashstacks06/SimpleMenu",
       "repository_url": "https://github.com/flashstacks06/SimpleMenu",
       "name": "SimpleMenu",
-      "version": "1.0.1",
+      "version": "1.3.0",
       "version_history": [
         {
           "version": "1.0.1",
           "seen_at": "2026-06-30T22:37:15.403Z"
+        },
+        {
+          "version": "1.3.0",
+          "seen_at": "2027-01-02T10:01:16.013Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2026-06-30T22:37:15.403Z",
-      "last_seen_sha": "d1d44680a885",
+      "last_seen_sha": "b6547951c01f",
       "author": "Carlos Bernal Estrella",
-      "maintainer": "cbernalestrella@gmail.com",
+      "maintainer": "Carlos Bernal Estrella <cbernalestrella@gmail.com>",
       "sentence": "Librería para crear menús interactivos en pantallas LCD 20x4 I2C con encoder rotativo.",
       "paragraph": "SimpleMenu es una librería para Arduino que facilita la creación de menús interactivos en pantallas LCD 20x4 con conexión I2C, utilizando un encoder rotativo con botón para navegación y selección.",
       "category": "Display",
       "architectures": [
-        "*"
+        "avr",
+        "esp32",
+        "esp8266"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/flashstacks06/SimpleMenu-1.0.1.zip",
-      "size": 5796,
+      "depends": [
+        "LiquidCrystal I2C",
+        "Encoder"
+      ],
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/flashstacks06/SimpleMenu-1.3.0.zip",
+      "size": 20299,
+      "previous_version": "1.0.1",
       "github_stars": 1,
       "github_forks": 0,
       "github_language": "C++",
@@ -359801,6 +359820,6 @@
     "total_categories": 78,
     "total_architectures": 161,
     "with_github_metadata": 10609,
-    "total_dependencies": 6091
+    "total_dependencies": 6093
   }
 }

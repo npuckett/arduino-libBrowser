@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "enhanced_at": "2027-01-01T23:01:18.111Z",
+  "enhanced_at": "2027-01-02T00:03:11.396Z",
   "total_libraries": 10812,
-  "index_etag": "W/\"43310c6a1a4be6c1f1d5696ce095fe73\"",
-  "index_last_modified": "Fri, 01 Jan 2027 23:00:20 GMT",
+  "index_etag": "W/\"502f2d478f80a4e237d79ac53b095a9b\"",
+  "index_last_modified": "Sat, 02 Jan 2027 00:00:20 GMT",
   "libraries": [
     {
       "repository_name": "107-systems/107-Arduino-24LCxx",
@@ -116368,7 +116368,7 @@
       "repository_name": "jon-arduino/ESP32PhoneDisplay",
       "repository_url": "https://github.com/jon-arduino/ESP32PhoneDisplay",
       "name": "ESP32PhoneDisplay",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "version_history": [
         {
           "version": "1.0.0",
@@ -116381,11 +116381,15 @@
         {
           "version": "1.4.0",
           "seen_at": "2027-01-01T00:04:40.597Z"
+        },
+        {
+          "version": "1.4.1",
+          "seen_at": "2027-01-02T00:03:11.307Z"
         }
       ],
-      "release_count": 3,
+      "release_count": 4,
       "first_seen_at": "2026-12-05T22:01:33.858Z",
-      "last_seen_sha": "9c687e031926",
+      "last_seen_sha": "4ff02bf10860",
       "author": "Jon Lotz",
       "maintainer": "Jon Lotz",
       "sentence": "Use an iPhone or iPad as a wireless display for your ESP32 project.",
@@ -116399,9 +116403,9 @@
         "AsyncTCP",
         "Adafruit GFX Library"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/jon-arduino/ESP32PhoneDisplay-1.4.0.zip",
-      "size": 405680,
-      "previous_version": "1.3.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/jon-arduino/ESP32PhoneDisplay-1.4.1.zip",
+      "size": 407338,
+      "previous_version": "1.4.0",
       "github_stars": 3,
       "github_forks": 0,
       "github_language": "C++",
@@ -176217,30 +176221,35 @@
       "repository_name": "autoconnecto/linkboards-sdk",
       "repository_url": "https://github.com/autoconnecto/linkboards-sdk",
       "name": "LinkBoardsSDK",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "version_history": [
         {
           "version": "1.0.0",
           "seen_at": "2027-01-01T14:01:20.371Z"
+        },
+        {
+          "version": "1.1.0",
+          "seen_at": "2027-01-02T00:03:11.307Z"
         }
       ],
-      "release_count": 1,
+      "release_count": 2,
       "first_seen_at": "2027-01-01T14:01:20.371Z",
-      "last_seen_sha": "d3c1ce75611a",
+      "last_seen_sha": "a75226f86772",
       "author": "LinkBoards",
       "maintainer": "LinkBoards <https://github.com/autoconnecto/linkboards-sdk/issues>",
-      "sentence": "ESP32 MQTT and HTTPS IoT client for LinkBoards - telemetry, attributes, RPC, SoftAP/BLE provisioning, OTA.",
-      "paragraph": "Connect an ESP32 to the LinkBoards IoT platform over MQTTS and MQTT-over-WSS: telemetry, shared and client attributes, RPC, SoftAP/BLE provisioning, and OTA. Tested on ESP32. Requires ArduinoJson.",
+      "sentence": "Multi-board MQTT/MQTTS and HTTPS IoT client for LinkBoards (ESP32, ESP8266, Pico W, STM32, Uno R4, Cellular).",
+      "paragraph": "Connect ESP32, ESP8266, Raspberry Pi Pico W, STM32 Ethernet, Arduino Uno R4 WiFi, and TinyGSM 4G LTE boards to LinkBoards over standard MQTTS (:8883), WSS, and HTTPS: real-time telemetry, shared and client attributes, RPC, BLE/SoftAP setup, and ESP32 OTA. Requires ArduinoJson.",
       "category": "Communication",
       "architectures": [
-        "esp32"
+        "*"
       ],
       "license": "MIT",
       "depends": [
         "ArduinoJson"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/autoconnecto/LinkBoardsSDK-1.0.0.zip",
-      "size": 369814,
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/autoconnecto/LinkBoardsSDK-1.1.0.zip",
+      "size": 367100,
+      "previous_version": "1.0.0",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C",
@@ -205679,7 +205688,7 @@
       "repository_name": "Jueff/MLLServoConfigurator",
       "repository_url": "https://github.com/Jueff/MLLServoConfigurator",
       "name": "MLLServoConfigurator",
-      "version": "1.3.1",
+      "version": "1.4.0",
       "version_history": [
         {
           "version": "1.0.0",
@@ -205696,11 +205705,15 @@
         {
           "version": "1.3.1",
           "seen_at": "2026-12-26T10:01:18.202Z"
+        },
+        {
+          "version": "1.4.0",
+          "seen_at": "2027-01-02T00:03:11.307Z"
         }
       ],
-      "release_count": 4,
+      "release_count": 5,
       "first_seen_at": "2026-03-27T07:50:45Z",
-      "last_seen_sha": "caa82cf0c08b",
+      "last_seen_sha": "868cfefd5600",
       "author": "Jueff",
       "maintainer": "Jueff <mobaledlib@gmx.at>",
       "sentence": "<h3>The library bundles servo related classes for MobaLedLib</h3>",
@@ -205710,11 +205723,12 @@
         "rp2040"
       ],
       "depends": [
-        "PicoFlashStorage"
+        "PicoFlashStorage",
+        "RP2040_PWM"
       ],
-      "download_url": "https://downloads.arduino.cc/libraries/github.com/Jueff/MLLServoConfigurator-1.3.1.zip",
-      "size": 29073,
-      "previous_version": "1.3.0",
+      "download_url": "https://downloads.arduino.cc/libraries/github.com/Jueff/MLLServoConfigurator-1.4.0.zip",
+      "size": 31198,
+      "previous_version": "1.3.1",
       "github_stars": 0,
       "github_forks": 0,
       "github_language": "C++",
@@ -359692,6 +359706,6 @@
     "total_categories": 78,
     "total_architectures": 161,
     "with_github_metadata": 10607,
-    "total_dependencies": 6091
+    "total_dependencies": 6092
   }
 }
